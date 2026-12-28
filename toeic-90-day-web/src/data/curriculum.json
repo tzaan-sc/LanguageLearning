@@ -1,0 +1,3959 @@
+{
+  "profileDefault": {
+    "name": "tzan",
+    "startDate": "2026-12-14",
+    "targetTotal": 700,
+    "targetListening": 360,
+    "targetReading": 340,
+    "dailyTargetMinutes": 120,
+    "streakThresholdMinutes": 120
+  },
+  "days": [
+    {
+      "day": 1,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Đánh giá đầu vào + Bảng chữ cái Alphabet & Hệ thống nguyên âm cơ bản",
+      "objective": "Xác định chính xác trình độ khởi điểm, làm quen 26 chữ cái tiếng Anh và phân biệt nguyên âm ngắn/dài cơ bản.",
+      "alloc": {
+        "vocabReview": 10,
+        "vocabNew": 20,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 20,
+        "reviewError": 40,
+        "total": 150
+      },
+      "linkedCodes": "DANH_GIA_DAU_VAO (40 câu) | VOC001–VOC004 | GRM01 | LIS01",
+      "linked": {
+        "voc": [
+          "VOC001",
+          "VOC002",
+          "VOC003",
+          "VOC004"
+        ],
+        "grm": [
+          "GRM01"
+        ],
+        "lis": [
+          "LIS01"
+        ],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "DANH_GIA_DAU_VAO"
+        ]
+      },
+      "stepsDetail": "1) Làm trọn bài DANH_GIA_DAU_VAO (40p tích hợp) không tra từ điển -> ghi nhận cảnh báo trung thực. 2) Học GRM01 (Alphabet & Nguyên âm IPA). 3) Luyện đọc to 4 gốc từ VOC001–VOC004 theo mẫu chuẩn từ điển. 4) Thực hành nghe phân biệt nguyên âm ngắn/dài LIS01.",
+      "materials": "DANH_GIA_DAU_VAO (40 câu), TU_VUNG (4 gốc từ), NGU_PHAP (GRM01), LUYEN_NGHE (LIS01), Cambridge Dictionary.",
+      "output": "Hoàn thành hồ sơ đầu vào; đọc đúng 26 chữ cái và 6 cặp nguyên âm cơ bản; ghi chép 4 gốc từ đầu tiên.",
+      "criteria": "Hoàn thành 40/40 câu đầu vào; đọc đúng >=80% âm bài LIS01; học thuộc 4/4 gốc từ VOC001–VOC004.",
+      "milestone": "TEST_D01"
+    },
+    {
+      "day": 2,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Phụ âm tiếng Anh, cặp âm dễ nhầm (/θ/-/ð/, /s/-/ʃ/) & IPA nền tảng",
+      "objective": "Nhận diện đầy đủ bảng phiên âm IPA 44 âm, phân biệt phụ âm hữu thanh/vô thanh và phát âm rõ âm cuối (ending sounds).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC005–VOC008 | GRM02 | LIS02 | RDG01",
+      "linked": {
+        "voc": [
+          "VOC005",
+          "VOC006",
+          "VOC007",
+          "VOC008"
+        ],
+        "grm": [
+          "GRM02"
+        ],
+        "lis": [
+          "LIS02"
+        ],
+        "rdg": [
+          "RDG01"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Active Recall VOC001–VOC004 (D+1). 2) Học VOC005–VOC008 (nhận diện IPA, Word Family, Collocations). 3) Học GRM02 (Phụ âm, trọng âm từ/câu, nối âm & đối chiếu Anh-Anh/Anh-Mỹ). 4) Nghe LIS02 theo 4 bước + Shadowing. 5) Đọc câu đơn RDG01. 6) Quiz + Error Notebook.",
+      "materials": "LICH_ON_TAP (4 từ D+1), TU_VUNG (4 gốc từ), GRM02, LIS02, RDG01 (5 câu đơn).",
+      "output": "Phân biệt được 8 cặp phụ âm dễ nhầm; đọc trơn tru 5 câu đơn RDG01 có âm cuối rõ ràng.",
+      "criteria": "Nhớ >=75% từ D+1; đạt >=75% bài tập GRM02 & LIS02; phân tích 100% lỗi sai vào ERROR_NOTEBOOK.",
+      "milestone": "Không"
+    },
+    {
+      "day": 3,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Trọng âm từ, Trọng âm câu, Nối âm & 9 Từ loại (Parts of Speech)",
+      "objective": "Nắm bản chất 9 từ loại trong tiếng Anh và vị trí cốt lõi của Danh từ, Động từ, Tính từ, Trạng từ trong câu.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC009–VOC012 | GRM03 | LIS03 | RDG02",
+      "linked": {
+        "voc": [
+          "VOC009",
+          "VOC010",
+          "VOC011",
+          "VOC012"
+        ],
+        "grm": [
+          "GRM03"
+        ],
+        "lis": [
+          "LIS03"
+        ],
+        "rdg": [
+          "RDG02"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn tập SRS D+1 (VOC005–008). 2) Học VOC009–VOC012 gắn nhãn từ loại. 3) Học GRM03 (9 Từ loại + vị trí trong câu + bài tập nhận diện). 4) Luyện nghe trọng âm & nối âm cơ bản LIS03 (4 bước). 5) Đọc phân tích từ loại trong đoạn ngắn RDG02. 6) Tự kiểm tra & ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP (D+1), VOC009–012, GRM03, LIS03 (ending -s/-ed & stress), RDG02.",
+      "output": "Gắn đúng nhãn từ loại cho 20 từ trong ngữ cảnh; giải thích được vị trí của N, V, Adj, Adv.",
+      "criteria": "Đạt >=80% bài tập nhận diện từ loại GRM03; hoàn thành đủ 4 bước nghe LIS03.",
+      "milestone": "Không"
+    },
+    {
+      "day": 4,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "6 Cấu trúc câu cốt lõi (S+V, S+V+O, S+Be+Adj/N, S+V+O+O, S+V+O+C)",
+      "objective": "Hiểu cấu tạo cốt lõi của mọi câu tiếng Anh (Subject, Verb, Object, Complement, Adverbial) để đọc hiểu không bị loạn nghĩa.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC013–VOC016 | GRM04 | LIS04 | RDG03",
+      "linked": {
+        "voc": [
+          "VOC013",
+          "VOC014",
+          "VOC015",
+          "VOC016"
+        ],
+        "grm": [
+          "GRM04"
+        ],
+        "lis": [
+          "LIS04"
+        ],
+        "rdg": [
+          "RDG03"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS D+1 (VOC009–012) & D+3 (VOC001–004). 2) Học VOC013–VOC016. 3) Học GRM04 và phân tích thành phần S-V-O-C cho 10 câu mẫu. 4) Nghe nhận diện nối âm & nhịp câu LIS04. 5) Đọc RDG03 tách thành phần S-V-O từng câu. 6) Viết 6 câu theo 6 mẫu + tự chấm lỗi.",
+      "materials": "LICH_ON_TAP (8 từ), VOC013–016, GRM04, LIS04, RDG03.",
+      "output": "Viết và phân tích đúng 6 cấu trúc câu tiếng Anh chuẩn xác.",
+      "criteria": "Nhớ >=80% từ ôn D+3; phân tích đúng S-V-O-C tối thiểu 8/10 câu thực hành.",
+      "milestone": "Không"
+    },
+    {
+      "day": 5,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Hệ thống Động từ: To Be, Động từ thường, V0/V-ing/V-ed/V3 & Quy tắc chính tả",
+      "objective": "Nắm vững quy tắc thêm -s/-es, -ed, -ing và cách phát âm đuôi -s/-es (/s/, /z/, /ɪz/) và -ed (/t/, /d/, /ɪd/).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC017–VOC020 | GRM05 | LIS05 | QBK001–QBK004",
+      "linked": {
+        "voc": [
+          "VOC017",
+          "VOC018",
+          "VOC019",
+          "VOC020"
+        ],
+        "grm": [
+          "GRM05"
+        ],
+        "lis": [
+          "LIS05"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK001",
+          "QBK002",
+          "QBK003",
+          "QBK004"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS D+1 & D+3. 2) Học VOC017–VOC020 chú ý dạng động từ & danh từ. 3) Học GRM05 (bảng 4 dạng động từ + quy tắc chính tả). 4) Luyện nghe phân biệt số đếm, ngày giờ, đuôi âm LIS05. 5) Làm câu hỏi cơ bản QBK001–004 kết hợp đọc hiểu ngắn. 6) Phân tích lỗi sai.",
+      "materials": "LICH_ON_TAP (8 từ), VOC017–020, GRM05, LIS05, QBK001–004.",
+      "output": "Chia đúng -s/-es/-ed/-ing cho 20 động từ thông dụng; phát âm chuẩn 3 cách đọc đuôi -ed và -s.",
+      "criteria": "Đạt >=80% bài chia dạng động từ GRM05; chép chính tả chính xác >=75% đoạn LIS05.",
+      "milestone": "Không"
+    },
+    {
+      "day": 6,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Động từ To Be (am/is/are/was/were) & Đối chiếu phát âm Anh-Anh / Anh-Mỹ",
+      "objective": "Sử dụng thành thạo To Be ở khẳng định, phủ định, nghi vấn (hiện tại & quá khứ) và không nhầm lẫn To Be với động từ thường.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC021–VOC024 | GRM06 | LIS06 | RDG04",
+      "linked": {
+        "voc": [
+          "VOC021",
+          "VOC022",
+          "VOC023",
+          "VOC024"
+        ],
+        "grm": [
+          "GRM06"
+        ],
+        "lis": [
+          "LIS06"
+        ],
+        "rdg": [
+          "RDG04"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS D+1 & D+3. 2) Học VOC021–VOC024 (tính từ & nghề nghiệp cơ bản). 3) Học GRM06 (To Be đầy đủ + lỗi phổ biến 'I am work' của người Việt). 4) Nghe LIS06 đối chiếu Anh-Anh vs Anh-Mỹ (r-dropping, flap t, nguyên âm /ɑː/-/æ/). 5) Đọc đoạn giới thiệu nhân sự RDG04. 6) Quiz 10 câu & sửa lỗi.",
+      "materials": "LICH_ON_TAP (8 từ), VOC021–024, GRM06, LIS06, RDG04.",
+      "output": "Không còn lỗi dùng thừa 'is/are' trước động từ thường nguyên mẫu; nhận diện 6 khác biệt chính UK vs US.",
+      "criteria": "Đạt >=85% bài tập GRM06 & RDG04; ghi lại đầy đủ lỗi vào ERROR_NOTEBOOK.",
+      "milestone": "Không"
+    },
+    {
+      "day": 7,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Thì Hiện tại đơn (Present Simple) — Thói quen, sự thật & Lịch trình",
+      "objective": "Chia đúng động từ ở Present Simple (khẳng định, phủ định do/does not, nghi vấn Do/Does) và nhận diện trạng từ tần suất.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC025–VOC028 | GRM07 | LIS07 | RDG05",
+      "linked": {
+        "voc": [
+          "VOC025",
+          "VOC026",
+          "VOC027",
+          "VOC028"
+        ],
+        "grm": [
+          "GRM07"
+        ],
+        "lis": [
+          "LIS07"
+        ],
+        "rdg": [
+          "RDG05"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS D+1 & D+3. 2) Học VOC025–VOC028 (công việc hằng ngày). 3) Học GRM07 (Present Simple + so sánh To Be vs Verb thường). 4) Nghe câu mô tả hành động/thói quen làm quen Part 1 LIS07. 5) Đọc thông báo giờ làm việc RDG05. 6) Tổng kết Tuần 1 trên WEEKLY_REVIEW.",
+      "materials": "LICH_ON_TAP (8 từ), VOC025–028, GRM07, LIS07, RDG05, WEEKLY_REVIEW (Tuần 1).",
+      "output": "Chia chính xác Present Simple với mọi chủ ngữ; hoàn thành báo cáo tự nhìn lại Tuần 1.",
+      "criteria": "Đạt >=80% bài tập GRM07; hoàn thành RDG05 đúng 100%; cập nhật đủ WEEKLY_REVIEW Tuần 1.",
+      "milestone": "Không"
+    },
+    {
+      "day": 8,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Thì Hiện tại tiếp diễn (Present Continuous) & Động từ trạng thái (Stative Verbs)",
+      "objective": "Phân biệt rõ hành động đang diễn ra (be + V-ing) với thói quen (Present Simple), nền tảng trực tiếp cho TOEIC Part 1.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC029–VOC032 | GRM08 | LIS08 | RDG06",
+      "linked": {
+        "voc": [
+          "VOC029",
+          "VOC030",
+          "VOC031",
+          "VOC032"
+        ],
+        "grm": [
+          "GRM08"
+        ],
+        "lis": [
+          "LIS08"
+        ],
+        "rdg": [
+          "RDG06"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS D+1, D+3 & D+7 đầu tiên (VOC001–004). 2) Học VOC029–VOC032. 3) Học GRM08 (Present Continuous + nhóm Stative Verbs không chia tiếp diễn). 4) Nghe LIS08 mô tả tranh người đang hành động (Part 1 nền tảng). 5) Đọc email cập nhật dự án RDG06. 6) Quiz & sửa lỗi.",
+      "materials": "LICH_ON_TAP (12 từ gồm D+7), VOC029–032, GRM08, LIS08, RDG06.",
+      "output": "Phân biệt chuẩn xác Present Simple vs Present Continuous trong cả Nghe và Đọc.",
+      "criteria": "Tỷ lệ nhớ D+7 đạt >=75%; đạt >=80% bài tập GRM08 & LIS08.",
+      "milestone": "Không"
+    },
+    {
+      "day": 9,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Thì Quá khứ đơn (Past Simple) — Quy tắc & Động từ bất quy tắc cốt lõi",
+      "objective": "Sử dụng thành thạo Past Simple (was/were, V-ed/V2, did/didn't + V0) để kể lại sự việc đã xảy ra tại thời điểm xác định.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC033–VOC036 | GRM09 | LIS09 | QBK085–QBK089",
+      "linked": {
+        "voc": [
+          "VOC033",
+          "VOC034",
+          "VOC035",
+          "VOC036"
+        ],
+        "grm": [
+          "GRM09"
+        ],
+        "lis": [
+          "LIS09"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK085",
+          "QBK086",
+          "QBK087",
+          "QBK088",
+          "QBK089"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS D+1, D+3, D+7. 2) Học VOC033–VOC036 + ôn 20 động từ bất quy tắc hay gặp nhất. 3) Học GRM09 (Past Simple). 4) Nghe LIS09 (tranh đồ vật & trạng thái). 5) Làm 5 câu Part 5 nền tảng QBK085–089 kết hợp dịch câu. 6) Sổ lỗi & ôn nhanh chuẩn bị kiểm tra Ngày 10.",
+      "materials": "LICH_ON_TAP (12 từ), VOC033–036, GRM09, LIS09, QBK085–089.",
+      "output": "Chia đúng khẳng định/phủ định/nghi vấn Past Simple không bị chia động từ hai lần sau 'did'.",
+      "criteria": "Đạt >=80% GRM09 và >=4/5 câu QBK085–089; không còn từ quá hạn trên LICH_ON_TAP.",
+      "milestone": "Không"
+    },
+    {
+      "day": 10,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "KIỂM TRA MỐC NGÀY 10 + Thì Tương lai đơn (Future Simple — will + V0)",
+      "objective": "Kiểm định toàn bộ nền tảng Phát âm, Từ loại, Cấu trúc câu, 3 thì cơ bản và nắm chắc Future Simple.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 25,
+        "listening": 25,
+        "reading": 20,
+        "reviewError": 40,
+        "total": 150
+      },
+      "linkedCodes": "KIEM_TRA (TEST_D10 — 12 câu) | VOC037–VOC040 | GRM10 | LIS10",
+      "linked": {
+        "voc": [
+          "VOC037",
+          "VOC038",
+          "VOC039",
+          "VOC040"
+        ],
+        "grm": [
+          "GRM10"
+        ],
+        "lis": [
+          "LIS10"
+        ],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "TEST_D10"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS 20p. 2) Học VOC037–VOC040 & GRM10 (Future Simple). 3) Nghe LIS10 (25p). 4) Đọc ôn tóm tắt 6 cấu trúc câu (20p). 5) Làm bài kiểm tra TEST_D10 nghiêm túc bấm giờ -> tự chấm -> phân tích toàn bộ câu sai vào ERROR_NOTEBOOK & cập nhật ADAPTIVE_MILESTONE.",
+      "materials": "TEST_D10 (12 câu tại KIEM_TRA), VOC037–040, GRM10, LIS10.",
+      "output": "Hoàn thành Milestone Ngày 10; xác định rõ điểm yếu giữa Ngữ âm/Nghe và Từ loại/Ngữ pháp.",
+      "criteria": "Đạt >=70% TEST_D10 (tách riêng Listening và Grammar/Reading); nếu <70% kích hoạt ôn củng cố Ngày 11.",
+      "milestone": "TEST_D10"
+    },
+    {
+      "day": 11,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Câu Khẳng định, Phủ định & Câu Nghi vấn (Yes/No & Wh-Questions)",
+      "objective": "Đặt và hiểu chính xác câu hỏi Yes/No và Wh-Questions — nền tảng trực tiếp cho kỹ năng phản xạ TOEIC Part 2.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC041–VOC044 | GRM11 | LIS11 | RDG07",
+      "linked": {
+        "voc": [
+          "VOC041",
+          "VOC042",
+          "VOC043",
+          "VOC044"
+        ],
+        "grm": [
+          "GRM11"
+        ],
+        "lis": [
+          "LIS11"
+        ],
+        "rdg": [
+          "RDG07"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS D+1/D+3/D+7 + từ sai TEST_D10. 2) Học VOC041–VOC044. 3) Học GRM11 (đảo ngữ trợ động từ, 8 từ để hỏi Wh-). 4) Nghe LIS11 tập trung bắt loại câu hỏi. 5) Đọc biểu mẫu thông tin RDG07. 6) Luyện đặt 10 câu hỏi từ câu khẳng định & sửa lỗi.",
+      "materials": "LICH_ON_TAP, VOC041–044, GRM11, LIS11, RDG07.",
+      "output": "Chuyển đổi trôi chảy giữa khẳng định, phủ định và câu hỏi ở cả 4 thì cơ bản.",
+      "criteria": "Đạt >=80% GRM11; nhận diện đúng 100% loại câu hỏi trong LIS11.",
+      "milestone": "Không"
+    },
+    {
+      "day": 12,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Mạo từ (Articles: a / an / the / zero article)",
+      "objective": "Dùng đúng a/an theo âm (không theo chữ cái), hiểu quy tắc xác định với 'the' và trường hợp không dùng mạo từ.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC045–VOC048 | GRM12 | LIS12 | RDG08",
+      "linked": {
+        "voc": [
+          "VOC045",
+          "VOC046",
+          "VOC047",
+          "VOC048"
+        ],
+        "grm": [
+          "GRM12"
+        ],
+        "lis": [
+          "LIS12"
+        ],
+        "rdg": [
+          "RDG08"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC045–VOC048 (đồ dùng & địa điểm văn phòng). 3) Học GRM12 (Articles + lỗi sai kinh điển 'an university / a hour'). 4) Nghe LIS12 (Part 1 tổng hợp bẫy đồng âm). 5) Đọc thông báo nội bộ RDG08 gạch chân tất cả mạo từ. 6) Quiz & sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC045–048, GRM12, LIS12, RDG08.",
+      "output": "Giải thích được lý do chọn a/an/the/zero trong ít nhất 10 cụm danh từ công sở.",
+      "criteria": "Đạt >=80% bài tập GRM12; hoàn thành 4 bước nghe LIS12.",
+      "milestone": "Không"
+    },
+    {
+      "day": 13,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Danh từ Số ít, Số nhiều, Đếm được & Không đếm được",
+      "objective": "Phân biệt danh từ đếm được/không đếm được hay bẫy trong TOEIC (information, equipment, furniture, advice, staff, news).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC049–VOC052 | GRM13 | LIS13 | QBK090–QBK094",
+      "linked": {
+        "voc": [
+          "VOC049",
+          "VOC050",
+          "VOC051",
+          "VOC052"
+        ],
+        "grm": [
+          "GRM13"
+        ],
+        "lis": [
+          "LIS13"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK090",
+          "QBK091",
+          "QBK092",
+          "QBK093",
+          "QBK094"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC049–VOC052. 3) Học GRM13 (quy tắc số nhiều bất quy tắc + danh sách danh từ không đếm được TOEIC). 4) Nghe LIS13 (Part 2 Who/Where nền tảng). 5) Làm 5 câu QBK090–094 & đọc giải thích. 6) Cập nhật ERROR_NOTEBOOK.",
+      "materials": "LICH_ON_TAP, VOC049–052, GRM13, LIS13, QBK090–094.",
+      "output": "Không còn lỗi thêm '-s' vào equipment/information/furniture; chọn đúng động từ đi kèm.",
+      "criteria": "Đạt >=80% GRM13 & >=4/5 câu QBK090–094.",
+      "milestone": "Không"
+    },
+    {
+      "day": 14,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Đại từ nhân xưng, Đại từ tân ngữ, Tính từ sở hữu & Đại từ phản thân",
+      "objective": "Phân biệt rạch ròi 5 cột đại từ (I–me–my–mine–myself) và ứng dụng giải nhanh câu Đại từ Part 5.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC053–VOC056 | GRM14 | LIS14 | RDG09",
+      "linked": {
+        "voc": [
+          "VOC053",
+          "VOC054",
+          "VOC055",
+          "VOC056"
+        ],
+        "grm": [
+          "GRM14"
+        ],
+        "lis": [
+          "LIS14"
+        ],
+        "rdg": [
+          "RDG09"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC053–VOC056. 3) Học GRM14 (bảng 5 cột đại từ + vị trí trong câu + cấu trúc by oneself). 4) Nghe LIS14 (Part 2 When/Why). 5) Đọc email chăm sóc khách hàng RDG09 xác định từ mà đại từ quy chiếu. 6) Tổng kết Tuần 2 trên WEEKLY_REVIEW.",
+      "materials": "LICH_ON_TAP, VOC053–056, GRM14, LIS14, RDG09, WEEKLY_REVIEW (Tuần 2).",
+      "output": "Làm chủ 100% bảng 5 cột đại từ; hoàn thành báo cáo Tuần 2.",
+      "criteria": "Đạt >=85% bài tập đại từ GRM14; cập nhật đủ WEEKLY_REVIEW Tuần 2.",
+      "milestone": "Không"
+    },
+    {
+      "day": 15,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Giới từ cơ bản chỉ Thời gian & Địa điểm (in / on / at / by / until / from...to)",
+      "objective": "Dùng chuẩn xác giới từ thời gian (at 9 AM, on Monday, in May, by Friday vs until Friday) và địa điểm trong email/lịch trình.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC057–VOC060 | GRM15 | LIS15 | RDG10",
+      "linked": {
+        "voc": [
+          "VOC057",
+          "VOC058",
+          "VOC059",
+          "VOC060"
+        ],
+        "grm": [
+          "GRM15"
+        ],
+        "lis": [
+          "LIS15"
+        ],
+        "rdg": [
+          "RDG10"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS gồm mốc D+14 đầu tiên (VOC001–004). 2) Học VOC057–VOC060. 3) Học GRM15 (tam giác giới từ in-on-at + phân biệt by vs until). 4) Nghe LIS15 (Part 2 How/What). 5) Đọc lịch trình hội thảo RDG10. 6) Phân tích lỗi sai.",
+      "materials": "LICH_ON_TAP (gồm D+14), VOC057–060, GRM15, LIS15, RDG10.",
+      "output": "Phân biệt chính xác by (hạn chót) vs until (kéo dài đến); đọc hiểu trơn tru lịch trình RDG10.",
+      "criteria": "Tỷ lệ nhớ D+14 >=75%; đạt >=80% GRM15 & RDG10.",
+      "milestone": "Không"
+    },
+    {
+      "day": 16,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Từ hạn định & Lượng từ (Determiners & Quantifiers: some/any, much/many, few/little, every/each)",
+      "objective": "Chọn chính xác lượng từ đi với danh từ số ít, số nhiều và không đếm được — điểm ngữ pháp cực hay ra ở Part 5–6.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC061–VOC064 | GRM16 | LIS16 | QBK095–QBK099",
+      "linked": {
+        "voc": [
+          "VOC061",
+          "VOC062",
+          "VOC063",
+          "VOC064"
+        ],
+        "grm": [
+          "GRM16"
+        ],
+        "lis": [
+          "LIS16"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK095",
+          "QBK096",
+          "QBK097",
+          "QBK098",
+          "QBK099"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS D+1/D+3/D+7/D+14. 2) Học VOC061–VOC064. 3) Học GRM16 (some/any, much/many, a few vs few, a little vs little, each/every/all/both). 4) Nghe LIS16 (Part 2 Yes/No & Choice). 5) Làm 5 câu QBK095–099. 6) Ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC061–064, GRM16, LIS16, QBK095–099.",
+      "output": "Phân biệt đúng lượng từ cho danh từ đếm được và không đếm được trong 10 câu thực hành.",
+      "criteria": "Đạt >=80% GRM16 và >=4/5 câu QBK095–099.",
+      "milestone": "Không"
+    },
+    {
+      "day": 17,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Tổng ôn 4 Thì Nền tảng & Ghép câu giao tiếp công sở cơ bản",
+      "objective": "Kết hợp linh hoạt Present Simple, Present Continuous, Past Simple và Future Simple trong cùng một đoạn hội thoại/email.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC065–VOC068 | Ôn GRM07–GRM10 | LIS17 | RDG11",
+      "linked": {
+        "voc": [
+          "VOC065",
+          "VOC066",
+          "VOC067",
+          "VOC068"
+        ],
+        "grm": [
+          "GRM07",
+          "GRM08",
+          "GRM09",
+          "GRM10"
+        ],
+        "lis": [
+          "LIS17"
+        ],
+        "rdg": [
+          "RDG11"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC065–VOC068. 3) Tổng ôn so sánh 4 thì cốt lõi trên trục thời gian, làm lại các câu sai trong ERROR_NOTEBOOK. 4) Nghe LIS17 (Part 2 Negative/Tag questions). 5) Đọc thư xác nhận đơn hàng RDG11. 6) Quiz trộn 4 thì & sửa lỗi.",
+      "materials": "LICH_ON_TAP, VOC065–068, GRM07–10, LIS17, RDG11.",
+      "output": "Không nhầm lẫn dấu hiệu thời gian giữa 4 thì cốt lõi; hiểu trọn vẹn thư thương mại ngắn RDG11.",
+      "criteria": "Đạt >=80% bài tổng ôn 4 thì; đạt >=75% LIS17 & RDG11.",
+      "milestone": "Không"
+    },
+    {
+      "day": 18,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Tổng ôn Phát âm, Nối âm, Nghe bắt từ khóa & Đọc cụm danh từ (Noun Phrases)",
+      "objective": "Đọc hiểu cụm danh từ dài (Adj + N + N + Prep Phrase) mà không bị dịch ngược sai nghĩa.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC069–VOC072 | Ôn GRM01–GRM04 | LIS18 | QBK013–QBK018",
+      "linked": {
+        "voc": [
+          "VOC069",
+          "VOC070",
+          "VOC071",
+          "VOC072"
+        ],
+        "grm": [
+          "GRM01",
+          "GRM02",
+          "GRM03",
+          "GRM04"
+        ],
+        "lis": [
+          "LIS18"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK013",
+          "QBK014",
+          "QBK015",
+          "QBK016",
+          "QBK017",
+          "QBK018"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC069–VOC072. 3) Luyện phân tích 15 cụm danh từ công sở (xác định danh từ trung tâm nằm cuối cụm). 4) Nghe LIS18 (Part 2 Statements & Indirect Answers cơ bản) + Shadowing. 5) Luyện 6 câu Part 2 QBK013–018. 6) Ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC069–072, LIS18, QBK013–018.",
+      "output": "Xác định đúng danh từ chính trong cụm danh từ 3–5 từ; làm quen câu trả lời gián tiếp Part 2.",
+      "criteria": "Đạt >=75% QBK013–018; chép Shadowing trọn đoạn LIS18.",
+      "milestone": "Không"
+    },
+    {
+      "day": 19,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "Ôn tập tổng lực Giai đoạn 1 (Từ vựng Ngày 1–19 + Ngữ pháp GRM01–GRM16)",
+      "objective": "Rà soát toàn bộ lỗ hổng Giai đoạn 1 trước bài kiểm tra chuyển giai đoạn Ngày 20.",
+      "alloc": {
+        "vocabReview": 25,
+        "vocabNew": 20,
+        "grammar": 30,
+        "listening": 25,
+        "reading": 25,
+        "reviewError": 25,
+        "total": 150
+      },
+      "linkedCodes": "VOC073–VOC076 | Ôn toàn bộ GRM01–16 | QBK005–QBK008 | ERROR_NOTEBOOK",
+      "linked": {
+        "voc": [
+          "VOC073",
+          "VOC074",
+          "VOC075",
+          "VOC076"
+        ],
+        "grm": [
+          "GRM01"
+        ],
+        "lis": [],
+        "rdg": [],
+        "qbk": [
+          "QBK005",
+          "QBK006",
+          "QBK007",
+          "QBK008"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Xử lý sạch 100% từ 'Quá hạn' và 'Relearning' trên LICH_ON_TAP (25p). 2) Học VOC073–076 (20p). 3) Ôn lại các lỗi lặp lại trong ERROR_NOTEBOOK gắn với GRM01–16 (30p). 4) Luyện 4 câu Part 1 QBK005–008 (25p). 5) Đọc lại RDG01–RDG11 tốc độ nhanh (25p). 6) Mini-quiz chuẩn bị thi mốc 20 (25p).",
+      "materials": "LICH_ON_TAP, VOC073–076, ERROR_NOTEBOOK, QBK005–008.",
+      "output": "Sạch danh sách từ quá hạn; củng cố toàn bộ điểm ngữ pháp yếu của Giai đoạn 1.",
+      "criteria": "0 từ quá hạn trên LICH_ON_TAP; tỷ lệ nhớ tổng đạt >=75%.",
+      "milestone": "Không"
+    },
+    {
+      "day": 20,
+      "phase": "Giai đoạn 1: English Foundation",
+      "topic": "KIỂM TRA CHUYỂN GIAI ĐOẠN NGÀY 20 (KẾT THÚC ENGLISH FOUNDATION)",
+      "objective": "Đánh giá mức độ nắm vững nền tảng tiếng Anh trước khi bước sang Giai đoạn 2 (Basic English).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 20,
+        "listening": 25,
+        "reading": 25,
+        "reviewError": 40,
+        "total": 150
+      },
+      "linkedCodes": "KIEM_TRA (TEST_D20 — 12 câu) | VOC077–VOC080 | ADAPTIVE_MILESTONE (Mốc 20)",
+      "linked": {
+        "voc": [
+          "VOC077",
+          "VOC078",
+          "VOC079",
+          "VOC080"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "TEST_D20"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS 20p. 2) Học VOC077–080 (20p). 3) Ôn nhanh công thức trước giờ thi (20p). 4) Luyện nghe lại 1 bài LIS đã sai (25p). 5) Đọc tốc độ 1 bài RDG đã học (25p). 6) Làm TEST_D20 bấm giờ -> chấm điểm riêng Listening & Reading/Grammar -> kiểm tra ADAPTIVE_MILESTONE Mốc 20.",
+      "materials": "TEST_D20 (12 câu tại KIEM_TRA), VOC077–080, ADAPTIVE_MILESTONE.",
+      "output": "Hoàn thành Milestone Ngày 20 với báo cáo điểm tách biệt từng kỹ năng và kế hoạch củng cố nếu chưa đạt.",
+      "criteria": "Đạt >=75% TEST_D20 (Listening >=70%, Reading/Grammar >=75%). Nếu chưa đạt, áp dụng đề xuất trên ADAPTIVE_MILESTONE.",
+      "milestone": "TEST_D20"
+    },
+    {
+      "day": 21,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Thì Hiện tại hoàn thành (Present Perfect) vs Quá khứ đơn (Past Simple)",
+      "objective": "Hiểu bản chất kết nối quá khứ–hiện tại của Present Perfect (have/has + V3) và phân biệt rõ với Past Simple (có mốc thời gian chấm dứt).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC081–VOC084 | GRM17 | LIS19 | RDG12",
+      "linked": {
+        "voc": [
+          "VOC081",
+          "VOC082",
+          "VOC083",
+          "VOC084"
+        ],
+        "grm": [
+          "GRM17"
+        ],
+        "lis": [
+          "LIS19"
+        ],
+        "rdg": [
+          "RDG12"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC081–084 (chủ đề nhân sự & tuyển dụng). 3) Học GRM17 (Present Perfect + since/for/already/yet/recently vs Past Simple). 4) Nghe LIS19 (Part 2 hỗn hợp). 5) Đọc thông báo tuyển dụng RDG12. 6) Quiz & Tổng kết Tuần 3.",
+      "materials": "LICH_ON_TAP, VOC081–084, GRM17, LIS19, RDG12, WEEKLY_REVIEW (Tuần 3).",
+      "output": "Chọn chính xác Present Perfect vs Past Simple theo dấu hiệu ngữ cảnh; nắm 4 gốc từ tuyển dụng.",
+      "criteria": "Đạt >=80% GRM17 & RDG12; hoàn thành WEEKLY_REVIEW Tuần 3.",
+      "milestone": "Không"
+    },
+    {
+      "day": 22,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Thì Quá khứ tiếp diễn (Past Continuous) & Sự phối hợp thì với when/while",
+      "objective": "Diễn đạt hành động đang diễn ra trong quá khứ bị hành động khác xen vào (was/were V-ing when V2).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC085–VOC088 | GRM18 | LIS20 | QBK100–QBK103",
+      "linked": {
+        "voc": [
+          "VOC085",
+          "VOC086",
+          "VOC087",
+          "VOC088"
+        ],
+        "grm": [
+          "GRM18"
+        ],
+        "lis": [
+          "LIS20"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK100",
+          "QBK101",
+          "QBK102",
+          "QBK103"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC085–088. 3) Học GRM18 (Past Continuous + phối hợp thì when/while). 4) Nghe LIS20 (Part 2 bẫy đồng âm & gián tiếp). 5) Làm 4 câu Part 5 QBK100–103. 6) Phân tích lỗi.",
+      "materials": "LICH_ON_TAP, VOC085–088, GRM18, LIS20, QBK100–103.",
+      "output": "Vận dụng chính xác sự phối hợp Past Continuous & Past Simple trong câu kể sự cố công việc.",
+      "criteria": "Đạt >=80% GRM18 & >=3/4 câu QBK100–103.",
+      "milestone": "Không"
+    },
+    {
+      "day": 23,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Thì Quá khứ hoàn thành (Past Perfect) ở mức cần thiết cho TOEIC",
+      "objective": "Nhận diện sự việc xảy ra trước một mốc/hành động khác trong quá khứ (had + V3) với by the time / before / after.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC089–VOC092 | GRM19 | LIS21 | RDG13",
+      "linked": {
+        "voc": [
+          "VOC089",
+          "VOC090",
+          "VOC091",
+          "VOC092"
+        ],
+        "grm": [
+          "GRM19"
+        ],
+        "lis": [
+          "LIS21"
+        ],
+        "rdg": [
+          "RDG13"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC089–092. 3) Học GRM19 (Past Perfect + so sánh trục thời gian với Past Simple). 4) Nghe hội thoại công sở ngắn đầu tiên LIS21 (Part 3 nền tảng). 5) Đọc quảng cáo dịch vụ RDG13. 6) Sửa lỗi.",
+      "materials": "LICH_ON_TAP, VOC089–092, GRM19, LIS21, RDG13.",
+      "output": "Dùng đúng Past Perfect trong câu có 2 mốc quá khứ; làm quen nhịp hội thoại 2 người LIS21.",
+      "criteria": "Đạt >=80% GRM19; trả lời đúng >=2/3 câu LIS21 & >=80% RDG13.",
+      "milestone": "Không"
+    },
+    {
+      "day": 24,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Các dạng diễn đạt Tương lai (will / be going to / Present Continuous / Timetable)",
+      "objective": "Phân biệt sắc thái quyết định tức thời (will), dự định (be going to), lịch hẹn cố định (Present Continuous) và lịch trình tàu/họp (Present Simple).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC093–VOC096 | GRM20 | LIS22 | QBK019–QBK024",
+      "linked": {
+        "voc": [
+          "VOC093",
+          "VOC094",
+          "VOC095",
+          "VOC096"
+        ],
+        "grm": [
+          "GRM20"
+        ],
+        "lis": [
+          "LIS22"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK019",
+          "QBK020",
+          "QBK021",
+          "QBK022",
+          "QBK023",
+          "QBK024"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC093–096 (du lịch & đặt chỗ). 3) Học GRM20 (Future Forms + mệnh đề thời gian when/until không dùng will!). 4) Nghe LIS22 (hội thoại đặt lịch/khách sạn). 5) Làm 6 câu Part 2 QBK019–024. 6) Ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC093–096, GRM20, LIS22, QBK019–024.",
+      "output": "Không bao giờ dùng 'will' sai trong mệnh đề trạng ngữ thời gian (when/before/as soon as).",
+      "criteria": "Đạt >=80% GRM20 & >=5/6 câu QBK019–024.",
+      "milestone": "Không"
+    },
+    {
+      "day": 25,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Sự hòa hợp Chủ ngữ – Động từ (Subject-Verb Agreement — Trọng tâm TOEIC Part 5)",
+      "objective": "Xác định đúng chủ ngữ thật trong câu dài có cụm giới từ, each/every, a number of vs the number of, either...or.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC097–VOC100 | GRM21 | LIS23 | RDG14",
+      "linked": {
+        "voc": [
+          "VOC097",
+          "VOC098",
+          "VOC099",
+          "VOC100"
+        ],
+        "grm": [
+          "GRM21"
+        ],
+        "lis": [
+          "LIS23"
+        ],
+        "rdg": [
+          "RDG14"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC097–100 (tài chính & hóa đơn). 3) Học GRM21 (8 quy tắc S-V Agreement trọng yếu nhất trong TOEIC). 4) Nghe LIS23 (hội thoại ngân sách/mua sắm). 5) Đọc hóa đơn & chứng từ RDG14. 6) Quiz S-V & sửa lỗi.",
+      "materials": "LICH_ON_TAP, VOC097–100, GRM21, LIS23, RDG14.",
+      "output": "Gạch bỏ được cụm giới từ gây nhiễu để chia đúng động từ số ít/số nhiều.",
+      "criteria": "Đạt >=85% bài tập GRM21; đọc hiểu chính xác các con số trên hóa đơn RDG14.",
+      "milestone": "Không"
+    },
+    {
+      "day": 26,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Động từ khuyết thiếu (Modal Verbs: can/could/may/might/must/should/have to)",
+      "objective": "Nắm sắc thái lịch sự, nghĩa vụ, suy đoán của Modal Verbs và quy tắc bất biến Modal + V0 (hoặc Modal + be + V3).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC101–VOC104 | GRM22 | LIS24 | QBK104–QBK107",
+      "linked": {
+        "voc": [
+          "VOC101",
+          "VOC102",
+          "VOC103",
+          "VOC104"
+        ],
+        "grm": [
+          "GRM22"
+        ],
+        "lis": [
+          "LIS24"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK104",
+          "QBK105",
+          "QBK106",
+          "QBK107"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC101–104 (quy định & an toàn công sở). 3) Học GRM22 (Modal Verbs + phân biệt mustn't vs don't have to). 4) Nghe LIS24 (hội thoại xử lý sự cố thiết bị). 5) Làm 4 câu Part 5 QBK104–107. 6) Ghi lỗi.",
+      "materials": "LICH_ON_TAP, VOC101–104, GRM22, LIS24, QBK104–107.",
+      "output": "Hiểu chính xác các câu quy định/nhắc nhở công sở sử dụng must/should/may/must not.",
+      "criteria": "Đạt >=80% GRM22 & >=3/4 câu QBK104–107.",
+      "milestone": "Không"
+    },
+    {
+      "day": 27,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Danh động từ (Gerunds — V-ing) & Động từ đi kèm V-ing",
+      "objective": "Sử dụng V-ing làm chủ ngữ, tân ngữ sau giới từ và sau các động từ TOEIC kinh điển (consider, avoid, suggest, postpone, finish).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC105–VOC108 | GRM23 | LIS25 | RDG15",
+      "linked": {
+        "voc": [
+          "VOC105",
+          "VOC106",
+          "VOC107",
+          "VOC108"
+        ],
+        "grm": [
+          "GRM23"
+        ],
+        "lis": [
+          "LIS25"
+        ],
+        "rdg": [
+          "RDG15"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC105–108. 3) Học GRM23 (Gerunds + cụm giới từ dễ nhầm 'look forward to V-ing', 'be committed to V-ing'). 4) Nghe LIS25 (hội thoại 3 người cơ bản). 5) Đọc thông báo nội quy RDG15. 6) Phân tích lỗi.",
+      "materials": "LICH_ON_TAP, VOC105–108, GRM23, LIS25, RDG15.",
+      "output": "Nhận diện ngay vị trí cần V-ing sau giới từ và 15 động từ thường gặp nhất.",
+      "criteria": "Đạt >=80% GRM23 & RDG15.",
+      "milestone": "Không"
+    },
+    {
+      "day": 28,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Động từ nguyên mẫu (Infinitives: to-V & V0) & So sánh Gerund vs Infinitive",
+      "objective": "Phân biệt cấu trúc V + to-V (decide, plan, agree, afford, offer), V + O + to-V (encourage, remind, require) và nhóm đổi nghĩa (remember/stop/try).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC109–VOC112 | GRM24 & GRM25 | LIS26 | RDG16",
+      "linked": {
+        "voc": [
+          "VOC109",
+          "VOC110",
+          "VOC111",
+          "VOC112"
+        ],
+        "grm": [
+          "GRM24",
+          "GRM25"
+        ],
+        "lis": [
+          "LIS26"
+        ],
+        "rdg": [
+          "RDG16"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC109–112. 3) Học GRM24 & GRM25 (Infinitives + bảng so sánh Gerund vs Infinitive). 4) Nghe LIS26 (hội thoại kèm bảng lịch). 5) Đọc thư mời sự kiện RDG16. 6) Tổng kết Tuần 4 trên WEEKLY_REVIEW.",
+      "materials": "LICH_ON_TAP, VOC109–112, GRM24–25, LIS26, RDG16, WEEKLY_REVIEW (Tuần 4).",
+      "output": "Phân biệt rạch ròi V-ing và to-V, đặc biệt cấu trúc 'to-V chỉ mục đích' và 'look forward to V-ing'.",
+      "criteria": "Đạt >=80% bài tập GRM24–25; hoàn thành WEEKLY_REVIEW Tuần 4.",
+      "milestone": "Không"
+    },
+    {
+      "day": 29,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "So sánh hơn & So sánh nhất (Comparatives & Superlatives) + Từ nhấn mạnh",
+      "objective": "Thành thạo so sánh tính từ/trạng từ ngắn & dài, bất quy tắc (good/better/best), so sánh bằng (as...as) và trạng từ nhấn mạnh (much/far/significantly).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC113–VOC116 | GRM26 | LIS27 | QBK108–QBK111",
+      "linked": {
+        "voc": [
+          "VOC113",
+          "VOC114",
+          "VOC115",
+          "VOC116"
+        ],
+        "grm": [
+          "GRM26"
+        ],
+        "lis": [
+          "LIS27"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK108",
+          "QBK109",
+          "QBK110",
+          "QBK111"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC113–116 (bán hàng & tiếp thị). 3) Học GRM26 (Comparatives & Superlatives + lỗi sai 'very better'). 4) Nghe LIS27 (hội thoại so sánh phương án). 5) Làm 4 câu Part 5 QBK108–111. 6) Ôn chuẩn bị mốc Ngày 30.",
+      "materials": "LICH_ON_TAP, VOC113–116, GRM26, LIS27, QBK108–111.",
+      "output": "Dùng chuẩn mọi dạng so sánh và trạng từ nhấn mạnh (much more efficient, by far the largest).",
+      "criteria": "Đạt >=80% GRM26 & >=3/4 câu QBK108–111.",
+      "milestone": "Không"
+    },
+    {
+      "day": 30,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "KIỂM TRA MỐC NGÀY 30 + Câu Bị động (Passive Voice — Chuẩn TOEIC)",
+      "objective": "Kiểm định toàn bộ nửa đầu Giai đoạn 2 (Present Perfect -> Comparisons) và nắm chắc bản chất Câu Bị động (be + V3).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 25,
+        "listening": 25,
+        "reading": 20,
+        "reviewError": 40,
+        "total": 150
+      },
+      "linkedCodes": "KIEM_TRA (TEST_D30 — 12 câu) | VOC117–VOC120 | GRM27 | LIS28",
+      "linked": {
+        "voc": [
+          "VOC117",
+          "VOC118",
+          "VOC119",
+          "VOC120"
+        ],
+        "grm": [
+          "GRM27"
+        ],
+        "lis": [
+          "LIS28"
+        ],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "TEST_D30"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS 20p (chú ý ngày đầu tiên chuẩn bị chạm mốc D+30 vào ngày 31!). 2) Học VOC117–120 (20p). 3) Học GRM27 Câu Bị động (25p). 4) Nghe bài nói thông báo ngắn đầu tiên LIS28 (25p). 5) Ôn nhanh từ vựng (20p). 6) Làm TEST_D30 bấm giờ -> chấm điểm -> cập nhật ADAPTIVE_MILESTONE Mốc 30.",
+      "materials": "TEST_D30 (12 câu tại KIEM_TRA), VOC117–120, GRM27, LIS28.",
+      "output": "Hoàn thành Milestone Ngày 30; phân biệt rõ Chủ động (có tân ngữ sau V) vs Bị động (không có tân ngữ sau V).",
+      "criteria": "Đạt >=75% TEST_D30 (Listening >=70%, Reading/Grammar >=75%).",
+      "milestone": "TEST_D30"
+    },
+    {
+      "day": 31,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Mốc Ôn D+30 Đầu Tiên + Mệnh đề Quan hệ (Relative Clauses: who/whom/which/that/whose)",
+      "objective": "Kiểm chứng độ bền trí nhớ dài hạn D+30 và làm chủ đại từ quan hệ để đọc hiểu câu dài trong email/bài báo.",
+      "alloc": {
+        "vocabReview": 25,
+        "vocabNew": 20,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "LICH_ON_TAP (D+30 VOC001–004) | VOC121–VOC124 | GRM28 | LIS29 | RDG17",
+      "linked": {
+        "voc": [
+          "VOC001",
+          "VOC121",
+          "VOC122",
+          "VOC123",
+          "VOC124"
+        ],
+        "grm": [
+          "GRM28"
+        ],
+        "lis": [
+          "LIS29"
+        ],
+        "rdg": [
+          "RDG17"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ưu tiên ôn D+30 cho nhóm VOC001–004 để mở khóa trạng thái Mastered đầu tiên! 2) Học VOC121–124. 3) Học GRM28 (who/whom/which/whose/where/when + mệnh đề có dấu phẩy không dùng 'that'). 4) Nghe bài nói voicemail LIS29. 5) Đọc bài báo kinh doanh ngắn RDG17. 6) Ghi lỗi.",
+      "materials": "LICH_ON_TAP (gồm D+30 đầu tiên), VOC121–124, GRM28, LIS29, RDG17.",
+      "output": "Xác nhận các từ đạt chuẩn Mastered đầu tiên qua D+30; chọn đúng đại từ quan hệ kể cả 'whose + N'.",
+      "criteria": "Tỷ lệ nhớ D+30 >=75%; đạt >=80% GRM28 & RDG17.",
+      "milestone": "Không"
+    },
+    {
+      "day": 32,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Câu Điều kiện cơ bản (Conditionals Types 0, 1, 2) & Liên từ điều kiện (unless / provided that)",
+      "objective": "Nắm chắc công thức và ngữ cảnh thực tế của Câu Điều kiện loại 0, 1, 2 thường xuất hiện trong chính sách/hợp đồng TOEIC.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC125–VOC128 | GRM29 | LIS30 | QBK112–QBK114",
+      "linked": {
+        "voc": [
+          "VOC125",
+          "VOC126",
+          "VOC127",
+          "VOC128"
+        ],
+        "grm": [
+          "GRM29"
+        ],
+        "lis": [
+          "LIS30"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK112",
+          "QBK113",
+          "QBK114"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS (gồm D+30). 2) Học VOC125–128 (hợp đồng & chính sách). 3) Học GRM29 (Conditionals 0/1/2 + unless = if...not). 4) Nghe thông báo công cộng LIS30. 5) Làm 3 câu Part 5 QBK112–114 & phân tích 4 lựa chọn. 6) Ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC125–128, GRM29, LIS30, QBK112–114.",
+      "output": "Chia chuẩn 2 vế câu điều kiện loại 1 & 2; hiểu chính xác điều khoản bảo hành/hoàn tiền.",
+      "criteria": "Đạt >=80% GRM29 & 3/3 câu QBK112–114.",
+      "milestone": "Không"
+    },
+    {
+      "day": 33,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Liên từ đẳng lập & Liên từ phụ thuộc (Conjunctions: FANBOYS, although, because, while, once)",
+      "objective": "Phân biệt Liên từ (+ S + V) với Giới từ (+ N/V-ing) — bẫy tần suất cực cao trong TOEIC Part 5–6.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC129–VOC132 | GRM30 | LIS31 | RDG18",
+      "linked": {
+        "voc": [
+          "VOC129",
+          "VOC130",
+          "VOC131",
+          "VOC132"
+        ],
+        "grm": [
+          "GRM30"
+        ],
+        "lis": [
+          "LIS31"
+        ],
+        "rdg": [
+          "RDG18"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC129–132 (vận chuyển & kho bãi). 3) Học GRM30 (bảng đối chiếu although vs despite, because vs because of, while vs during). 4) Nghe bài phát biểu/giới thiệu LIS31. 5) Đọc email khiếu nại giao hàng RDG18. 6) Sửa lỗi.",
+      "materials": "LICH_ON_TAP, VOC129–132, GRM30, LIS31, RDG18.",
+      "output": "Giải quyết dứt điểm dạng bài Liên từ vs Giới từ trong dưới 15 giây/câu.",
+      "criteria": "Đạt >=85% GRM30; đọc hiểu chính xác nguyên nhân–giải pháp trong RDG18.",
+      "milestone": "Không"
+    },
+    {
+      "day": 34,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Giới từ nâng cao trong công sở (Prepositions: regarding, throughout, within, prior to, due to)",
+      "objective": "Thành thạo bộ giới từ học thuật/thương mại xuất hiện dày đặc trong văn bản TOEIC và cụm tính từ/động từ + giới từ cố định.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC133–VOC136 | GRM31 | LIS32 | QBK025–QBK030",
+      "linked": {
+        "voc": [
+          "VOC133",
+          "VOC134",
+          "VOC135",
+          "VOC136"
+        ],
+        "grm": [
+          "GRM31"
+        ],
+        "lis": [
+          "LIS32"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK025",
+          "QBK026",
+          "QBK027",
+          "QBK028",
+          "QBK029",
+          "QBK030"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC133–136. 3) Học GRM31 (giới từ công sở + Collocations V/Adj + Prep: comply with, eligible for, responsible for). 4) Nghe LIS32 (hướng dẫn sự kiện). 5) Luyện 6 câu Part 2 QBK025–030. 6) Sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC133–136, GRM31, LIS32, QBK025–030.",
+      "output": "Thuộc 15 cụm giới từ công sở trọng điểm; phân biệt within (trong vòng) vs throughout (xuyên suốt).",
+      "criteria": "Đạt >=80% GRM31 & >=5/6 câu QBK025–030.",
+      "milestone": "Không"
+    },
+    {
+      "day": 35,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Mệnh đề, Câu ghép & Câu phức (Clauses, Compound & Complex Sentences)",
+      "objective": "Tách mạch mệnh đề chính (Independent) và mệnh đề phụ (Dependent: Noun/Adjective/Adverb Clauses) để không bị rối khi đọc câu 25–30 từ.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC137–VOC140 | GRM32 | LIS33 | RDG19",
+      "linked": {
+        "voc": [
+          "VOC137",
+          "VOC138",
+          "VOC139",
+          "VOC140"
+        ],
+        "grm": [
+          "GRM32"
+        ],
+        "lis": [
+          "LIS33"
+        ],
+        "rdg": [
+          "RDG19"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC137–140. 3) Học GRM32 (cấu trúc câu đơn/ghép/phức + mệnh đề danh từ that/whether/what). 4) Nghe LIS33 (bản tin/quảng cáo). 5) Đọc bài báo doanh nghiệp RDG19 phân tích cấu trúc câu dài. 6) Tổng kết Tuần 5 trên WEEKLY_REVIEW.",
+      "materials": "LICH_ON_TAP, VOC137–140, GRM32, LIS33, RDG19, WEEKLY_REVIEW (Tuần 5).",
+      "output": "Tách đúng mệnh đề chính–phụ của 5 câu phức dài trong RDG19; hoàn thành báo cáo Tuần 5.",
+      "criteria": "Đạt >=80% GRM32 & RDG19; hoàn thành WEEKLY_REVIEW Tuần 5.",
+      "milestone": "Không"
+    },
+    {
+      "day": 36,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Hệ thống hóa Word Family, Hậu tố Từ loại & Chiến thuật mở rộng vốn từ",
+      "objective": "Làm chủ bản đồ hậu tố (-tion/-ment/-ity, -ive/-ous/-able, -ize/-ify, -ly) và nhận diện ngoại lệ hay bẫy (timely, costly, proposal, representative).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC141–VOC144 | GRM33 | LIS34 | QBK079–QBK084",
+      "linked": {
+        "voc": [
+          "VOC141",
+          "VOC142",
+          "VOC143",
+          "VOC144"
+        ],
+        "grm": [
+          "GRM33"
+        ],
+        "lis": [
+          "LIS34"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK079",
+          "QBK080",
+          "QBK081",
+          "QBK082",
+          "QBK083",
+          "QBK084"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC141–144 (CNTT & kỹ thuật). 3) Học GRM33 (Word Forms & Suffixes + 10 từ đuôi dễ nhầm trong TOEIC). 4) Nghe LIS34 (bài nói kèm bảng lịch). 5) Làm 6 câu Part 5 QBK079–084 chuyên Word Form. 6) Ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC141–144, GRM33, LIS34, QBK079–084.",
+      "output": "Nhận diện đúng từ loại qua hậu tố và giải thích được 10 ngoại lệ (timely/friendly là Adj, proposal/approval là N).",
+      "criteria": "Đạt >=85% GRM33 & >=5/6 câu Word Form QBK079–084.",
+      "milestone": "Không"
+    },
+    {
+      "day": 37,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Collocations, Phrasal Verbs & Đồng nghĩa/Trái nghĩa trong tiếng Anh công sở",
+      "objective": "Học cách ghép từ tự nhiên như người bản xứ (meet a deadline, reach an agreement, call off, fill out, carry out) thay vì dịch từng chữ.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 30,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC145–VOC148 | Ôn Collocations VOC081–144 | LIS35 | RDG20",
+      "linked": {
+        "voc": [
+          "VOC145",
+          "VOC146",
+          "VOC147",
+          "VOC148",
+          "VOC081"
+        ],
+        "grm": [],
+        "lis": [
+          "LIS35"
+        ],
+        "rdg": [
+          "RDG20"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC145–148. 3) Tổng hợp 25 Collocations & Phrasal Verbs cốt lõi từ TU_VUNG, tập đặt câu ngữ cảnh văn phòng. 4) Nghe LIS35 (bài họp nội bộ). 5) Đọc mẫu đơn & hướng dẫn RDG20. 6) Quiz Collocations & ghi lỗi.",
+      "materials": "LICH_ON_TAP, VOC145–148, TU_VUNG (Collocations), LIS35, RDG20.",
+      "output": "Sử dụng đúng 20 Collocations/Phrasal Verbs trong ngữ cảnh; hiểu đúng 100% câu hỏi RDG20.",
+      "criteria": "Đạt >=80% bài tập Collocations & RDG20.",
+      "milestone": "Không"
+    },
+    {
+      "day": 38,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Đọc hiểu Email, Thông báo & Quảng cáo (Business Reading Fluency)",
+      "objective": "Đọc hiểu nhanh các thể loại văn bản công sở ngắn mà không cần dịch 100% từng từ sang tiếng Việt.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 30,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC149–VOC152 | GRM34 (Participles V-ing/V-ed) | LIS36 | RDG21",
+      "linked": {
+        "voc": [
+          "VOC149",
+          "VOC150",
+          "VOC151",
+          "VOC152"
+        ],
+        "grm": [
+          "GRM34"
+        ],
+        "lis": [
+          "LIS36"
+        ],
+        "rdg": [
+          "RDG21"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC149–152 (nhà hàng & sự kiện). 3) Học GRM34 (Phân từ V-ing vs V-ed làm tính từ: interested vs interesting, updated report). 4) Nghe LIS36 (bài nói tổng hợp). 5) Đọc chuỗi tin nhắn công sở RDG21. 6) Phân tích lỗi.",
+      "materials": "LICH_ON_TAP, VOC149–152, GRM34, LIS36, RDG21.",
+      "output": "Phân biệt chuẩn tính từ phân từ V-ing (gây ra) vs V-ed (chịu tác động); đọc hiểu chuỗi chat RDG21.",
+      "criteria": "Đạt >=80% GRM34 & RDG21; hoàn thành đủ 36/36 bài nền tảng trên LUYEN_NGHE.",
+      "milestone": "Không"
+    },
+    {
+      "day": 39,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "Tổng ôn Giai đoạn 2 (Ngữ pháp GRM17–GRM34 + Hội thoại & Văn bản ngắn)",
+      "objective": "Củng cố toàn bộ nền tảng Basic English, xử lý sạch lỗi lặp lại trước bài thi chuyển giai đoạn Ngày 40.",
+      "alloc": {
+        "vocabReview": 25,
+        "vocabNew": 20,
+        "grammar": 30,
+        "listening": 25,
+        "reading": 25,
+        "reviewError": 25,
+        "total": 150
+      },
+      "linkedCodes": "VOC153–VOC156 | Ôn GRM17–34 | QBK037–QBK042 | ERROR_NOTEBOOK",
+      "linked": {
+        "voc": [
+          "VOC153",
+          "VOC154",
+          "VOC155",
+          "VOC156"
+        ],
+        "grm": [
+          "GRM17"
+        ],
+        "lis": [],
+        "rdg": [],
+        "qbk": [
+          "QBK037",
+          "QBK038",
+          "QBK039",
+          "QBK040",
+          "QBK041",
+          "QBK042"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Xử lý sạch 100% từ 'Quá hạn' và 'Relearning' trên LICH_ON_TAP (25p). 2) Học VOC153–156 (20p). 3) Ôn lại tất cả lỗi ngữ pháp thuộc GRM17–34 trong ERROR_NOTEBOOK (30p). 4) Luyện 2 hội thoại Part 3 QBK037–042 (25p). 5) Đọc lại RDG12–RDG21 (25p). 6) Mini-quiz chuẩn bị Mốc 40 (25p).",
+      "materials": "LICH_ON_TAP, VOC153–156, ERROR_NOTEBOOK, QBK037–042.",
+      "output": "Sạch nợ ôn tập SRS; hệ thống hóa xong toàn bộ ngữ pháp Basic English.",
+      "criteria": "0 từ quá hạn; tỷ lệ nhớ D+7 và D+30 >=75%.",
+      "milestone": "Không"
+    },
+    {
+      "day": 40,
+      "phase": "Giai đoạn 2: Basic English",
+      "topic": "KIỂM TRA CHUYỂN GIAI ĐOẠN NGÀY 40 (KẾT THÚC BASIC ENGLISH)",
+      "objective": "Xác nhận người học đã đủ nền tảng ngôn ngữ thực chất để bước vào Giai đoạn 3 (TOEIC Foundation).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 20,
+        "listening": 25,
+        "reading": 25,
+        "reviewError": 40,
+        "total": 150
+      },
+      "linkedCodes": "KIEM_TRA (TEST_D40 — 12 câu) | VOC157–VOC160 | ADAPTIVE_MILESTONE (Mốc 40)",
+      "linked": {
+        "voc": [
+          "VOC157",
+          "VOC158",
+          "VOC159",
+          "VOC160"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "TEST_D40"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS (20p). 2) Học VOC157–160 (20p). 3) Ôn bảng lỗi sai trọng yếu (20p). 4) Nghe ôn shadowing 1 đoạn hội thoại (25p). 5) Đọc ôn 1 email thương mại (25p). 6) Làm TEST_D40 bấm giờ -> chấm điểm riêng Listening & Reading -> kiểm tra cảnh báo tiến độ 700+ trên ADAPTIVE_MILESTONE Mốc 40.",
+      "materials": "TEST_D40 (12 câu tại KIEM_TRA), VOC157–160, ADAPTIVE_MILESTONE.",
+      "output": "Hoàn thành Milestone Ngày 40; nhận đánh giá trung thực mức độ sẵn sàng bước vào luyện thi TOEIC.",
+      "criteria": "Đạt >=75% TEST_D40 (Listening >=70%, Reading >=75%). Nếu <55% hệ thống cảnh báo điều chỉnh lộ trình 700+.",
+      "milestone": "TEST_D40"
+    },
+    {
+      "day": 41,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Làm quen định dạng TOEIC + Chiến lược chuyên sâu Part 1 (Photographs)",
+      "objective": "Hiểu cấu trúc 6 câu Part 1 chính thức của ETS, thành thạo quy trình 3 giây quan sát ảnh và tránh 4 nhóm bẫy kinh điển.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 35,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC161–VOC164 | Bảng chiến lược Part 1 | GRM35 (Rút gọn mệnh đề) | QBK001–QBK012",
+      "linked": {
+        "voc": [
+          "VOC161",
+          "VOC162",
+          "VOC163",
+          "VOC164"
+        ],
+        "grm": [
+          "GRM35"
+        ],
+        "lis": [],
+        "rdg": [],
+        "qbk": [
+          "QBK001",
+          "QBK002",
+          "QBK003",
+          "QBK004",
+          "QBK005",
+          "QBK006",
+          "QBK007",
+          "QBK008",
+          "QBK009",
+          "QBK010",
+          "QBK011",
+          "QBK012"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC161–164 (động từ mô tả hành động & vị trí Part 1). 3) Học GRM35 (Rút gọn mệnh đề quan hệ/trạng ngữ). 4) Đọc kỹ chiến lược Part 1 + luyện trọn bộ 12 câu Part 1 QBK001–012 kèm Shadowing. 5) Đọc bài văn bản công sở RDG22. 6) Phân tích bẫy Part 1 vào ERROR_NOTEBOOK.",
+      "materials": "LICH_ON_TAP, VOC161–164, GRM35, QBK001–012 (12 câu Part 1), RDG22.",
+      "output": "Nắm trọn quy trình giải Part 1 trong đúng nhịp audio; phân biệt chính xác is V-ing vs is being V3 vs is V3.",
+      "criteria": "Đạt >=9/12 câu Part 1 (75%); đạt >=80% GRM35.",
+      "milestone": "Không"
+    },
+    {
+      "day": 42,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 2 — Phần 1: Wh-Questions & Câu hỏi lựa chọn",
+      "objective": "Xây dựng phản xạ bắt từ để hỏi trong 0,5 giây đầu tiên và loại trừ bẫy lặp từ trong Part 2 (25 câu).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 35,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC165–VOC168 | Bảng chiến lược Part 2 | GRM36 (Cấu trúc song song) | QBK013–QBK024",
+      "linked": {
+        "voc": [
+          "VOC165",
+          "VOC166",
+          "VOC167",
+          "VOC168"
+        ],
+        "grm": [
+          "GRM36"
+        ],
+        "lis": [],
+        "rdg": [],
+        "qbk": [
+          "QBK013",
+          "QBK014",
+          "QBK015",
+          "QBK016",
+          "QBK017",
+          "QBK018",
+          "QBK019",
+          "QBK020",
+          "QBK021",
+          "QBK022",
+          "QBK023",
+          "QBK024"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC165–168. 3) Học GRM36 (Parallel Structure: both...and, not only...but also). 4) Luyện 12 câu Part 2 QBK013–024, luyện kỹ thuật che transcript và ghi lại lý do loại 2 phương án sai. 5) Đọc thư thương mại RDG23. 6) Tổng kết Tuần 6 trên WEEKLY_REVIEW.",
+      "materials": "LICH_ON_TAP, VOC165–168, GRM36, QBK013–024 (12 câu Part 2), RDG23, WEEKLY_REVIEW (Tuần 6).",
+      "output": "Nhận diện 100% loại câu hỏi Wh-/Choice; hoàn thành báo cáo Tuần 6.",
+      "criteria": "Đạt >=9/12 câu Part 2; đạt >=80% GRM36; hoàn thành WEEKLY_REVIEW Tuần 6.",
+      "milestone": "Không"
+    },
+    {
+      "day": 43,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 2 — Phần 2: Câu hỏi Yes/No, Tag, Phủ định & Câu trả lời gián tiếp",
+      "objective": "Xử lý thành thạo các câu hỏi khó nửa sau Part 2 (câu phát biểu Statement và câu phản hồi gián tiếp không chứa Yes/No).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 35,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC169–VOC172 | GRM37 (Trạng từ liên kết) | QBK025–QBK036 | RDG24",
+      "linked": {
+        "voc": [
+          "VOC169",
+          "VOC170",
+          "VOC171",
+          "VOC172"
+        ],
+        "grm": [
+          "GRM37"
+        ],
+        "lis": [],
+        "rdg": [
+          "RDG24"
+        ],
+        "qbk": [
+          "QBK025",
+          "QBK026",
+          "QBK027",
+          "QBK028",
+          "QBK029",
+          "QBK030",
+          "QBK031",
+          "QBK032",
+          "QBK033",
+          "QBK034",
+          "QBK035",
+          "QBK036"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC169–172. 3) Học GRM37 (Conjunctive Adverbs: however, therefore, moreover, nevertheless + dấu chấm phẩy). 4) Luyện 12 câu Part 2 nâng cao QBK025–036 + phân tích 5 kiểu trả lời gián tiếp hay gặp. 5) Đọc RDG24 (thông báo chính sách). 6) Ghi lỗi.",
+      "materials": "LICH_ON_TAP, VOC169–172, GRM37, QBK025–036 (12 câu Part 2), RDG24.",
+      "output": "Không còn hoang mang trước câu trả lời gián tiếp Part 2; phân biệt rạch ròi however vs although vs despite.",
+      "criteria": "Đạt >=9/12 câu Part 2; đạt >=80% GRM37.",
+      "milestone": "Không"
+    },
+    {
+      "day": 44,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 3 — Phần 1: Quy trình đọc trước câu hỏi & Hội thoại 2 người",
+      "objective": "Thành thạo kỹ thuật đọc nhanh 3 câu hỏi trước khi audio chạy và theo dõi luồng thông tin 3 tầng trong Part 3 (39 câu).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 35,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC173–VOC176 | Bảng chiến lược Part 3 | GRM38 (Điều kiện loại 3 & Đảo ngữ) | QBK037–QBK048",
+      "linked": {
+        "voc": [
+          "VOC173",
+          "VOC174",
+          "VOC175",
+          "VOC176"
+        ],
+        "grm": [
+          "GRM38"
+        ],
+        "lis": [],
+        "rdg": [],
+        "qbk": [
+          "QBK037",
+          "QBK038",
+          "QBK039",
+          "QBK040",
+          "QBK041",
+          "QBK042",
+          "QBK043",
+          "QBK044",
+          "QBK045",
+          "QBK046",
+          "QBK047",
+          "QBK048"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC173–176 (vận hành văn phòng & kỹ thuật). 3) Học GRM38 (Conditional Type 3 & Inverted Conditionals: Should/Were/Had). 4) Luyện 4 đoạn hội thoại Part 3 (12 câu QBK037–048) tập bấm 8 giây đọc trước câu hỏi. 5) Đọc bài RDG25. 6) Ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC173–176, GRM38, QBK037–048 (12 câu Part 3), RDG25.",
+      "output": "Áp dụng trôi chảy nhịp 8 giây đọc trước câu hỏi; nhận diện cấu trúc đảo ngữ 'Should you have any questions'.",
+      "criteria": "Đạt >=9/12 câu Part 3; đạt >=80% GRM38.",
+      "milestone": "Không"
+    },
+    {
+      "day": 45,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 3 — Phần 2: Hội thoại 3 người, Câu Ngụ ý & Kết hợp Biểu đồ",
+      "objective": "Giải quyết tự tin 2 dạng câu hỏi đặc trưng của TOEIC phiên bản mới: câu suy luận câu trích dẫn ('What does the speaker mean when he says...') và câu tra bảng/biểu đồ.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 35,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC177–VOC180 | GRM39 (Thức giả định & Câu tường thuật) | QBK049–QBK060 | RDG26",
+      "linked": {
+        "voc": [
+          "VOC177",
+          "VOC178",
+          "VOC179",
+          "VOC180"
+        ],
+        "grm": [
+          "GRM39"
+        ],
+        "lis": [],
+        "rdg": [
+          "RDG26"
+        ],
+        "qbk": [
+          "QBK049",
+          "QBK050",
+          "QBK051",
+          "QBK052",
+          "QBK053",
+          "QBK054",
+          "QBK055",
+          "QBK056",
+          "QBK057",
+          "QBK058",
+          "QBK059",
+          "QBK060"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC177–180 (logistics & xuất nhập khẩu). 3) Học GRM39 (Subjunctive: recommend/insist/essential that S + V0). 4) Luyện 4 đoạn Part 3 nâng cao (12 câu QBK049–060 gồm hội thoại 3 người & bảng). 5) Đọc bài RDG26 (Double Passage đầu tiên!). 6) Phân tích lỗi.",
+      "materials": "LICH_ON_TAP, VOC177–180, GRM39, QBK049–060 (12 câu Part 3), RDG26.",
+      "output": "Xử lý chuẩn câu hỏi biểu đồ Part 3 bằng kỹ thuật khớp cột không cần nghe hết mọi con số; làm quen Double Passage.",
+      "criteria": "Đạt >=9/12 câu Part 3; trả lời đúng >=4/5 câu RDG26.",
+      "milestone": "Không"
+    },
+    {
+      "day": 46,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 4 — Phần 1: Tin nhắn thoại, Thông báo & Hướng dẫn",
+      "objective": "Nắm cấu trúc chuẩn 3 phần của bài độc thoại Part 4 (30 câu): Mở bài (ai/ngữ cảnh) – Thân bài (vấn đề/chi tiết) – Kết bài (hành động yêu cầu).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 35,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC181–VOC184 | Bảng chiến lược Part 4 | GRM40 (Thể sai khiến & Câu hỏi gián tiếp) | QBK061–QBK069",
+      "linked": {
+        "voc": [
+          "VOC181",
+          "VOC182",
+          "VOC183",
+          "VOC184"
+        ],
+        "grm": [
+          "GRM40"
+        ],
+        "lis": [],
+        "rdg": [],
+        "qbk": [
+          "QBK061",
+          "QBK062",
+          "QBK063",
+          "QBK064",
+          "QBK065",
+          "QBK066",
+          "QBK067",
+          "QBK068",
+          "QBK069"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC181–184 (khách sạn & hàng không). 3) Học GRM40 (have/get sth done, make/let sb do, câu hỏi gián tiếp không đảo ngữ). 4) Luyện 3 bài nói Part 4 (9 câu QBK061–069) + Transcript Analysis. 5) Đọc RDG27 (Double Passage). 6) Sửa lỗi.",
+      "materials": "LICH_ON_TAP, VOC181–184, GRM40, QBK061–069 (9 câu Part 4), RDG27.",
+      "output": "Bắt đúng thông tin người nói/mục đích trong 2 câu đầu bài nói; phân biệt have sb V0 vs have sth V3.",
+      "criteria": "Đạt >=7/9 câu Part 4; đạt >=80% GRM40.",
+      "milestone": "Không"
+    },
+    {
+      "day": 47,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 4 — Phần 2: Phát thanh, Họp nội bộ & Bài nói kèm Biểu đồ",
+      "objective": "Xử lý hiệu quả tốc độ nói dài không có ngắt lượt ở Part 4 và đối chiếu nhanh thông tin trên bảng lịch/sơ đồ.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 35,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC185–VOC188 | GRM41 (So sánh nâng cao & Từ bổ nghĩa) | QBK070–QBK078 | RDG28",
+      "linked": {
+        "voc": [
+          "VOC185",
+          "VOC186",
+          "VOC187",
+          "VOC188"
+        ],
+        "grm": [
+          "GRM41"
+        ],
+        "lis": [],
+        "rdg": [
+          "RDG28"
+        ],
+        "qbk": [
+          "QBK070",
+          "QBK071",
+          "QBK072",
+          "QBK073",
+          "QBK074",
+          "QBK075",
+          "QBK076",
+          "QBK077",
+          "QBK078"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC185–188 (tài chính & đầu tư). 3) Học GRM41 (the more...the more, no longer, still/already/yet). 4) Luyện 3 bài nói Part 4 nâng cao (9 câu QBK070–078 kèm bảng & ngụ ý). 5) Đọc RDG28 (Triple Passage đầu tiên!). 6) Ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC185–188, GRM41, QBK070–078 (9 câu Part 4), RDG28.",
+      "output": "Làm chủ đủ 4 Part Listening ở cấp độ nền tảng; làm quen kỹ thuật liên kết 3 văn bản trong RDG28.",
+      "criteria": "Đạt >=7/9 câu Part 4; hoàn thành RDG28 đúng >=3/5 câu.",
+      "milestone": "Không"
+    },
+    {
+      "day": 48,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 5 — Phần 1: Phân loại câu hỏi & Tốc độ giải Ngữ pháp 20 giây",
+      "objective": "Nhận diện tức thì 3 nhóm câu hỏi Part 5 (Word Form, Ngữ pháp cấu trúc, Từ vựng) để tối ưu thời gian 10–12 phút cho 30 câu.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 25,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC189–VOC192 | Bảng chiến lược Part 5 | GRM42 (Liên kết đoạn & Điền câu Part 6) | QBK079–QBK093",
+      "linked": {
+        "voc": [
+          "VOC189",
+          "VOC190",
+          "VOC191",
+          "VOC192"
+        ],
+        "grm": [
+          "GRM42"
+        ],
+        "lis": [],
+        "rdg": [],
+        "qbk": [
+          "QBK079",
+          "QBK080",
+          "QBK081",
+          "QBK082",
+          "QBK083",
+          "QBK084",
+          "QBK085",
+          "QBK086",
+          "QBK087",
+          "QBK088",
+          "QBK089",
+          "QBK090",
+          "QBK091",
+          "QBK092",
+          "QBK093"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC189–192. 3) Học GRM42 (Cohesion & Sentence Insertion). 4) Nghe ôn tập 1 bài Part 3 (25p). 5) Luyện bấm giờ 15 câu Part 5 (QBK079–093, giới hạn 6 phút) + phân tích sâu vì sao 3 phương án còn lại sai. 6) Ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC189–192, GRM42, QBK079–093 (15 câu Part 5).",
+      "output": "Hoàn thành xong toàn bộ 42/42 bài giáo trình NGU_PHAP; đạt tốc độ trung bình <=25 giây/câu Part 5.",
+      "criteria": "Đạt >=12/15 câu Part 5 (80%) trong giới hạn 6 phút.",
+      "milestone": "Không"
+    },
+    {
+      "day": 49,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 5 — Phần 2: Từ vựng ngữ cảnh, Collocations & Cặp từ dễ nhầm",
+      "objective": "Giải chính xác các câu Part 5 thuần từ vựng (4 từ cùng từ loại khác nghĩa) bằng ngữ cảnh logic và Collocations.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 25,
+        "reading": 35,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC193–VOC196 | QBK094–QBK108 | LIS25–LIS26 (Shadowing) | WEEKLY_REVIEW (Tuần 7)",
+      "linked": {
+        "voc": [
+          "VOC193",
+          "VOC194",
+          "VOC195",
+          "VOC196"
+        ],
+        "grm": [],
+        "lis": [
+          "LIS25",
+          "LIS26"
+        ],
+        "rdg": [],
+        "qbk": [
+          "QBK094",
+          "QBK095",
+          "QBK096",
+          "QBK097",
+          "QBK098",
+          "QBK099",
+          "QBK100",
+          "QBK101",
+          "QBK102",
+          "QBK103",
+          "QBK104",
+          "QBK105",
+          "QBK106",
+          "QBK107",
+          "QBK108"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC193–196 (chủ đề sản xuất & kiểm định chất lượng). 3) Ôn cặp từ dễ nhầm (economic/economical, considerable/considerate, rise/raise, assure/ensure). 4) Nghe Shadowing LIS25–26 (25p). 5) Luyện bấm giờ 15 câu Part 5 QBK094–108 (6 phút) + phân tích sâu (29p). 6) Tổng kết Tuần 7.",
+      "materials": "LICH_ON_TAP, VOC193–196, QBK094–108 (15 câu Part 5), WEEKLY_REVIEW (Tuần 7).",
+      "output": "Hoàn thành trọn 30 câu Part 5 trong Ngân hàng câu hỏi; phân biệt rõ 10 cặp từ gần hình/gần nghĩa.",
+      "criteria": "Đạt >=12/15 câu Part 5; hoàn thành WEEKLY_REVIEW Tuần 7.",
+      "milestone": "Không"
+    },
+    {
+      "day": 50,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 6 (Text Completion — 16 câu / 4 đoạn)",
+      "objective": "Thành thạo cách đọc mạch văn liên tục và giải chính xác 4 câu điền câu hoàn chỉnh (Sentence Insertion) trong Part 6.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 25,
+        "reading": 35,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC197–VOC200 | Bảng chiến lược Part 6 | QBK109–QBK124 | Ôn GRM42",
+      "linked": {
+        "voc": [
+          "VOC197",
+          "VOC198",
+          "VOC199",
+          "VOC200"
+        ],
+        "grm": [
+          "GRM42"
+        ],
+        "lis": [],
+        "rdg": [],
+        "qbk": [
+          "QBK109",
+          "QBK110",
+          "QBK111",
+          "QBK112",
+          "QBK113",
+          "QBK114",
+          "QBK115",
+          "QBK116",
+          "QBK117",
+          "QBK118",
+          "QBK119",
+          "QBK120",
+          "QBK121",
+          "QBK122",
+          "QBK123",
+          "QBK124"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC197–200 (chăm sóc khách hàng & bảo hành). 3) Ôn kỹ GRM42 về mạch đại từ & từ nối chuyển ý. 4) Nghe ôn Part 4 (25p). 5) Luyện bấm giờ trọn bộ 4 đoạn Part 6 (16 câu QBK109–124 trong 9 phút) + phân tích kỹ dẫn chứng câu trước–sau. 6) Ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC197–200, QBK109–124 (16 câu Part 6).",
+      "output": "Làm chủ kỹ thuật nối mạch câu trước–sau trong Part 6; hoàn thành 16 câu dưới 10 phút.",
+      "criteria": "Đạt >=12/16 câu Part 6 (75%), đặc biệt đúng >=3/4 câu Sentence Insertion.",
+      "milestone": "Không"
+    },
+    {
+      "day": 51,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 7 — Phần 1: Single Passages (Email, Thông báo, Quảng cáo, Tin nhắn)",
+      "objective": "Nắm vững kỹ năng Skimming ý chính, Scanning chi tiết nhanh và nhận diện dẫn chứng chính xác trong Single Passages.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 25,
+        "reading": 40,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC201–VOC204 | Bảng chiến lược Part 7 | QBK125–QBK130 | RDG22–RDG24 (Speed re-read)",
+      "linked": {
+        "voc": [
+          "VOC201",
+          "VOC202",
+          "VOC203",
+          "VOC204"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [
+          "RDG22",
+          "RDG23",
+          "RDG24"
+        ],
+        "qbk": [
+          "QBK125",
+          "QBK126",
+          "QBK127",
+          "QBK128",
+          "QBK129",
+          "QBK130"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC201–204 (tiếp thị số & truyền thông). 3) Ôn cấu trúc câu phức hỗ trợ đọc nhanh (20p). 4) Nghe Part 2 ôn phản xạ nhanh (25p). 5) Luyện Single Passages QBK125–130 bấm giờ + gạch chân dẫn chứng (Exact Quote) cho từng đáp án. 6) Ghi lỗi.",
+      "materials": "LICH_ON_TAP, VOC201–204, QBK125–130 (Single Passages Part 7).",
+      "output": "Trả lời mọi câu Single Passage đều chỉ ra được chính xác dòng dẫn chứng, không đoán mò.",
+      "criteria": "Đạt >=5/6 câu QBK125–130 trong mục tiêu <=6 phút.",
+      "milestone": "Không"
+    },
+    {
+      "day": 52,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 7 — Phần 2: Double Passages (Đối chiếu chéo 2 văn bản)",
+      "objective": "Xác định điểm móc nối giữa 2 văn bản (Email + Bảng giá / Đơn hàng + Hóa đơn) để giải câu hỏi kết hợp (Cross-reference).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 25,
+        "reading": 40,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC205–VOC208 | QBK131–QBK135 | RDG29 (Double Passage) | Ôn ERROR_NOTEBOOK",
+      "linked": {
+        "voc": [
+          "VOC205",
+          "VOC206",
+          "VOC207",
+          "VOC208"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [
+          "RDG29"
+        ],
+        "qbk": [
+          "QBK131",
+          "QBK132",
+          "QBK133",
+          "QBK134",
+          "QBK135"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC205–208 (bất động sản & thuê văn phòng). 3) Ôn 10 lỗi ngữ pháp phổ biến nhất trong ERROR_NOTEBOOK (20p). 4) Nghe Part 3 tốc độ chuẩn (25p). 5) Giải Double Passage QBK131–135 + RDG29 (bấm giờ 5 phút/bộ) và lập bảng đối chiếu thông tin 2 văn bản. 6) Ghi lỗi.",
+      "materials": "LICH_ON_TAP, VOC205–208, QBK131–135 (5 câu Double), RDG29.",
+      "output": "Giải chính xác câu hỏi bắt buộc phải kết hợp thông tin cả 2 văn bản trong thời gian <=5 phút/bộ.",
+      "criteria": "Đạt >=8/10 câu trên 2 bộ Double Passages.",
+      "milestone": "Không"
+    },
+    {
+      "day": 53,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Chiến lược chuyên sâu Part 7 — Phần 3: Triple Passages (Liên kết 3 văn bản)",
+      "objective": "Giữ bình tĩnh và có hệ thống khi xử lý bộ 3 văn bản (thường 1 thông tin cốt lõi ở văn bản 1 + điều chỉnh ở văn bản 2 + xác nhận ở văn bản 3).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 25,
+        "reading": 40,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC209–VOC212 | QBK136–QBK140 | RDG30 (Triple Passage)",
+      "linked": {
+        "voc": [
+          "VOC209",
+          "VOC210",
+          "VOC211",
+          "VOC212"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [
+          "RDG30"
+        ],
+        "qbk": [
+          "QBK136",
+          "QBK137",
+          "QBK138",
+          "QBK139",
+          "QBK140"
+        ],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC209–212 (pháp lý & tuân thủ). 3) Ôn câu đồng nghĩa trong ngữ cảnh (Synonyms in Context) (20p). 4) Nghe Part 4 tốc độ chuẩn (25p). 5) Giải Triple Passage QBK136–140 + RDG30 (bấm giờ 6 phút/bộ) + phân tích kỹ đường đi dẫn chứng. 6) Ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC209–212, QBK136–140 (5 câu Triple), RDG30.",
+      "output": "Hoàn thành trọn 140/140 câu NGAN_HANG_CAU_HOI và 30/30 bài LUYEN_DOC; không còn sợ Triple Passages.",
+      "criteria": "Đạt >=7/10 câu trên 2 bộ Triple Passages.",
+      "milestone": "Không"
+    },
+    {
+      "day": 54,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "Tổng ôn Giai đoạn 3 (Toàn bộ Chiến lược Part 1–7 & Xử lý lỗi sai hệ thống)",
+      "objective": "Rà soát lại chiến lược và thời gian mục tiêu cho cả 7 Part trước bài kiểm tra chuyển giai đoạn Ngày 55.",
+      "alloc": {
+        "vocabReview": 25,
+        "vocabNew": 20,
+        "grammar": 20,
+        "listening": 30,
+        "reading": 30,
+        "reviewError": 25,
+        "total": 150
+      },
+      "linkedCodes": "VOC213–VOC216 | Bảng chiến lược Part 1–7 | ERROR_NOTEBOOK | LICH_ON_TAP",
+      "linked": {
+        "voc": [
+          "VOC213",
+          "VOC214",
+          "VOC215",
+          "VOC216"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Dọn sạch 100% từ 'Quá hạn' và 'Relearning' trên LICH_ON_TAP (25p). 2) Học VOC213–216 (20p). 3) Ôn nhanh các điểm ngữ pháp Part 5–6 hay sai trong ERROR_NOTEBOOK (20p). 4) Luyện lại các câu Listening đã từng sai trong QBK001–078 (30p). 5) Luyện lại các câu Reading đã sai trong QBK079–140 (30p). 6) Lập chiến thuật phân bổ thời gian cho TEST_D55 (25p).",
+      "materials": "LICH_ON_TAP, VOC213–216, ERROR_NOTEBOOK, NGAN_HANG_CAU_HOI (câu sai cũ).",
+      "output": "Sửa dứt điểm >=80% lỗi cũ trong ERROR_NOTEBOOK; thuộc lòng thời gian mục tiêu từng Part.",
+      "criteria": "0 từ quá hạn; không lặp lại quá 2 lỗi cũ khi làm lại câu sai.",
+      "milestone": "Không"
+    },
+    {
+      "day": 55,
+      "phase": "Giai đoạn 3: TOEIC Foundation",
+      "topic": "KIỂM TRA CHUYỂN GIAI ĐOẠN NGÀY 55 (KẾT THÚC TOEIC FOUNDATION — ĐỦ 7 PART)",
+      "objective": "Đánh giá năng lực làm quen trọn vẹn 7 Part TOEIC theo đúng áp lực thời gian trước khi tăng tốc Giai đoạn 4.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 15,
+        "listening": 30,
+        "reading": 30,
+        "reviewError": 35,
+        "total": 150
+      },
+      "linkedCodes": "KIEM_TRA (TEST_D55 — 14 câu đủ Part 1–7) | VOC217–VOC220 | ADAPTIVE_MILESTONE (Mốc 55)",
+      "linked": {
+        "voc": [
+          "VOC217",
+          "VOC218",
+          "VOC219",
+          "VOC220"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "TEST_D55"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS (20p). 2) Học VOC217–220 (20p). 3) Khởi động ngữ pháp nhẹ (15p). 4) Làm phần Listening TEST_D55 + ôn Shadowing (30p). 5) Làm phần Reading TEST_D55 bấm giờ chặt (30p). 6) Chấm điểm tách biệt từng Part 1–7 -> cập nhật ADAPTIVE_MILESTONE Mốc 55 & phân tích toàn bộ lỗi sai (35p).",
+      "materials": "TEST_D55 (14 câu đủ 7 Part tại KIEM_TRA), VOC217–220, ADAPTIVE_MILESTONE.",
+      "output": "Hoàn thành Milestone Ngày 55; xác định chính xác Part Listening yếu nhất và Part Reading yếu nhất.",
+      "criteria": "Đạt >=70% Listening và >=70% Reading trên TEST_D55; ghi nhận đủ đề xuất Adaptive Learning.",
+      "milestone": "TEST_D55"
+    },
+    {
+      "day": 56,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Listening Intensive: Keyword Recognition & Reading Intensive: Skimming & Scanning tốc độ cao",
+      "objective": "Tăng tốc độ bắt từ khóa trọng tâm trong audio dài và định vị thông tin mục tiêu trong bài đọc dài dưới 20 giây.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 35,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC221–VOC224 | Ôn GRM33–35 | Nguồn BBC/VOA + LIS21–24 tốc độ 1.0x | RDG22–25 (Scanning drill)",
+      "linked": {
+        "voc": [
+          "VOC221",
+          "VOC222",
+          "VOC223",
+          "VOC224"
+        ],
+        "grm": [
+          "GRM33"
+        ],
+        "lis": [
+          "LIS21"
+        ],
+        "rdg": [
+          "RDG22"
+        ],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC221–224 (ngân hàng & tài chính). 3) Ôn rút gọn mệnh đề & phân từ phục vụ đọc nhanh (20p). 4) Luyện nghe 1.0x nhận diện từ khóa nội dung (danh từ, động từ chính, số liệu) kết hợp nguồn audio thật BBC/VOA (35p). 5) Bấm giờ Scanning 10 câu chi tiết trên RDG22–25 (30p). 6) Tổng kết Tuần 8.",
+      "materials": "LICH_ON_TAP, VOC221–224, BBC/VOA audio, RDG22–25, WEEKLY_REVIEW (Tuần 8).",
+      "output": "Định vị dẫn chứng bài đọc nhanh hơn 25% so với Giai đoạn 3; hoàn thành báo cáo Tuần 8.",
+      "criteria": "Hoàn thành bài tập Scanning đạt >=85%; hoàn thành WEEKLY_REVIEW Tuần 8.",
+      "milestone": "Không"
+    },
+    {
+      "day": 57,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Listening Intensive: Paraphrasing Masterclass & Reading Intensive: Context Clues",
+      "objective": "Xây dựng sổ cặp diễn đạt tương đương (Paraphrasing) giữa Audio và Đáp án; đoán nghĩa từ mới qua ngữ cảnh mà không cần từ điển.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 35,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC225–VOC228 | Paraphrasing Lab (Part 3–4) | Context Clues Lab (Part 7)",
+      "linked": {
+        "voc": [
+          "VOC225",
+          "VOC226",
+          "VOC227",
+          "VOC228"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC225–228 (quản trị dự án). 3) Học kỹ thuật phân tích cấu trúc câu giúp đoán nghĩa từ mới (20p). 4) Lập danh sách 20 cặp Paraphrasing từ transcript LIS21–36 & QBK037–078 (VD: fix the copier = repair office equipment) (35p). 5) Luyện đoán nghĩa 10 từ ngữ cảnh trong RDG26–30 (30p). 6) Quiz Paraphrasing & ghi lỗi.",
+      "materials": "LICH_ON_TAP, VOC225–228, Transcript LIS21–36, RDG26–30.",
+      "output": "Tạo được bảng 20 cặp Paraphrasing thực chiến; đoán đúng >=8/10 từ ngữ cảnh không dùng từ điển.",
+      "criteria": "Đạt >=80% bài kiểm tra khớp cặp Paraphrasing.",
+      "milestone": "Không"
+    },
+    {
+      "day": 58,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Listening Intensive: Hóa giải Bẫy Distractors & Reading Intensive: Tăng tốc Word Forms Part 5",
+      "objective": "Nhận diện tức thì tín hiệu đổi ý ('actually, but, originally, unfortunately') để né Distractors và giải câu Word Form trong 12 giây.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 35,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC229–VOC232 | Ôn GRM33 (Word Forms) | Distractor Drill (Part 2–4) | Speed Word Form Drill",
+      "linked": {
+        "voc": [
+          "VOC229",
+          "VOC230",
+          "VOC231",
+          "VOC232"
+        ],
+        "grm": [
+          "GRM33"
+        ],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC229–232 (nhân sự & đánh giá hiệu suất). 3) Ôn bẫy Word Form nâng cao (tính từ ghép, danh từ ghép, phân từ) (25p). 4) Nghe lại 15 câu Part 2–4 có Distractor, ghi rõ từ bẫy và từ chốt đáp án (35p). 5) Làm lại tốc độ cao 15 câu Word Form bấm giờ 3 phút (25p). 6) Phân tích lỗi.",
+      "materials": "LICH_ON_TAP, VOC229–232, QBK (Word Form & Distractor items).",
+      "output": "Tốc độ giải Word Form đạt <=15 giây/câu với độ chính xác >=90%; phân tích rõ 15 bẫy Distractor.",
+      "criteria": "Đạt >=90% Word Form tốc độ cao; nhận diện đúng >=80% bẫy Distractor.",
+      "milestone": "Không"
+    },
+    {
+      "day": 59,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Listening Intensive: Numbers, Dates, Times, Prices & Reading Intensive: Sentence Structure dài",
+      "objective": "Nghe chính xác không nhầm lẫn -teen/-ty (15 vs 50), ngày tháng kiểu Anh vs Mỹ, mã số, phần trăm giảm giá và phân tích câu phức Part 6–7.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 35,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC233–VOC236 | Ôn GRM32 & GRM35 | Numbers/Dates Dictation | Complex Sentence Breakdown",
+      "linked": {
+        "voc": [
+          "VOC233",
+          "VOC234",
+          "VOC235",
+          "VOC236"
+        ],
+        "grm": [
+          "GRM32",
+          "GRM35"
+        ],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC233–236 (kế toán & ngân sách). 3) Phân tích cấu trúc 10 câu phức dài 30+ từ chứa mệnh đề rút gọn & đồng vị ngữ (25p). 4) Nghe chép số liệu, ngày giờ, giá cả, mã phòng từ LIS05, LIS26, LIS34 + audio VOA/BC (35p). 5) Đọc nhanh hóa đơn & bảng biểu RDG14, RDG26 (25p). 6) Tự kiểm tra & ghi lỗi.",
+      "materials": "LICH_ON_TAP, VOC233–236, LIS05/26/34, VOA/BC audio, RDG14/26.",
+      "output": "Nghe chép chính xác >=90% số liệu, ngày tháng, giá tiền ở tốc độ chuẩn 1.0x.",
+      "criteria": "Đạt >=90% bài Dictation số liệu; phân tích đúng 9/10 câu phức dài.",
+      "milestone": "Không"
+    },
+    {
+      "day": 60,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Listening Intensive: Connected Speech (Nối âm, Nuốt âm, Biến âm) & Reading: Synonyms in Context",
+      "objective": "Khắc phục lỗi 'biết từ nhưng nghe không ra' do nối âm/nuốt âm trong giọng nói tự nhiên và giải chính xác câu hỏi từ đồng nghĩa Part 7.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 40,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC237–VOC240 | Connected Speech Lab (BBC Tim's Pronunciation + Shadowing) | Part 7 Synonyms Drill",
+      "linked": {
+        "voc": [
+          "VOC237",
+          "VOC238",
+          "VOC239",
+          "VOC240"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC237–240 (truyền thông & quan hệ công chúng). 3) Ôn nhóm từ đồng nghĩa dễ gây bẫy đa nghĩa (address, run, cover, feature, hold, meet) (20p). 4) Luyện nghe + chép chính tả câu chứa nối âm/nuốt âm (want to->wanna, did you->didja, next day->nexday) từ BBC Learning English & transcript LIS (40p). 5) Giải 10 câu hỏi 'closest in meaning' dựa vào ngữ cảnh (25p). 6) Ghi sổ lỗi.",
+      "materials": "LICH_ON_TAP, VOC237–240, BBC Pronunciation Workshop, RDG/QBK Synonyms items.",
+      "output": "Nhận diện 5 hiện tượng nối âm/nuốt âm phổ biến; giải đúng câu từ đồng nghĩa đa nghĩa theo ngữ cảnh.",
+      "criteria": "Chép chính tả chính xác >=80% đoạn có nối âm; đạt >=80% câu Synonyms.",
+      "milestone": "Không"
+    },
+    {
+      "day": 61,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Listening Intensive: Hội thoại 3 người (Multiple Speakers) & Reading: Inference (Suy luận)",
+      "objective": "Theo dõi mượt mạch hội thoại 3 người không nhầm vai trò và suy luận logic có bằng chứng trong Part 7 (không suy diễn ngoài bài).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 35,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC241–VOC244 | Multiple-Speaker Audio Drill | Part 7 Inference Lab",
+      "linked": {
+        "voc": [
+          "VOC241",
+          "VOC242",
+          "VOC243",
+          "VOC244"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS (lưu ý: từ Ngày 61 trở đi, mốc D+30 sẽ rơi vào sau Ngày 90 — LICH_ON_TAP vẫn tự động tính chuẩn không xóa!). 2) Học VOC241–244 (sản xuất & chuỗi cung ứng). 3) Ôn câu điều kiện & câu hàm ý (20p). 4) Luyện lại toàn bộ hội thoại 3 người (LIS25, QBK049–054) kết hợp phân vai đọc to (35p). 5) Luyện 10 câu hỏi suy luận (implied/suggested/likely) — luôn ghi rõ 2 dữ kiện chứng minh (30p). 6) Ghi lỗi.",
+      "materials": "LICH_ON_TAP, VOC241–244, LIS25, QBK049–054, RDG26–30 (Inference items).",
+      "output": "Phân biệt rõ ý kiến từng người nói trong hội thoại 3 người; nắm nguyên tắc 'suy luận luôn có bằng chứng'.",
+      "criteria": "Đạt >=80% câu hỏi hội thoại 3 người và >=80% câu suy luận.",
+      "milestone": "Không"
+    },
+    {
+      "day": 62,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Listening Intensive: Thông báo công cộng & Tin nhắn thoại + Reading: Reference Questions & Sentence Insertion",
+      "objective": "Nắm gọn thông báo sân bay/siêu thị/văn phòng tốc độ chuẩn và xử lý chuẩn câu chèn câu [1]-[4] trong Part 7.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 35,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC245–VOC248 | Announcements Drill (Part 4) | Sentence Insertion [1]-[4] Lab",
+      "linked": {
+        "voc": [
+          "VOC245",
+          "VOC246",
+          "VOC247",
+          "VOC248"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC245–248 (y tế & an toàn lao động). 3) Ôn đại từ quy chiếu & từ nối mạch văn (GRM42) (20p). 4) Nghe tốc độ 1.0x–1.05x các bài thông báo LIS28–33 + QBK061–072, tóm tắt 3 ý chính sau 1 lần nghe (35p). 5) Luyện chuyên sâu câu chèn câu vị trí [1]-[4] và câu quy chiếu đại từ (30p). 6) Ghi lỗi.",
+      "materials": "LICH_ON_TAP, VOC245–248, LIS28–33, QBK061–072, RDG25–30.",
+      "output": "Tóm tắt chính xác 3 yếu tố (Ai – Chuyện gì – Cần làm gì) sau 1 lần nghe thông báo; giải chuẩn câu [1]-[4].",
+      "criteria": "Đạt >=80% bài tập thông báo & >=80% câu Sentence Insertion.",
+      "milestone": "Không"
+    },
+    {
+      "day": 63,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Listening Intensive: Shadowing chuyên sâu & Reading: Double Passages tốc độ mục tiêu",
+      "objective": "Cải thiện đồng thời tốc độ xử lý thính giác, ngữ điệu tự nhiên và khả năng đối chiếu 2 văn bản dưới áp lực đồng hồ.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 35,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC249–VOC252 | Shadowing 1.0x (Part 3–4) | Double Passages Timed Drill | WEEKLY_REVIEW (Tuần 9)",
+      "linked": {
+        "voc": [
+          "VOC249",
+          "VOC250",
+          "VOC251",
+          "VOC252"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC249–252 (bảo trì & cơ sở vật chất). 3) Ôn nhanh 5 điểm ngữ pháp sai nhiều nhất trên ERROR_NOTEBOOK (20p). 4) Thực hiện Shadowing nối đuôi (trễ 1 giây) trên 2 đoạn Part 3 và 2 bài Part 4 tốc độ 1.0x (35p). 5) Luyện bấm giờ 2 bộ Double Passages dưới 5 phút/bộ (30p). 6) Tổng kết Tuần 9.",
+      "materials": "LICH_ON_TAP, VOC249–252, LIS27/34/35, RDG26/27/29, WEEKLY_REVIEW (Tuần 9).",
+      "output": "Theo kịp nhịp nói 1.0x không hụt hơi khi Shadowing; giữ tốc độ Double Passages <=5 phút/bộ.",
+      "criteria": "Hoàn thành trọn 4 đoạn Shadowing; đạt >=80% câu Double Passages trong thời gian quy định.",
+      "milestone": "Không"
+    },
+    {
+      "day": 64,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Listening Intensive: Dictation phân tích âm yếu & Reading: Triple Passages tốc độ mục tiêu",
+      "objective": "Chẩn đoán chính xác âm tiết bị bỏ sót qua chép chính tả 100% và luyện quy trình đọc 3 văn bản liên kết không bị rối.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 35,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC253–VOC256 | Intensive Dictation Lab | Triple Passages Timed Drill",
+      "linked": {
+        "voc": [
+          "VOC253",
+          "VOC254",
+          "VOC255",
+          "VOC256"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC253–256 (hội nghị & đào tạo). 3) Ôn nhanh giới từ & liên từ hay bẫy (20p). 4) Chép chính tả từng câu 2 bài Part 4 (1 bài giọng Mỹ, 1 bài giọng Anh/Úc từ BBC/BC hoặc transcript TTS), đối chiếu gạch đỏ mọi từ nghe sót (35p). 5) Luyện bấm giờ 2 bộ Triple Passages dưới 6 phút/bộ (30p). 6) Tổng kết chuẩn bị TEST_D65.",
+      "materials": "LICH_ON_TAP, VOC253–256, BBC/BC audio, RDG28/30, QBK136–140.",
+      "output": "Phát hiện chính xác 3 âm/cụm nối âm cá nhân hay nghe sót nhất; giữ tốc độ Triple Passages <=6 phút/bộ.",
+      "criteria": "Độ chính xác Dictation >=85%; đạt >=80% câu Triple Passages.",
+      "milestone": "Không"
+    },
+    {
+      "day": 65,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "KIỂM TRA ĐỊNH KỲ NGÀY 65 (GIỮA GIAI ĐOẠN INTENSIVE)",
+      "objective": "Đo lường hiệu quả tăng tốc tốc độ xử lý câu hỏi, khả năng chống bẫy Distractor và độ chính xác cả 7 Part.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 15,
+        "listening": 30,
+        "reading": 30,
+        "reviewError": 35,
+        "total": 150
+      },
+      "linkedCodes": "KIEM_TRA (TEST_D65 — 14 câu nâng cao đủ Part 1–7) | VOC257–VOC260 | ERROR_NOTEBOOK",
+      "linked": {
+        "voc": [
+          "VOC257",
+          "VOC258",
+          "VOC259",
+          "VOC260"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "TEST_D65"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS (20p). 2) Học VOC257–260 (20p). 3) Khởi động nhanh ngữ pháp (15p). 4) Làm phần Listening TEST_D65 + Transcript Analysis (30p). 5) Làm phần Reading TEST_D65 bấm giờ khắt khe hơn 10% (30p). 6) Chấm điểm từng Part -> ghi toàn bộ câu sai vào ERROR_NOTEBOOK & kiểm tra ADAPTIVE_MILESTONE (35p).",
+      "materials": "TEST_D65 (14 câu tại KIEM_TRA), VOC257–260, ERROR_NOTEBOOK.",
+      "output": "Cập nhật đường cong tiến bộ Ngày 55 -> Ngày 65; đo tốc độ xử lý giây/câu thực tế.",
+      "criteria": "Đạt >=75% Listening và >=75% Reading trên TEST_D65.",
+      "milestone": "TEST_D65"
+    },
+    {
+      "day": 66,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Transcript Analysis chuyên sâu & Tăng cường điểm yếu Listening từ kết quả Ngày 65",
+      "objective": "Áp dụng vòng lặp Adaptive Learning: tập trung sửa đúng Part Listening yếu nhất phát hiện ở TEST_D65.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 40,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC261–VOC264 | Adaptive Listening Drill | Reading Speed Maintenance",
+      "linked": {
+        "voc": [
+          "VOC261",
+          "VOC262",
+          "VOC263",
+          "VOC264"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC261–264 (thương mại điện tử & bán lẻ). 3) Ôn ngữ pháp theo điểm yếu ERROR_NOTEBOOK (20p). 4) Phân tích sâu transcript của Part Listening thấp điểm nhất trong TEST_D65 + luyện nguồn audio chính thức ETS/BBC tương ứng (40p). 5) Luyện 15 câu Reading bấm giờ nhanh (25p). 6) Đánh giá lại lỗi sai.",
+      "materials": "LICH_ON_TAP, VOC261–264, ADAPTIVE_MILESTONE, ETS/BBC Audio.",
+      "output": "Giảm tối thiểu 50% tỷ lệ sai cùng dạng lỗi ở Part Listening yếu nhất.",
+      "criteria": "Hoàn thành phân tích transcript 100% câu sai Listening; không còn từ quá hạn.",
+      "milestone": "Không"
+    },
+    {
+      "day": 67,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Reading Time Management — Quản trị chiến thuật 75 phút (10p P5 + 9p P6 + 56p P7)",
+      "objective": "Thực hành phân bổ thời gian thực chiến không bị sa lầy vào 1 câu khó làm mất điểm hàng loạt câu dễ cuối Part 7.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 25,
+        "reading": 40,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC265–VOC268 | Reading Pacing Simulation | Listening Maintenance",
+      "linked": {
+        "voc": [
+          "VOC265",
+          "VOC266",
+          "VOC267",
+          "VOC268"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC265–268 (nghiên cứu & phát triển R&D). 3) Ôn bẫy Part 5 ngữ pháp tổng hợp (20p). 4) Nghe duy trì phản xạ Part 2–3 (25p). 5) Thực hành quy tắc '30 giây bỏ qua đánh dấu' trên 1 chuỗi bài Part 5–6–7 bấm giờ liên tục 35 phút + rà soát câu bỏ qua (40p). 6) Ghi nhận tốc độ & sửa lỗi.",
+      "materials": "LICH_ON_TAP, VOC265–268, Đồng hồ bấm giờ, Bài tập Reading tổng hợp.",
+      "output": "Hoàn thành đúng phân bổ thời gian mục tiêu không để trống câu nào do hết giờ.",
+      "criteria": "100% câu được xử lý trong hạn giờ; độ chính xác >=78%.",
+      "milestone": "Không"
+    },
+    {
+      "day": 68,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Luyện chuyên sâu Bẫy Từ vựng Đa nghĩa & Collocations nâng cao (B1–B2 Workplace)",
+      "objective": "Nắm vững các từ quen mặt nhưng mang nghĩa công sở khác biệt (book, board, chair, charge, clear, issue, plant, policy, run, terms).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 25,
+        "listening": 30,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC269–VOC272 | Polysemy & Business Idioms Lab | Listening & Reading Integration",
+      "linked": {
+        "voc": [
+          "VOC269",
+          "VOC270",
+          "VOC271",
+          "VOC272"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC269–272 (bảo hiểm & quản trị rủi ro). 3) Học sâu 15 từ đa nghĩa công sở kèm 2 ví dụ đối chiếu nghĩa đời thường vs nghĩa TOEIC (25p). 4) Nghe bài phát thanh/bản tin kinh doanh BBC/VOA tốc độ chuẩn (30p). 5) Đọc nhanh bài báo tài chính & email hợp đồng (30p). 6) Quiz từ đa nghĩa & ghi lỗi.",
+      "materials": "LICH_ON_TAP, VOC269–272, BBC/VOA Business Audio.",
+      "output": "Hiểu chính xác nghĩa công sở của 15 từ đa nghĩa trọng điểm trong cả Nghe và Đọc.",
+      "criteria": "Đạt >=85% quiz từ đa nghĩa; ghi chú đủ Collocations mới.",
+      "milestone": "Không"
+    },
+    {
+      "day": 69,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Chuyên đề Part 3 & Part 4 Biểu đồ/Sơ đồ (Graphic Questions) & Part 7 Câu NOT/TRUE",
+      "objective": "Loại bỏ sai sót ở 2 dạng câu tốn thời gian nhất: câu đối chiếu hình ảnh Listening và câu loại trừ NOT/TRUE Reading.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 35,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC273–VOC276 | Graphic Listening Drill | Part 7 NOT/TRUE Elimination Drill",
+      "linked": {
+        "voc": [
+          "VOC273",
+          "VOC274",
+          "VOC275",
+          "VOC276"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC273–276 (kiến trúc & xây dựng). 3) Ôn nhanh cấu trúc phủ định ngầm (rarely, barely, except, other than, prior to) (20p). 4) Luyện 6 bộ câu hỏi có bảng biểu/lịch trình Part 3–4 (35p). 5) Luyện 10 câu hỏi NOT/TRUE Part 7 theo phương pháp gạch bỏ 3 thông tin có thật (30p). 6) Sửa lỗi.",
+      "materials": "LICH_ON_TAP, VOC273–276, Bộ câu hỏi Graphic & NOT/TRUE.",
+      "output": "Giải chính xác câu Graphic ngay lần nghe đầu; tăng tốc độ xử lý câu NOT/TRUE xuống dưới 55 giây/câu.",
+      "criteria": "Đạt >=80% câu Graphic & >=80% câu NOT/TRUE.",
+      "milestone": "Không"
+    },
+    {
+      "day": 70,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Luyện Tổng hợp Listening 45 phút liên tục (Sức bền thính giác) + Báo cáo Tuần 10",
+      "objective": "Rèn sức bền tập trung liên tục 45 phút không bị mất tập trung từ câu 60–100 như trong phòng thi thật.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 15,
+        "listening": 45,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC277–VOC280 | Full 45-min Listening Stamina Session (ETS Sample/BBC/QBK) | WEEKLY_REVIEW (Tuần 10)",
+      "linked": {
+        "voc": [
+          "VOC277",
+          "VOC278",
+          "VOC279",
+          "VOC280"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS (20p). 2) Học VOC277–280 (25p). 3) Khởi động 10 câu Part 5 nhanh (15p). 4) Nghe liên tục 45 phút không tạm dừng (kết hợp ETS Sample Audio + chuỗi Part 1–4) rèn sự tập trung (45p). 5) Đọc bài ngắn hạ nhiệt + rà lỗi (25p). 6) Tổng kết Tuần 10 trên WEEKLY_REVIEW (20p).",
+      "materials": "LICH_ON_TAP, VOC277–280, ETS Official Sample Audio / BBC / QBK, WEEKLY_REVIEW (Tuần 10).",
+      "output": "Duy trì tập trung 100% suốt 45 phút Listening liên tục; hoàn thành báo cáo Tuần 10.",
+      "criteria": "Không bỏ dở giữa chừng; duy trì độ chính xác nửa sau (Part 3–4) >=75%.",
+      "milestone": "Không"
+    },
+    {
+      "day": 71,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Luyện Tổng hợp Reading 50 phút liên tục (Sức bền đọc hiểu & Chống mỏi mắt)",
+      "objective": "Xây dựng thể lực đọc hiểu liên tục cho chuỗi văn bản dài Part 6–7 không bị giảm độ chính xác ở 20 phút cuối.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 15,
+        "listening": 25,
+        "reading": 50,
+        "reviewError": 15,
+        "total": 150
+      },
+      "linkedCodes": "VOC281–VOC284 | Reading Stamina Drill (50 phút liên tục) | Listening Quick Drill",
+      "linked": {
+        "voc": [
+          "VOC281",
+          "VOC282",
+          "VOC283",
+          "VOC284"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS (20p). 2) Học VOC281–284 (môi trường & năng lượng). 3) Ôn điểm yếu ngữ pháp từ ERROR_NOTEBOOK (15p). 4) Nghe nhanh 15 câu Part 2–3 tốc độ 1.0x (25p). 5) Thực hành đọc liên tục 50 phút theo chu trình Part 5 -> Part 6 -> Single -> Double -> Triple không tra từ điển (50p). 6) Rà lỗi và cập nhật ERROR_NOTEBOOK (15p).",
+      "materials": "LICH_ON_TAP, VOC281–284, Bộ bài Reading tổng hợp bấm giờ.",
+      "output": "Giữ vững tốc độ đọc và sự tỉnh táo liên tục 50 phút; ghi nhận chính xác tốc độ giây/câu từng Part.",
+      "criteria": "Độ chính xác Reading đạt >=78%; không thiếu thời gian quá 3 phút.",
+      "milestone": "Không"
+    },
+    {
+      "day": 72,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Chuyên đề Sửa Lỗi Hệ Thống (Error Elimination Sprint — Ngữ pháp & Từ vựng)",
+      "objective": "Triệt tiêu 3 nhóm lỗi chiếm tỷ trọng cao nhất trong ERROR_NOTEBOOK của cá nhân người học.",
+      "alloc": {
+        "vocabReview": 25,
+        "vocabNew": 25,
+        "grammar": 30,
+        "listening": 25,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC285–VOC288 | ERROR_NOTEBOOK Top-3 Error Categories | Adaptive Repair",
+      "linked": {
+        "voc": [
+          "VOC285",
+          "VOC286",
+          "VOC287",
+          "VOC288"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Xử lý sạch từ 'Relearning' & 'Quá hạn' trên LICH_ON_TAP (25p). 2) Học VOC285–288 (25p). 3) Mở DASHBOARD Nhóm 3 xem 3 nhóm lỗi nhiều nhất -> ôn lại lý thuyết gốc tương ứng trên NGU_PHAP và làm lại toàn bộ câu sai (30p). 4) Nghe ôn các câu bị đánh lừa bởi Distractor (25p). 5) Đọc ôn các câu sai suy luận/dẫn chứng (25p). 6) Cập nhật trạng thái 'Đã khắc phục' trên ERROR_NOTEBOOK (20p).",
+      "materials": "LICH_ON_TAP, VOC285–288, ERROR_NOTEBOOK, DASHBOARD.",
+      "output": "Giảm mạnh nhóm lỗi lặp lại; chuyển tối thiểu 70% mục lỗi sang trạng thái 'Đã khắc phục'.",
+      "criteria": "Tỷ lệ sửa lỗi thành công trên ERROR_NOTEBOOK đạt >=70%.",
+      "milestone": "Không"
+    },
+    {
+      "day": 73,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Luyện Đa Giọng Nói TOEIC (Anh-Mỹ, Anh-Anh, Canada, Úc) & Đọc Bài Báo Chuyên Sâu",
+      "objective": "Thích nghi mượt mà với 4 giọng bản xứ chính thức xuất hiện trong kỳ thi TOEIC (US, UK, CA, AU).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 40,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC289–VOC292 | Multi-Accent Audio Lab (BBC UK + VOA US + BC Multi-Accent) | Business Article Reading",
+      "linked": {
+        "voc": [
+          "VOC289",
+          "VOC290",
+          "VOC291",
+          "VOC292"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC289–292 (công nghệ & chuyển đổi số). 3) Ôn bảng đối chiếu phát âm & chính tả Anh-Anh vs Anh-Mỹ (schedule, colour/color, centre/center, programme/program) (20p). 4) Nghe xen kẽ giọng Mỹ (VOA) và giọng Anh/Úc (BBC/British Council) + Shadowing (40p). 5) Đọc 2 bài báo doanh nghiệp dài + tóm tắt ý chính (25p). 6) Sửa lỗi.",
+      "materials": "LICH_ON_TAP, VOC289–292, BBC/VOA/British Council audio.",
+      "output": "Nghe hiểu ổn định khi đổi đột ngột giữa giọng Mỹ và giọng Anh/Úc như trong Part 3–4 thật.",
+      "criteria": "Độ hiểu nội dung đa giọng đạt >=80% không cần xem transcript lần đầu.",
+      "milestone": "Không"
+    },
+    {
+      "day": 74,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "Tổng ôn Toàn diện Giai đoạn 4 — Chuẩn bị Kiểm tra Chuyển Giai đoạn Ngày 75",
+      "objective": "Khóa chặt mọi lỗ hổng trước khi bước vào 15 ngày nước rút thi thử (Giai đoạn 5).",
+      "alloc": {
+        "vocabReview": 25,
+        "vocabNew": 20,
+        "grammar": 20,
+        "listening": 30,
+        "reading": 30,
+        "reviewError": 25,
+        "total": 150
+      },
+      "linkedCodes": "VOC293–VOC296 | Ôn tổng hợp 7 Part | LICH_ON_TAP | ERROR_NOTEBOOK",
+      "linked": {
+        "voc": [
+          "VOC293",
+          "VOC294",
+          "VOC295",
+          "VOC296"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Dọn sạch 100% lịch ôn SRS (25p). 2) Học VOC293–296 (20p). 3) Ôn nhanh công thức ngữ pháp dễ quên nhất (20p). 4) Luyện tốc độ 10 câu Part 2 + 2 đoạn Part 3 + 1 bài Part 4 (30p). 5) Luyện tốc độ 10 câu Part 5 + 1 đoạn Part 6 + 1 bộ Double Passage (30p). 6) Rà soát tâm lý & chiến thuật cho TEST_D75 (25p).",
+      "materials": "LICH_ON_TAP, VOC293–296, ERROR_NOTEBOOK.",
+      "output": "Hoàn tất chuẩn bị kỹ thuật và tinh thần cho Milestone Ngày 75.",
+      "criteria": "0 từ quá hạn; tỷ lệ nhớ 30 ngày đạt >=78%.",
+      "milestone": "Không"
+    },
+    {
+      "day": 75,
+      "phase": "Giai đoạn 4: TOEIC Intensive",
+      "topic": "KIỂM TRA CHUYỂN GIAI ĐOẠN NGÀY 75 (KẾT THÚC TOEIC INTENSIVE)",
+      "objective": "Đánh giá mức độ sẵn sàng bước vào giai đoạn Thi thử toàn diện (Mock Test Phase).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 15,
+        "listening": 30,
+        "reading": 30,
+        "reviewError": 35,
+        "total": 150
+      },
+      "linkedCodes": "KIEM_TRA (TEST_D75 — 14 câu chuẩn tốc độ đủ Part 1–7) | VOC297–VOC300 | ADAPTIVE_MILESTONE (Mốc 75)",
+      "linked": {
+        "voc": [
+          "VOC297",
+          "VOC298",
+          "VOC299",
+          "VOC300"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "TEST_D75"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS (20p). 2) Học VOC297–300 (cán mốc 300 gốc từ!) (20p). 3) Khởi động ngắn (15p). 4) Làm phần Listening TEST_D75 (30p). 5) Làm phần Reading TEST_D75 bấm giờ chặt (30p). 6) Chấm điểm tách biệt Listening & Reading -> cập nhật ADAPTIVE_MILESTONE Mốc 75 -> lên mục tiêu cụ thể cho 3 kỳ Thi thử (Ngày 80, 85, 90) (35p).",
+      "materials": "TEST_D75 (14 câu tại KIEM_TRA), VOC297–300, ADAPTIVE_MILESTONE.",
+      "output": "Hoàn thành Milestone Ngày 75; xác định chính xác khoảng cách tới mục tiêu 700+ trước giai đoạn Mock Test.",
+      "criteria": "Đạt >=78% Listening và >=75% Reading trên TEST_D75.",
+      "milestone": "TEST_D75"
+    },
+    {
+      "day": 76,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Luyện từng Part tốc độ thi thật: Part 1 + Part 2 + Part 5 (Tối ưu điểm tuyệt đối nhóm dễ–trung bình)",
+      "objective": "Tối đa hóa độ chính xác ở các Part có tỷ suất sinh điểm nhanh nhất (Part 1, 2, 5) để tạo nền điểm vững chắc.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 25,
+        "listening": 35,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC301–VOC304 | Part 1–2–5 Precision Sprint",
+      "linked": {
+        "voc": [
+          "VOC301",
+          "VOC302",
+          "VOC303",
+          "VOC304"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC301–304 (từ vựng nâng cao công sở). 3) Ôn công thức bẫy Part 5 hay sai nhất (25p). 4) Luyện tốc độ 6 câu Part 1 + 25 câu Part 2 liên tục không nghỉ (35p). 5) Luyện 30 câu Part 5 giới hạn chặt 10 phút (30p). 6) Chấm và ghi lỗi sai.",
+      "materials": "LICH_ON_TAP, VOC301–304, Bộ luyện tốc độ Part 1–2–5.",
+      "output": "Đạt chuẩn tốc độ 10 phút cho 30 câu Part 5; không mất điểm đáng tiếc ở Part 1–2.",
+      "criteria": "Part 1 >=83%, Part 2 >=80%, Part 5 >=83%.",
+      "milestone": "Không"
+    },
+    {
+      "day": 77,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Luyện từng Part tốc độ thi thật: Part 3 + Part 4 + Part 6 + Báo cáo Tuần 11",
+      "objective": "Giữ nhịp đọc trước câu hỏi mượt mà suốt Part 3–4 và hoàn thành 16 câu Part 6 trong 8 phút.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 20,
+        "listening": 40,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC305–VOC308 | Part 3–4–6 Precision Sprint | WEEKLY_REVIEW (Tuần 11)",
+      "linked": {
+        "voc": [
+          "VOC305",
+          "VOC306",
+          "VOC307",
+          "VOC308"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC305–308. 3) Ôn kỹ thuật điền câu & liên kết đoạn Part 6 (20p). 4) Luyện liên tục chuỗi hội thoại Part 3 và bài nói Part 4 bấm nhịp thực tế (40p). 5) Luyện 4 đoạn Part 6 trong 8 phút + rà lỗi (30p). 6) Tổng kết Tuần 11 trên WEEKLY_REVIEW.",
+      "materials": "LICH_ON_TAP, VOC305–308, Bộ luyện Part 3–4–6, WEEKLY_REVIEW (Tuần 11).",
+      "output": "Duy trì nhịp thở & tốc độ ổn định cho Part 3–4–6; hoàn thành báo cáo Tuần 11.",
+      "criteria": "Part 3–4 >=78%, Part 6 >=80% trong 8 phút; hoàn thành WEEKLY_REVIEW Tuần 11.",
+      "milestone": "Không"
+    },
+    {
+      "day": 78,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Luyện Reading Tổng hợp (Part 7 Single + Double + Triple) dưới áp lực thời gian thực",
+      "objective": "Rèn khả năng quản trị 54 câu Part 7 trong 54 phút mà không bỏ sót bộ Triple Passage cuối đề.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 15,
+        "listening": 25,
+        "reading": 50,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC309–VOC312 | Part 7 Full-Pacing Drill",
+      "linked": {
+        "voc": [
+          "VOC309",
+          "VOC310",
+          "VOC311",
+          "VOC312"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC309–312. 3) Ôn từ nối suy luận (15p). 4) Nghe khởi động 15 câu Part 2–4 (25p). 5) Luyện liên tục chuỗi bài Single -> Double -> Triple Passages giới hạn chặt 50 phút (50p). 6) Phân tích nguyên nhân từng câu mất quá 90 giây (20p).",
+      "materials": "LICH_ON_TAP, VOC309–312, Bộ bài đọc Part 7 bấm giờ.",
+      "output": "Kiểm soát tốc độ đọc ổn định ~55 giây/câu Part 7; xác định chính xác dạng câu tốn giờ nhất.",
+      "criteria": "Hoàn thành >=95% số câu đúng giờ với độ chính xác >=78%.",
+      "milestone": "Không"
+    },
+    {
+      "day": 79,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Tổng duyệt Chiến thuật Phòng thi & Dọn sạch Lịch Ôn trước Thi Thử Mốc Ngày 80",
+      "objective": "Chuẩn bị thể trạng, chiến thuật tô đáp án/quản trị giờ và ôn sạch từ vựng/ngữ pháp yếu trước Mock Test #1.",
+      "alloc": {
+        "vocabReview": 25,
+        "vocabNew": 20,
+        "grammar": 20,
+        "listening": 30,
+        "reading": 30,
+        "reviewError": 25,
+        "total": 150
+      },
+      "linkedCodes": "VOC313–VOC316 | Pre-Mock Checklist | LICH_ON_TAP | ERROR_NOTEBOOK",
+      "linked": {
+        "voc": [
+          "VOC313",
+          "VOC314",
+          "VOC315",
+          "VOC316"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Xử lý sạch 100% từ quá hạn & từ yếu trên LICH_ON_TAP (25p). 2) Học VOC313–316 (20p). 3) Đọc lướt toàn bộ các ghi chú 'Cách khắc phục' trong ERROR_NOTEBOOK (20p). 4) Nghe nhẹ 1 bài BBC/ETS Sample khởi động tai (30p). 5) Đọc nhẹ 2 bài email/bài báo giữ cảm giác ngôn ngữ (30p). 6) Chuẩn bị phiếu làm bài & đồng hồ cho MOCK_D80 (25p).",
+      "materials": "LICH_ON_TAP, VOC313–316, ERROR_NOTEBOOK.",
+      "output": "Tâm thế sẵn sàng, nắm vững quy tắc phân bổ giờ cho Mock Test #1 Ngày 80.",
+      "criteria": "0 từ quá hạn; hoàn tất rà soát 100% lỗi trọng yếu trên ERROR_NOTEBOOK.",
+      "milestone": "Không"
+    },
+    {
+      "day": 80,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "THI THỬ TOEIC LẦN 1 (MOCK TEST #1 — MỐC NGÀY 80)",
+      "objective": "Trải nghiệm áp lực thi thử toàn diện đủ 7 Part (30 câu đại diện tỷ lệ chuẩn + kết hợp bộ đề ngoài nếu dùng sách ETS), tách riêng điểm Listening & Reading.",
+      "alloc": {
+        "vocabReview": 15,
+        "vocabNew": 15,
+        "grammar": 10,
+        "listening": 35,
+        "reading": 40,
+        "reviewError": 35,
+        "total": 150
+      },
+      "linkedCodes": "KIEM_TRA (MOCK_D80 — 30 câu đủ 7 Part mới 100%) | VOC317–VOC320",
+      "linked": {
+        "voc": [
+          "VOC317",
+          "VOC318",
+          "VOC319",
+          "VOC320"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "MOCK_D80"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS nhanh 15p & học VOC317–320 (15p) + khởi động 10p. 2) Làm trọn bộ MOCK_D80 (Listening 35p gồm thời gian đọc TTS/chấm + Reading 40p gồm kiểm tra tốc độ). 3) Tự chấm tách riêng Part 1–4 và Part 5–7, ghi toàn bộ câu sai vào ERROR_NOTEBOOK và kích hoạt phân tích trên DASHBOARD (35p).",
+      "materials": "MOCK_D80 (30 câu mới hoàn toàn tại KIEM_TRA), VOC317–320, ERROR_NOTEBOOK.",
+      "output": "Hoàn thành Mock Test #1; nhận bảng chẩn đoán chi tiết từng Part 1–7 và điểm yếu cần vá trong 4 ngày tới.",
+      "criteria": "Hoàn thành 30/30 câu đúng giờ; mục tiêu nội bộ Listening >=75%, Reading >=75% (mở khóa tiến độ Mock Test Champion).",
+      "milestone": "MOCK_D80"
+    },
+    {
+      "day": 81,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Hậu kiểm Mock Test #1: Mổ xẻ 100% lỗi sai Listening & Luyện vá kỹ năng nghe yếu",
+      "objective": "Biến mọi câu sai trong MOCK_D80 thành điểm mạnh thực chất trước Mock Test #2.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 20,
+        "listening": 45,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC321–VOC324 | MOCK_D80 Listening Deep Dive | Dictation & Shadowing lỗi sai",
+      "linked": {
+        "voc": [
+          "VOC321",
+          "VOC322",
+          "VOC323",
+          "VOC324"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "MOCK_D80"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC321–324. 3) Ôn ngữ pháp liên quan lỗi nghe hiểu (20p). 4) Nghe lại + chép chính tả 100% câu Listening làm sai hoặc phân vân trong MOCK_D80; phân loại đúng nguyên nhân (âm/từ/bẫy/paraphrase) vào ERROR_NOTEBOOK (45p). 5) Đọc bài ngắn duy trì tốc độ (25p). 6) Làm lại không nhìn đáp án các câu sai (20p).",
+      "materials": "LICH_ON_TAP, VOC321–324, MOCK_D80 Listening, ERROR_NOTEBOOK.",
+      "output": "Hiểu tận gốc 100% câu sai Listening của Mock Test #1; thuộc sạch từ/âm gây nhiễu.",
+      "criteria": "Làm lại đúng 100% câu sai Listening; cập nhật đủ ERROR_NOTEBOOK.",
+      "milestone": "Không"
+    },
+    {
+      "day": 82,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Hậu kiểm Mock Test #1: Mổ xẻ 100% lỗi sai Reading & Củng cố Ngữ pháp/Từ vựng yếu",
+      "objective": "Khắc phục triệt để các câu sai Part 5–6–7 và cải thiện tốc độ xử lý ở những dạng bài bị chậm.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 30,
+        "listening": 20,
+        "reading": 40,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC325–VOC328 | MOCK_D80 Reading Deep Dive | Weak Grammar/Vocab Repair",
+      "linked": {
+        "voc": [
+          "VOC325",
+          "VOC326",
+          "VOC327",
+          "VOC328"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "MOCK_D80"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC325–328. 3) Học lại chính xác chủ điểm NGU_PHAP tương ứng các câu sai Part 5–6 của MOCK_D80 (30p). 4) Nghe duy trì 1 bài Part 3–4 (20p). 5) Phân tích lại từng câu sai Part 7 của MOCK_D80, tô sáng dẫn chứng chính xác và học từ vựng mới phát sinh (40p). 6) Kiểm tra lại 100% câu sai (20p).",
+      "materials": "LICH_ON_TAP, VOC325–328, MOCK_D80 Reading, NGU_PHAP, ERROR_NOTEBOOK.",
+      "output": "Giải thích được trôi chảy lý do đúng/sai của mọi câu Reading MOCK_D80.",
+      "criteria": "Làm lại đúng 100% câu sai Reading; xử lý sạch từ yếu liên quan.",
+      "milestone": "Không"
+    },
+    {
+      "day": 83,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Chiến dịch Nâng Tốc Độ (Speed & Accuracy Drill — 2 Part yếu nhất sau Mock #1)",
+      "objective": "Tập trung 70% năng lượng luyện cường độ cao cho đúng 2 Part yếu nhất được ADAPTIVE_MILESTONE chỉ định.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 20,
+        "listening": 35,
+        "reading": 35,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC329–VOC332 | Adaptive Top-2 Weak Parts Sprint",
+      "linked": {
+        "voc": [
+          "VOC329",
+          "VOC330",
+          "VOC331",
+          "VOC332"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC329–332. 3) Ôn ngữ pháp mục tiêu (20p). 4) Luyện chuyên sâu bấm giờ cho Part Listening yếu nhất theo đề xuất Adaptive (35p). 5) Luyện chuyên sâu bấm giờ cho Part Reading yếu nhất theo đề xuất Adaptive (35p). 6) Đánh giá mức cải thiện tốc độ & độ chính xác (20p).",
+      "materials": "LICH_ON_TAP, VOC329–332, ADAPTIVE_MILESTONE.",
+      "output": "Cải thiện tối thiểu +10% độ chính xác trên 2 Part yếu nhất so với Mock Test #1.",
+      "criteria": "Đạt >=80% trên bộ bài luyện phục hồi 2 Part yếu.",
+      "milestone": "Không"
+    },
+    {
+      "day": 84,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Tổng hợp Từ vựng Yếu (Relearning Sprint) + Chuẩn bị Thi Thử Lần 2 + Báo cáo Tuần 12",
+      "objective": "Quét sạch toàn bộ từ từng quên trong 84 ngày qua và giữ điểm rơi phong độ cho Mock Test #2.",
+      "alloc": {
+        "vocabReview": 30,
+        "vocabNew": 20,
+        "grammar": 20,
+        "listening": 30,
+        "reading": 30,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC333–VOC336 | LICH_ON_TAP Full Audit | WEEKLY_REVIEW (Tuần 12)",
+      "linked": {
+        "voc": [
+          "VOC333",
+          "VOC334",
+          "VOC335",
+          "VOC336"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Tổng kiểm tra toàn bộ từ 'Relearning' & 'Nhớ sau gợi ý' trên VOCABULARY_REVIEW (30p). 2) Học VOC333–336 (20p). 3) Ôn công thức vàng 10 điểm ngữ pháp ra thi nhiều nhất (20p). 4) Nghe khởi động đa giọng 1.0x (30p). 5) Đọc nhanh 2 bộ bài đọc (30p). 6) Tổng kết Tuần 12 trên WEEKLY_REVIEW (20p).",
+      "materials": "LICH_ON_TAP, VOCABULARY_REVIEW, VOC333–336, WEEKLY_REVIEW (Tuần 12).",
+      "output": "Tỷ lệ nhớ từ vựng tổng chạm ngưỡng tối ưu; hoàn thành báo cáo Tuần 12.",
+      "criteria": "0 từ quá hạn; hoàn thành WEEKLY_REVIEW Tuần 12.",
+      "milestone": "Không"
+    },
+    {
+      "day": 85,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "THI THỬ TOEIC LẦN 2 (MOCK TEST #2 — MỐC NGÀY 85)",
+      "objective": "Kiểm chứng mức tăng điểm thực tế sau chu kỳ vá lỗi Ngày 81–84 trên bộ đề hoàn toàn mới đủ 7 Part.",
+      "alloc": {
+        "vocabReview": 15,
+        "vocabNew": 15,
+        "grammar": 10,
+        "listening": 35,
+        "reading": 40,
+        "reviewError": 35,
+        "total": 150
+      },
+      "linkedCodes": "KIEM_TRA (MOCK_D85 — 30 câu đủ 7 Part mới 100%) | VOC337–VOC340",
+      "linked": {
+        "voc": [
+          "VOC337",
+          "VOC338",
+          "VOC339",
+          "VOC340"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "MOCK_D85"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS nhanh (15p) & học VOC337–340 (15p) + khởi động (10p). 2) Làm trọn bộ MOCK_D85 bám sát kỷ luật thời gian không tra tài liệu (Listening 35p + Reading 40p). 3) Chấm điểm riêng từng Part -> so sánh trực tiếp MOCK_D85 vs MOCK_D80 -> cập nhật ERROR_NOTEBOOK & DASHBOARD (35p).",
+      "materials": "MOCK_D85 (30 câu mới hoàn toàn tại KIEM_TRA), VOC337–340, ERROR_NOTEBOOK.",
+      "output": "Hoàn thành Mock Test #2; đo lường rõ mức tiến bộ trên từng kỹ năng Listening và Reading.",
+      "criteria": "Hoàn thành 30/30 câu đúng giờ; tăng điểm hoặc giữ ổn định >=80% ở cả 2 kỹ năng.",
+      "milestone": "MOCK_D85"
+    },
+    {
+      "day": 86,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Hậu kiểm Mock Test #2: Xử lý dứt điểm lỗi Listening & Tối ưu tốc độ phản xạ",
+      "objective": "Loại bỏ các lỗi còn sót lại sau Mock Test #2 để hướng tới phong độ cao nhất cho Đề Thi Thử Full 200 câu Ngày 90.",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 20,
+        "listening": 45,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC341–VOC344 | MOCK_D85 Listening Deep Dive",
+      "linked": {
+        "voc": [
+          "VOC341",
+          "VOC342",
+          "VOC343",
+          "VOC344"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "MOCK_D85"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC341–344. 3) Ôn ngữ pháp theo lỗi mới (20p). 4) Phân tích 100% câu sai và câu đoán may rủi của phần Listening MOCK_D85 + Shadowing tốc độ 1.0x (45p). 5) Đọc bài báo tốc độ chuẩn (25p). 6) Làm lại câu sai (20p).",
+      "materials": "LICH_ON_TAP, VOC341–344, MOCK_D85, ERROR_NOTEBOOK.",
+      "output": "Không còn lỗi sai lặp lại cùng nguyên nhân ở phần Listening.",
+      "criteria": "Làm lại chính xác 100% câu sai Listening MOCK_D85.",
+      "milestone": "Không"
+    },
+    {
+      "day": 87,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Hậu kiểm Mock Test #2: Xử lý dứt điểm lỗi Reading & Tinh chỉnh quản trị 75 phút",
+      "objective": "Chốt cứng nhịp thời gian cho đề Full 100 câu Reading (Part 5: 10p, Part 6: 9p, Part 7: 56p).",
+      "alloc": {
+        "vocabReview": 20,
+        "vocabNew": 20,
+        "grammar": 25,
+        "listening": 25,
+        "reading": 40,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC345–VOC348 | MOCK_D85 Reading Deep Dive | 75-Min Pacing Plan",
+      "linked": {
+        "voc": [
+          "VOC345",
+          "VOC346",
+          "VOC347",
+          "VOC348"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "MOCK_D85"
+        ]
+      },
+      "stepsDetail": "1) Ôn SRS. 2) Học VOC345–348. 3) Ôn toàn bộ chủ điểm ngữ pháp còn yếu (25p). 4) Nghe tốc độ 1.0x duy trì sự sắc bén (25p). 5) Mổ xẻ toàn bộ câu sai Reading MOCK_D85 + lập bảng mốc đồng hồ chi tiết cho đề 200 câu Ngày 90 (40p). 6) Kiểm tra lại 100% câu sai (20p).",
+      "materials": "LICH_ON_TAP, VOC345–348, MOCK_D85, ERROR_NOTEBOOK.",
+      "output": "Chốt bản đồ phân bổ thời gian từng 15 phút cho bài thi 200 câu Ngày 90.",
+      "criteria": "Làm lại đúng 100% câu sai Reading MOCK_D85.",
+      "milestone": "Không"
+    },
+    {
+      "day": 88,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Tổng Ôn Tinh Hoa 360 Gốc Từ Vựng (Word Family + Collocations) & 42 Chủ Điểm Ngữ Pháp",
+      "objective": "Hệ thống hóa trí nhớ dài hạn toàn bộ kho từ vựng & ngữ pháp của khóa học 90 ngày.",
+      "alloc": {
+        "vocabReview": 30,
+        "vocabNew": 20,
+        "grammar": 30,
+        "listening": 25,
+        "reading": 25,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "VOC349–VOC352 | Tổng ôn 42 chủ điểm NGU_PHAP | LICH_ON_TAP",
+      "linked": {
+        "voc": [
+          "VOC349",
+          "VOC350",
+          "VOC351",
+          "VOC352"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Quét ôn tập toàn bộ từ ưu tiên 'Cao' & 'Relearning' trên TU_VUNG/LICH_ON_TAP (30p). 2) Học VOC349–352 (20p). 3) Rà soát bảng công thức nhanh 42 bài NGU_PHAP, đặc biệt Word Form, Thì, Mệnh đề, Liên từ, Giới từ (30p). 4) Nghe nhẹ 1 bài BBC/ETS Sample (25p). 5) Đọc nhẹ 1 bộ Double Passage (25p). 6) Rà ERROR_NOTEBOOK (20p).",
+      "materials": "TU_VUNG, LICH_ON_TAP, NGU_PHAP (42 bài), ERROR_NOTEBOOK.",
+      "output": "Ôn trọn tinh hoa 352 gốc từ và 42 cấu trúc ngữ pháp không còn điểm mù lớn.",
+      "criteria": "0 từ quá hạn; tỷ lệ nhớ tổng đạt >=80%.",
+      "milestone": "Không"
+    },
+    {
+      "day": 89,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "Hoàn thiện 4 Gốc Từ Cuối Cùng (VOC353–360) + Phục hồi Năng lượng trước Kỳ Thi Thử 200 Câu",
+      "objective": "Hoàn tất 100% kho từ vựng 360 gốc từ, tổng duyệt chiến thuật phòng thi và giữ tâm lý tỉnh táo trước Ngày 90.",
+      "alloc": {
+        "vocabReview": 30,
+        "vocabNew": 25,
+        "grammar": 20,
+        "listening": 25,
+        "reading": 25,
+        "reviewError": 25,
+        "total": 150
+      },
+      "linkedCodes": "VOC353–VOC360 (8 gốc từ chốt cuối gồm cả 4 từ Ngày 90 để Ngày 90 trọn vẹn thi 200 câu!) | Final Pre-Exam Briefing",
+      "linked": {
+        "voc": [
+          "VOC353",
+          "VOC354",
+          "VOC355",
+          "VOC356",
+          "VOC357",
+          "VOC358",
+          "VOC359",
+          "VOC360"
+        ],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": []
+      },
+      "stepsDetail": "1) Ôn SRS sạch sẽ (30p). 2) Học hoàn chỉnh VOC353–360 (25p — hoàn tất 360/360 gốc từ). 3) Đọc lại Top 10 bẫy TOEIC Part 1–7 trong LO_TRINH_90_NGAY (20p). 4) Nghe khởi động nhẹ 15 phút + Shadowing thư giãn (25p). 5) Đọc lướt 1 bài báo nhẹ giữ nhịp đọc (25p). 6) Thiết lập không gian yên tĩnh, đồng hồ đếm ngược 120 phút (45p L + 75p R) cho Ngày 90 (25p).",
+      "materials": "VOC353–360, LO_TRINH_90_NGAY (Bảng chiến lược Part 1–7), Đồng hồ 120 phút.",
+      "output": "Hoàn thành 100% giáo trình từ vựng & ngữ pháp; sẵn sàng thể lực và chiến thuật cho bài thi thử Full 200 câu.",
+      "criteria": "Hoàn thành 360/360 gốc từ; ngủ đủ giấc trước Ngày 90.",
+      "milestone": "Không"
+    },
+    {
+      "day": 90,
+      "phase": "Giai đoạn 5: Mock Test",
+      "topic": "THI THỬ CUỐI KỲ FULL 200 CÂU (MOCK_D90 — ĐỦ 7 PART CHUẨN ĐỊNH DẠNG ETS) & BÁO CÁO TỔNG KẾT 90 NGÀY",
+      "objective": "Đánh giá tổng thể năng lực Listening (100 câu / 45p) & Reading (100 câu / 75p) trên đề hoàn toàn mới không trùng lặp và xác định mức độ sẵn sàng thi TOEIC thật.",
+      "alloc": {
+        "vocabReview": 10,
+        "vocabNew": 0,
+        "grammar": 0,
+        "listening": 45,
+        "reading": 75,
+        "reviewError": 20,
+        "total": 150
+      },
+      "linkedCodes": "KIEM_TRA (MOCK_D90 — FULL 200 CÂU: P1=6, P2=25, P3=39, P4=30, P5=30, P6=16, P7=54) | DASHBOARD | ADAPTIVE_MILESTONE (Mốc 90) | WEEKLY_REVIEW (Tuần 13)",
+      "linked": {
+        "voc": [],
+        "grm": [],
+        "lis": [],
+        "rdg": [],
+        "qbk": [],
+        "tests": [
+          "MOCK_D90"
+        ]
+      },
+      "stepsDetail": "1) Ôn nhanh 10 từ khó nhất trên LICH_ON_TAP làm nóng não (10p). 2) THI THỬ FULL 200 CÂU NGHIÊM TÚC ĐÚNG 120 PHÚT LIÊN TỤC: Listening 100 câu (45p — đọc/TTS chuẩn không tua lại) + Reading 100 câu (75p — tự quản lý giờ, không tra từ điển). 3) Chấm điểm tự động trên KIEM_TRA -> xem Báo cáo Mốc 90, phân tích Part yếu, báo cáo Tuần 13 và kết luận trung thực mức độ sẵn sàng thi thật (20p — khuyến nghị dành thêm thời gian ngoài buổi để phân tích sâu từng câu sai).",
+      "materials": "MOCK_D90 (200 câu mới hoàn toàn tại KIEM_TRA), Đồng hồ 45p + 75p, DASHBOARD, ADAPTIVE_MILESTONE, WEEKLY_REVIEW (Tuần 13).",
+      "output": "Hoàn thành trọn vẹn Đề Thi Thử Full 200 câu + Báo cáo tổng kết hành trình 90 ngày (225 giờ) + Quyết định đăng ký thi thật hoặc kế hoạch nối tiếp.",
+      "criteria": "Hoàn thành 200/200 câu trong đúng 120 phút; đánh giá riêng Listening và Reading (mục tiêu nội bộ sẵn sàng thi 700+: cả Listening và Reading đều >=75%, không có Part nào <65%). Lưu ý: Đây là bài thi thử nội bộ, không phải điểm TOEIC chính thức của ETS.",
+      "milestone": "MOCK_D90"
+    }
+  ],
+  "partGuides": [
+    {
+      "part": "Part 1",
+      "structure": "Photographs (6 câu)",
+      "questionTypes": "Mô tả người (1 người / nhiều người), mô tả vật/khung cảnh, hỗn hợp người và vật.",
+      "skills": "Quan sát nhanh chủ thể chính, nhận diện động từ hành động vs trạng thái, loại trừ bằng phương pháp gạch bỏ.",
+      "knowledge": "Hiện tại tiếp diễn chủ động (is V-ing), bị động tiếp diễn (is being V3), bị động trạng thái (is/are V3), giới từ chỉ vị trí.",
+      "strategy": "Bước 1: Nhìn ảnh 3 giây gọi thầm danh từ & động từ (ai đang làm gì, đồ vật ở đâu). Bước 2: Giữ bút trên 4 phương án A-B-C-D, loại ngay câu sai chủ ngữ/hành động.",
+      "keywords": "wearing vs putting on; holding vs reaching for; stacked/lined up/displayed; next to/across from/overlooking.",
+      "traps": "Bẫy đồng âm (walking/working, copying/coffee); bẫy bị động tiếp diễn khi ảnh không có người (is being parked); bẫy miêu tả vật không có trong ảnh.",
+      "example": "Ví dụ: Ảnh người phụ nữ đang cầm tài liệu cạnh máy in -> Đúng: 'She is holding some documents near a printer.' Sai: 'She is repairing the printer.'",
+      "timing": "~30 giây/câu (theo nhịp băng)."
+    },
+    {
+      "part": "Part 2",
+      "structure": "Question-Response (25 câu)",
+      "questionTypes": "Wh-Questions (Who, When, Where, What, Why, How), Yes/No, Choice (A or B), Negative/Tag Questions, Statements.",
+      "skills": "Tập trung tuyệt đối 2 từ đầu câu hỏi; phản xạ logic hội thoại công sở; suy luận câu trả lời gián tiếp.",
+      "knowledge": "Trợ động từ (do/does/did/have/will/can), thì động từ tương ứng thời gian, các cách từ chối/chuyển hướng lịch sự.",
+      "strategy": "Bước 1: Chốt loại câu hỏi ngay từ 2 từ đầu. Bước 2: Loại câu lặp từ gần giống âm hoặc trả lời sai loại thông tin (hỏi Where nhưng trả lời giờ). Bước 3: Chọn câu hợp logic kể cả gián tiếp ('I don't know', 'Ask Mark').",
+      "keywords": "Who -> tên/chức vụ/phòng ban; Where -> địa điểm/hướng dẫn; When -> mốc giờ/sự kiện; Why -> because/to-V/lý do ngầm.",
+      "traps": "Bẫy lặp từ nguyên văn (repeat-word trap); bẫy từ phát âm gần giống (flight/light, board/bored); bẫy Yes/No cho câu hỏi Wh- hoặc Choice.",
+      "example": "Ví dụ: 'Where did you put the quarterly budget?' -> Đúng: 'It's on Ms. Park's desk.' Bẫy: 'Yes, the budget is ready.'",
+      "timing": "~20–22 giây/câu (theo nhịp băng)."
+    },
+    {
+      "part": "Part 3",
+      "structure": "Conversations (39 câu / 13 đoạn)",
+      "questionTypes": "Ý chính/chủ đề, nghề nghiệp/địa điểm, chi tiết vấn đề/đề xuất, hành động tiếp theo, câu ngụ ý (Implied meaning), câu kết hợp biểu đồ/bảng.",
+      "skills": "Đọc trước 3 câu hỏi trong 8 giây nghỉ, nghe theo luồng thời gian (câu 1 đầu đoạn -> câu 3 cuối đoạn), nhận diện Paraphrasing.",
+      "knowledge": "Từ vựng công sở (họp, đặt hàng, sửa chữa, du lịch, nhân sự), cụm đồng nghĩa, giọng Anh-Mỹ/Anh-Anh/Úc/Canada.",
+      "strategy": "Bước 1: Đọc 3 câu hỏi trước khi băng chạy (chỉ đọc đáp án nếu kịp). Bước 2: Với câu có bảng/biểu đồ, nhìn nhanh tiêu đề cột & đối chiếu thứ tự người nói nhắc đến. Bước 3: Tô đáp án ngay rồi chuyển sang 3 câu tiếp theo.",
+      "keywords": "actually, however, unfortunately, instead, why don't we, I'll take care of..., could you...",
+      "traps": "Bẫy Distractor (nhắc phương án A trước rồi đổi ý sang B bằng 'actually/but'); bẫy nghe thấy từ giống hệt đáp án nhưng thuộc về người nói khác.",
+      "example": "Ví dụ: 'Why is the meeting moved?' Audio: 'Conference Room B is being painted.' -> Đúng: 'A room is undergoing maintenance.' (Paraphrase).",
+      "timing": "~80–85 giây/đoạn 3 câu (theo nhịp băng)."
+    },
+    {
+      "part": "Part 4",
+      "structure": "Talks (30 câu / 10 bài nói)",
+      "questionTypes": "Tin nhắn thoại (Voicemail), Thông báo công cộng (Announcement), Phát thanh/Quảng cáo, Giới thiệu diễn giả, Hướng dẫn tham quan, Họp nội bộ.",
+      "skills": "Xác định danh tính người nói và người nghe trong 2 câu mở đầu; theo dõi chuyển ý và chi tiết hành động yêu cầu ở cuối bài.",
+      "knowledge": "Câu mệnh lệnh, cấu trúc thông báo lịch trình/thay đổi, ngôn ngữ hướng dẫn, từ nối chuyển đoạn.",
+      "strategy": "Bước 1: Đọc 3 câu hỏi và nhận diện loại bài nói (người nói là ai? người nghe cần làm gì?). Bước 2: Ghi nhớ câu đầu (bối cảnh), giữa (vấn đề/chi tiết bảng) và cuối (hành động kế tiếp).",
+      "keywords": "Please note that, due to, apologize for the inconvenience, press 1, feel free to, prior to, effective immediately.",
+      "traps": "Bẫy nhầm người nói với đối tượng được nhắc đến; bẫy thay đổi thời gian/địa điểm vào phút chót; bẫy đồng âm tên riêng/số hiệu.",
+      "example": "Ví dụ: 'To reschedule your appointment, press 2.' -> Câu hỏi: 'What should listeners do to change their booking?' -> Đúng: 'Select a phone option.'",
+      "timing": "~85 giây/bài 3 câu (theo nhịp băng)."
+    },
+    {
+      "part": "Part 5",
+      "structure": "Incomplete Sentences (30 câu)",
+      "questionTypes": "Từ loại (Word Form ~35–40%), Ngữ pháp (Thì, S-V, Giới từ, Liên từ, Mệnh đề, Đại từ ~30%), Từ vựng ngữ cảnh & Collocations (~30%).",
+      "skills": "Phân tích khung câu S-V-O nhanh; nhận diện hậu tố từ loại; dịch chính xác câu từ vựng theo ngữ cảnh công sở.",
+      "knowledge": "Toàn bộ 42 chủ điểm Ngữ pháp nền tảng -> nâng cao và 360 gốc Word Family + Collocations.",
+      "strategy": "Bước 1: Nhìn 4 đáp án trước để phân loại (4 biến thể cùng gốc -> câu Word Form; 4 từ khác nghĩa -> câu Từ vựng). Bước 2: Với Word Form, xét ngay từ đứng trước & sau chỗ trống. Bước 3: Kiểm tra lại nghĩa toàn câu.",
+      "keywords": "Vị trí sau mạo từ/tính từ sở hữu -> Danh từ; bổ nghĩa động từ/tính từ -> Trạng từ; sau giới từ -> N/V-ing; trước danh từ -> Tính từ.",
+      "traps": "Bẫy danh từ ghép (N+N thay vì Adj+N); bẫy giới từ vs liên từ (despite vs although, during vs while); bẫy phân từ V-ing vs V-ed.",
+      "example": "Ví dụ: 'The team completed the audit _____.' (A) efficiency (B) efficient (C) efficiently (D) efficiencies -> (C) bổ nghĩa cho động từ completed.",
+      "timing": "Mục tiêu nội bộ: 20–25 giây/câu (tổng 10–12 phút)."
+    },
+    {
+      "part": "Part 6",
+      "structure": "Text Completion (16 câu / 4 đoạn)",
+      "questionTypes": "Ngữ pháp theo mạch đoạn (thì, đại từ quy chiếu), Từ vựng theo ngữ cảnh, Liên từ chuyển đoạn, Điền câu hoàn chỉnh (Sentence Insertion).",
+      "skills": "Đọc hiểu mạch văn xuyên suốt cả đoạn chứ không chỉ nhìn 1 câu đơn lẻ; xác định quan hệ nguyên nhân–kết quả/tương phản.",
+      "knowledge": "Sự hòa hợp thì trong văn bản, đại từ thay thế (this, these, such, they), trạng từ liên kết (however, therefore, furthermore).",
+      "strategy": "Bước 1: Đọc lướt tiêu đề/chủ đề văn bản (email, thông báo, thư mời). Bước 2: Với câu ngắn, xử lý như Part 5 nhưng kiểm tra thì của câu lân cận. Bước 3: Với câu điền cả câu, đọc kỹ câu trước VÀ câu sau chỗ trống để khớp logic.",
+      "keywords": "However, Therefore, Consequently, In addition, For this reason, As a result, This/These + Noun.",
+      "traps": "Bẫy chọn câu nghe có vẻ đúng chủ đề nhưng đứt mạch đại từ (ví dụ câu sau dùng 'They' mà câu chèn không có danh từ số nhiều).",
+      "example": "Ví dụ: Câu sau ghi 'Because of this delay, shipping is free.' -> Câu điền trước phải đề cập một sự chậm trễ (delay/postponement).",
+      "timing": "Mục tiêu nội bộ: 2–2,5 phút/đoạn (tổng 8–10 phút)."
+    },
+    {
+      "part": "Part 7",
+      "structure": "Reading Comprehension (54 câu)",
+      "questionTypes": "Single Passages (29 câu: Email, Notice, Ad, Article, Form, Chat chain, Sentence Insertion) + Multiple Passages (25 câu: 2 Double + 3 Triple Passages).",
+      "skills": "Skimming (lấy ý chính), Scanning (tìm chi tiết), Paraphrasing, Suy luận (Inference), Câu NOT/TRUE, Liên kết thông tin chéo 2–3 văn bản.",
+      "knowledge": "Vốn từ vựng công sở sâu rộng, cấu trúc câu phức, khả năng đọc nhanh không dịch từng chữ sang tiếng Việt.",
+      "strategy": "Bước 1: Xác định loại văn bản & tiêu đề (From/To/Subject/Date). Bước 2: Đọc câu hỏi 1–2 trước rồi Scan từ khóa (tên riêng, số, ngày). Bước 3: Với Double/Triple Passages, xác định điểm móc nối giữa văn bản 1 và văn bản 2–3 (mã đơn, ngày đặt, tên người, giá tiền).",
+      "keywords": "What is the purpose...? What is indicated/implied...? Which is NOT mentioned...? What does X mean by '...'? In which position [1]-[4]...",
+      "traps": "Bẫy chọn từ xuất hiện y nguyên trong bài nhưng sai câu hỏi; bẫy đọc sót dòng ghi chú nhỏ (*Note, footnote, bảng giá) hoặc cập nhật ở email thứ 2/3.",
+      "example": "Ví dụ: Email 1 đặt phòng ngày 12/5 giá $180; Hóa đơn 2 ghi giảm 10% cho thành viên -> Câu hỏi tổng tiền phải đối chiếu cả 2 văn bản ($162).",
+      "timing": "Mục tiêu nội bộ: ~55 giây–1 phút/câu (tổng 53–55 phút)."
+    }
+  ],
+  "etsFormat": [
+    {
+      "skill": "Listening",
+      "part": "Part 1",
+      "officialName": "Photographs",
+      "questions": 6,
+      "choices": "4 lựa chọn (A–D)",
+      "timing": "~3–4 phút (trong ~45 phút chung)",
+      "description": "Xem 1 bức ảnh và nghe 4 câu mô tả; chọn câu mô tả chính xác nhất nội dung bức ảnh.",
+      "beginnerStrategy": "Tập trung phân biệt hành động đang diễn ra (is/are V-ing), trạng thái (is/are V3), vị trí đồ vật và bẫy từ đồng âm."
+    },
+    {
+      "skill": "Listening",
+      "part": "Part 2",
+      "officialName": "Question-Response",
+      "questions": 25,
+      "choices": "3 lựa chọn (A–C)",
+      "timing": "~9–10 phút (trong ~45 phút chung)",
+      "description": "Nghe 1 câu hỏi hoặc câu phát biểu ngắn và 3 câu phản hồi; chọn phản hồi phù hợp nhất.",
+      "beginnerStrategy": "Bắt từ để hỏi đầu câu (Who/When/Where/Why/How), cảnh giác bẫy lặp từ và luyện câu trả lời gián tiếp."
+    },
+    {
+      "skill": "Listening",
+      "part": "Part 3",
+      "officialName": "Conversations",
+      "questions": 39,
+      "choices": "4 lựa chọn (A–D)",
+      "timing": "~17–18 phút (trong ~45 phút chung)",
+      "description": "Nghe 13 đoạn hội thoại (2–3 người nói), mỗi đoạn 3 câu hỏi; có câu hỏi kèm biểu đồ/hình ảnh và câu suy luận ngụ ý.",
+      "beginnerStrategy": "Đọc trước câu hỏi + gạch từ khóa trước khi băng chạy; nhận diện Paraphrasing và phân biệt vai trò từng người nói."
+    },
+    {
+      "skill": "Listening",
+      "part": "Part 4",
+      "officialName": "Talks",
+      "questions": 30,
+      "choices": "4 lựa chọn (A–D)",
+      "timing": "~14–15 phút (trong ~45 phút chung)",
+      "description": "Nghe 10 bài nói ngắn của 1 người (thông báo, tin nhắn thoại, hướng dẫn, bản tin), mỗi bài 3 câu hỏi; có câu kèm hình/bảng.",
+      "beginnerStrategy": "Xác định ngữ cảnh người nói/người nghe trong 2 câu đầu; nghe kỹ con số, thời gian, thay đổi lịch và yêu cầu hành động."
+    },
+    {
+      "skill": "Reading",
+      "part": "Part 5",
+      "officialName": "Incomplete Sentences",
+      "questions": 30,
+      "choices": "4 lựa chọn (A–D)",
+      "timing": "Mục tiêu nội bộ: 10–12 phút (trong 75 phút tự quản lý)",
+      "description": "Chọn từ hoặc cụm từ thích hợp nhất điền vào chỗ trống trong 30 câu đơn độc lập.",
+      "beginnerStrategy": "Phân tích cấu trúc câu (S-V-O-C) trước khi dịch; giải nhanh câu Word Form/Ngữ pháp trong ~20 giây để dành giờ cho Part 7."
+    },
+    {
+      "skill": "Reading",
+      "part": "Part 6",
+      "officialName": "Text Completion",
+      "questions": 16,
+      "choices": "4 lựa chọn (A–D)",
+      "timing": "Mục tiêu nội bộ: 8–10 phút (trong 75 phút tự quản lý)",
+      "description": "4 đoạn văn ngắn (email, thư, thông báo, quảng cáo), mỗi đoạn 4 câu gồm cả ngữ pháp, từ vựng và điền câu hoàn chỉnh vào mạch văn.",
+      "beginnerStrategy": "Đọc liền mạch câu trước và câu sau chỗ trống; với câu điền câu (Sentence Insertion), bám chặt đại từ thay thế và từ nối logic."
+    },
+    {
+      "skill": "Reading",
+      "part": "Part 7",
+      "officialName": "Reading Comprehension",
+      "questions": 54,
+      "choices": "4 lựa chọn (A–D)",
+      "timing": "Mục tiêu nội bộ: 53–55 phút (trong 75 phút tự quản lý)",
+      "description": "29 câu Single Passages (~10 bài, gồm cả chuỗi tin nhắn) + 25 câu Multiple Passages (5 bộ: 2 Double + 3 Triple Passages).",
+      "beginnerStrategy": "Đọc câu hỏi trước để xác định Scanning/Skimming; đối chiếu chéo ngày tháng, tên riêng, giá cả giữa 2–3 văn bản liên kết."
+    }
+  ],
+  "cefrMapping": [
+    {
+      "level": "A1",
+      "name": "Breakthrough (Sơ cấp nhập môn)",
+      "minListening": "60",
+      "minReading": "60",
+      "minTotal": "120",
+      "description": "Hiểu câu hỏi và thông báo cực ngắn, quen thuộc. ETS lưu ý TOEIC Bridge® phù hợp hơn cho nhóm A1–B1 đầu."
+    },
+    {
+      "level": "A2",
+      "name": "Waystage (Sơ cấp)",
+      "minListening": "110",
+      "minReading": "115",
+      "minTotal": "225",
+      "description": "Hiểu hội thoại ngắn đơn giản, văn bản ngắn có từ vựng lặp lại về công việc/đời sống hằng ngày."
+    },
+    {
+      "level": "B1",
+      "name": "Threshold (Trung cấp)",
+      "minListening": "275",
+      "minReading": "275",
+      "minTotal": "550",
+      "description": "Hiểu ý chính hội thoại/thông báo chuẩn tốc độ vừa và thư tín/văn bản công sở quen thuộc. (Mục tiêu 700+ nằm ở vùng B1 cao)."
+    },
+    {
+      "level": "B2",
+      "name": "Vantage (Trung cao cấp)",
+      "minListening": "400",
+      "minReading": "385",
+      "minTotal": "785",
+      "description": "Hiểu thảo luận công việc phức tạp, suy luận thái độ người nói và xử lý văn bản đa đoạn có từ vựng ít gặp."
+    },
+    {
+      "level": "C1",
+      "name": "Effective Operational Proficiency (Cao cấp)",
+      "minListening": "490",
+      "minReading": "455",
+      "minTotal": "945",
+      "description": "Hiểu sâu bài nói dài, ngụ ý tinh tế và tài liệu chuyên môn dày đặc. (Ghi chú ETS: ngưỡng Reading 455 có lưu ý kỹ thuật từ hội đồng thẩm định)."
+    },
+    {
+      "level": "C2",
+      "name": "Mastery (Thành thạo)",
+      "minListening": "Không quy chiếu",
+      "minReading": "Không quy chiếu",
+      "minTotal": "Không quy chiếu",
+      "description": "ETS không quy chiếu TOEIC Listening & Reading lên mức C2 vì bài thi tập trung vào giao tiếp nơi làm việc."
+    }
+  ],
+  "threeGroupDistinction": [
+    {
+      "group": "1. Kiến thức cần học (Curriculum Input)",
+      "content": "Nền tảng tiếng Anh từ mất gốc (IPA, phát âm, từ loại, 6 mẫu câu, 12 điểm thì cốt lõi, mệnh đề, Word Family, Collocations, kỹ năng Nghe-Đọc học thuật & công sở).",
+      "note": "Là điều kiện cần để hiểu bản chất ngôn ngữ, KHÔNG phải danh mục bắt buộc chính thức do ETS ban hành."
+    },
+    {
+      "group": "2. Mục tiêu kiểm tra nội bộ (Internal Benchmarks)",
+      "content": "Các ngưỡng % đúng nội bộ (VD: >=70% từng Part, >=75% Grammar, >=80% Vocab Recall, 120/150 phút để giữ Streak, XP/Level/Huy hiệu).",
+      "note": "Là công cụ quản trị tiến độ và cảnh báo sớm (Adaptive Learning) trong hệ thống cá nhân; KHÔNG phải thang điểm quy đổi chính thức của ETS."
+    },
+    {
+      "group": "3. Tiêu chuẩn đánh giá chính thức TOEIC (ETS Standards)",
+      "content": "Cấu trúc 200 câu (100 Listening ~45 phút + 100 Reading 75 phút), thang điểm quy đổi 5–495 mỗi kỹ năng (10–990 tổng) bằng phương pháp Equating nội bộ của ETS và bảng quy chiếu CEFR A1–C1.",
+      "note": "Chỉ bài thi chính thức do ETS/đơn vị ủy quyền tổ chức mới cấp phiếu điểm TOEIC hợp lệ. Hoàn thành 90 ngày KHÔNG đồng nghĩa chắc chắn đạt 700+."
+    }
+  ],
+  "references": [
+    {
+      "id": 1,
+      "group": "ETS Chính thức",
+      "name": "ETS TOEIC Official Portal",
+      "url": "https://www.ets.org/toeic.html",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Tài liệu chính thức ETS",
+      "usage": "Xác minh thông tin chung về kỳ thi TOEIC, đối tượng dự thi và liên kết chính thống của đơn vị khảo thí ETS."
+    },
+    {
+      "id": 2,
+      "group": "ETS Chính thức",
+      "name": "ETS TOEIC Test Preparation & Official Materials",
+      "url": "https://www.ets.org/toeic/test-takers/prepare.html",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Tài liệu chính thức ETS (có hướng dẫn tải mẫu)",
+      "usage": "Cổng chuẩn bị thi chính thức của ETS; cung cấp hướng dẫn ôn thi và truy cập câu hỏi mẫu TOEIC."
+    },
+    {
+      "id": 3,
+      "group": "ETS Chính thức",
+      "name": "ETS TOEIC Listening & Reading Test-Taker Resources (Examinee Handbook & Sample Questions)",
+      "url": "https://www.ets.org/toeic/test-takers/listening-reading/resources/",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Tài liệu + Audio mẫu chính thức (truy cập trên web ETS)",
+      "usage": "Xác minh cấu trúc 200 câu (Part 1–7), thời gian ~45p Listening + 75p Reading, thang điểm 5–495/kỹ năng (10–990) và bảng quy chiếu CEFR A1–C1."
+    },
+    {
+      "id": 4,
+      "group": "ETS Chính thức",
+      "name": "ETS TOEIC Test-Takers Overview",
+      "url": "https://www.ets.org/toeic/test-takers",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Tài liệu chính thức ETS",
+      "usage": "Tham khảo quy định phòng thi, định dạng bài thi hiện hành và hướng dẫn đọc phiếu điểm chính thức."
+    },
+    {
+      "id": 5,
+      "group": "Từ điển & IPA",
+      "name": "Cambridge Dictionary (UK & US IPA + Audio phát âm)",
+      "url": "https://dictionary.cambridge.org/",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Audio phát âm từ đơn chuẩn Anh-Anh & Anh-Mỹ",
+      "usage": "Đối chiếu phiên âm IPA chuẩn quốc tế, nghe phát âm từng từ trong sheet TU_VUNG, kiểm tra Collocations và ví dụ tự nhiên."
+    },
+    {
+      "id": 6,
+      "group": "Từ điển & IPA",
+      "name": "Oxford Learner's Dictionaries (Oxford 3000/5000 & IPA)",
+      "url": "https://www.oxfordlearnersdictionaries.com/",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Audio phát âm từ đơn chuẩn Anh-Anh & Anh-Mỹ",
+      "usage": "Tra cứu Word Family, sắc thái từ đồng nghĩa (Synonyms), cấp độ CEFR của từ và giới từ đi kèm."
+    },
+    {
+      "id": 7,
+      "group": "Từ điển & IPA",
+      "name": "Merriam-Webster Dictionary (American English)",
+      "url": "https://www.merriam-webster.com/",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Audio phát âm Anh-Mỹ",
+      "usage": "Kiểm chứng cách dùng Anh-Mỹ, sắc thái kinh doanh và từ đồng nghĩa/trái nghĩa trong ngữ cảnh Bắc Mỹ."
+    },
+    {
+      "id": 8,
+      "group": "Luyện Nghe & Nền tảng",
+      "name": "British Council LearnEnglish (A1–B2 Listening, Grammar, Vocabulary)",
+      "url": "https://learnenglish.britishcouncil.org/",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Audio thật bên thứ ba uy tín (giọng Anh-Anh & đa giọng)",
+      "usage": "Nguồn luyện nghe có audio thật miễn phí cho Giai đoạn 1–2 (A1–A2) kèm bài tập tương tác và transcript."
+    },
+    {
+      "id": 9,
+      "group": "Luyện Nghe & Nền tảng",
+      "name": "BBC Learning English (6 Minute English, Pronunciation Tim's Workshop)",
+      "url": "https://www.bbc.co.uk/learningenglish/",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Audio/Video thật bên thứ ba uy tín (phát âm & nối âm)",
+      "usage": "Luyện phát âm chuẩn IPA, âm ngắn/dài, nối âm (Connected Speech) và nghe tin tức/đời sống công sở cho Giai đoạn 1–4."
+    },
+    {
+      "id": 10,
+      "group": "Luyện Nghe & Đọc",
+      "name": "VOA Learning English (American English Slow & Standard Speed)",
+      "url": "https://learningenglish.voanews.com/",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Audio thật bên thứ ba uy tín (giọng Anh-Mỹ chậm -> chuẩn)",
+      "usage": "Luyện nghe tốc độ chậm (Giai đoạn 1–2) đến tốc độ chuẩn (Giai đoạn 3–4), kết hợp Dictation và Shadowing."
+    },
+    {
+      "id": 11,
+      "group": "Nghiên cứu CEFR",
+      "name": "Cambridge English — Guided Learning Hours",
+      "url": "https://www.cambridgeenglish.org/",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Tài liệu nghiên cứu sư phạm",
+      "usage": "Cơ sở khoa học cảnh báo tính khả thi: từ A0 lên B1 thường cần ~350–400 giờ học có hướng dẫn; lộ trình 90 ngày (225 giờ) cần đánh giá đầu vào trung thực."
+    },
+    {
+      "id": 12,
+      "group": "Nghiên cứu CEFR",
+      "name": "Council of Europe — Common European Framework of Reference (CEFR)",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "accessDate": "2026-12-13",
+      "status": "Đã xác minh",
+      "audioType": "Khung tham chiếu chuẩn châu Âu",
+      "usage": "Phân biệt rõ năng lực ngôn ngữ theo khung CEFR (A1–C2) với điểm thi TOEIC và mục tiêu kiểm tra nội bộ."
+    },
+    {
+      "id": 13,
+      "group": "Nội dung nội bộ",
+      "name": "Ngân hàng Transcript Listening & Đề Thi Thử Tự Biên Soạn trong File Excel này",
+      "url": "Nội bộ workbook (Sheet LUYEN_NGHE, NGAN_HANG_CAU_HOI, KIEM_TRA)",
+      "accessDate": "2026-12-13",
+      "status": "Tự biên soạn — Không phải đề ETS",
+      "audioType": "Transcript văn bản (CHƯA có file MP3 nhúng sẵn — khuyến nghị dùng công cụ đọc TTS chuẩn Anh-Mỹ/Anh-Anh tốc độ 0.85x–1.0x hoặc kết hợp Audio chính thức ETS/BBC/BC)",
+      "usage": "Cung cấp bài tập có sẵn ngay lập tức không vi phạm bản quyền ETS; minh bạch tách biệt hoàn toàn với đề thi chính thức."
+    }
+  ],
+  "disclosures": [
+    {
+      "title": "1. Thông tin đã xác minh chính thức từ ETS (truy cập 2026-12-13)",
+      "body": "Cấu trúc TOEIC L&R hiện hành gồm 200 câu (Listening 100 câu ~45 phút: Part 1=6, Part 2=25, Part 3=39, Part 4=30; Reading 100 câu 75 phút: Part 5=30, Part 6=16, Part 7=54 gồm 29 Single + 25 Multiple). Thang điểm mỗi kỹ năng 5–495, tổng 10–990. Bảng quy chiếu CEFR của ETS: A1 (L60/R60), A2 (L110/R115), B1 (L275/R275), B2 (L400/R385), C1 (L490/R455), không quy chiếu C2."
+    },
+    {
+      "title": "2. Thông tin CHƯA xác minh / Không có công bố chính thức từ ETS",
+      "body": "(a) ETS KHÔNG công bố danh mục hay số lượng từ vựng bắt buộc chính thức để đạt 700+. (b) ETS KHÔNG công bố bảng quy đổi cố định từ số câu đúng (raw score) sang điểm thang 5–495 vì mỗi đề thi thật được quy đổi bằng thuật toán Equating riêng. Do đó, mọi điểm trong file này hiển thị dưới dạng % chính xác nội bộ và khoảng tham khảo, TUYỆT ĐỐI không tuyên bố là điểm TOEIC chính thức."
+    },
+    {
+      "title": "3. Minh bạch về Audio Listening",
+      "body": "File Excel (.xlsx) KHÔNG nhúng sẵn file âm thanh MP3 thật. Các bài trong LUYEN_NGHE, DANH_GIA_DAU_VAO, NGAN_HANG_CAU_HOI và KIEM_TRA cung cấp transcript chuẩn để người học chuyển sang giọng đọc TTS (Microsoft Edge Read Aloud, NaturalReaders, TTS giọng US/UK tốc độ 0.85x–1.0x) VÀ đi kèm đường dẫn xác minh tới nguồn audio thật miễn phí (ETS Sample, BBC Learning English, British Council, VOA) để luyện tai với giọng người bản xứ thật."
+    },
+    {
+      "title": "4. Giới hạn của bài thi thử nội bộ (Ngày 80, 85, 90)",
+      "body": "Đề thi thử Ngày 90 (200 câu) tuân thủ chính xác tỷ lệ 7 Part của định dạng TOEIC hiện hành và hoàn toàn không trùng câu với ngân hàng luyện tập. Tuy nhiên, đây là đề tự biên soạn nội bộ, không phải đề thi thật của ETS và không có băng âm thanh phòng thi chuẩn hóa của ETS; kết quả dùng để đánh giá sự sẵn sàng nội bộ và nhận diện Part yếu trước khi đăng ký thi thật."
+    },
+    {
+      "title": "5. Nguyên tắc trung thực về mục tiêu 700+ trong 90 ngày",
+      "body": "90 ngày × 150 phút = 225 giờ. Theo chuẩn Cambridge Guided Learning Hours, người mất gốc hoàn toàn (A0) lên mức B1 (550–784 TOEIC) thường cần 350–400 giờ học có hướng dẫn. Vì vậy, 700+ là mục tiêu phấn đấu, không phải cam kết; người đầu vào A0/A1 cần theo dõi sát cảnh báo tại DANH_GIA_DAU_VAO và ADAPTIVE_MILESTONE để điều chỉnh kịp thời."
+    }
+  ]
+}

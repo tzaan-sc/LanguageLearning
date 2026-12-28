@@ -1,0 +1,2835 @@
+[
+  {
+    "id": "GRM01",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Alphabet (26 chữ cái) & Hệ thống Nguyên âm IPA (Âm ngắn vs Âm dài, Nguyên âm đôi)",
+    "definition": "Tiếng Anh không viết sao đọc vậy như tiếng Việt. 26 chữ cái tạo ra 44 âm vị trong bảng phiên âm quốc tế IPA (20 nguyên âm + 24 phụ âm). Nắm nguyên âm ngắn/dài là gốc để nghe không bị nhầm từ.",
+    "formula": "Nguyên âm đơn ngắn: /ɪ/, /e/, /æ/, /ʌ/, /ɒ/ (UK) /ɑː/ (US), /ʊ/, /ə/ (âm schwa yếu).\nNguyên âm đơn dài (có dấu ː): /iː/, /uː/, /ɑː/, /ɔː/, /ɜː/.\nNguyên âm đôi: /eɪ/, /aɪ/, /ɔɪ/, /aʊ/, /oʊ/ (US) /əʊ/ (UK), /ɪə/, /eə/, /ʊə/.",
+    "position": "Mỗi âm tiết tiếng Anh bắt buộc có một hạt nhân nguyên âm. Âm schwa /ə/ chỉ xuất hiện ở âm tiết KHÔNG nhấn trọng âm (VD: about /əˈbaʊt/, office /ˈɔːfɪs/).",
+    "usage": "1) Phân biệt nghĩa cặp từ tối thiểu (minimal pairs): ship /ʃɪp/ (tàu) ≠ sheep /ʃiːp/ (cừu); live /lɪv/ (sống) ≠ leave /liːv/ (rời đi); full /fʊl/ ≠ fool /fuːl/.\n2) Nhận biết âm schwa /ə/ giúp nghe ra các từ chức năng bị lướt nhanh (to /tə/, for /fər/, a /ə/).",
+    "signals": "Trong từ điển chuẩn (Cambridge/Oxford): dấu /ː/ chỉ nguyên âm dài; dấu /ˈ/ đứng TRƯỚC âm tiết mang trọng âm chính.",
+    "exampleEn": "Please leave the receipt on the seat before you leave.",
+    "exampleVi": "Vui lòng để lại biên lai trên ghế trước khi bạn rời đi.",
+    "sentenceAnalysis": "leave (/liːv/ - nguyên âm dài) | receipt (/rɪˈsiːt/ - âm 'p' câm, nguyên âm dài /iː/) | seat (/siːt/ ≠ sit /sɪt/).",
+    "commonMistakes": "Người Việt hay đọc đồng hóa /iː/ và /ɪ/ thành một âm 'i' duy nhất, hoặc đọc /æ/ thành /e/ khiến 'bad' nghe thành 'bed', 'staff' nhầm với 'stuff'.",
+    "comparison": "So sánh Anh-Mỹ vs Anh-Anh:\n• 'office/stop': US dùng /ɔː/ hoặc /ɑː/ (/stɑːp/), UK dùng /ɒ/ (/stɒp/).\n• 'ask/advance/staff': US dùng /æ/ (/æsk/), UK dùng /ɑː/ (/ɑːsk/).",
+    "practice": "1. Từ nào có nguyên âm dài /iː/? (A) sit  (B) ship  (C) seat  (D) slip\n2. Âm nào là âm schwa /ə/ trong từ 'support' /səˈpɔːrt/? (A) âm tiết 1  (B) âm tiết 2  (C) cả hai  (D) không có",
+    "answer": "1. (C) | 2. (A)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Từ nào có nguyên âm dài /iː/?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "sit"
+          },
+          {
+            "label": "B",
+            "text": "ship"
+          },
+          {
+            "label": "C",
+            "text": "seat"
+          },
+          {
+            "label": "D",
+            "text": "slip"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "Âm nào là âm schwa /ə/ trong từ 'support' /səˈpɔːrt/?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "âm tiết 1"
+          },
+          {
+            "label": "B",
+            "text": "âm tiết 2"
+          },
+          {
+            "label": "C",
+            "text": "cả hai"
+          },
+          {
+            "label": "D",
+            "text": "không có"
+          }
+        ],
+        "answer": "A"
+      }
+    ],
+    "explanation": "Câu 1: (C) 'seat' đọc /siːt/ (dài); (A) sit /sɪt/, (B) ship /ʃɪp/, (D) slip /slɪp/ đều là /ɪ/ ngắn.\nCâu 2: (A) Trọng âm rơi âm tiết 2 (/ˈpɔːrt/), nên âm tiết 1 không nhấn bị rút về âm schwa /sə/.",
+    "difficulty": "Cơ bản",
+    "day": 1
+  },
+  {
+    "id": "GRM02",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Phụ âm IPA, Âm cuối (Ending Sounds), Trọng âm Từ/Câu, Nối âm & Anh-Anh vs Anh-Mỹ",
+    "definition": "24 phụ âm chia thành cặp vô thanh (dây thanh không rung: /p, t, k, f, θ, s, ʃ, tʃ/) và hữu thanh (dây thanh rung: /b, d, g, v, ð, z, ʒ, dʒ/). Trong giao tiếp tự nhiên, âm cuối nối sang nguyên âm từ kế tiếp (Connected Speech).",
+    "formula": "• Nối phụ âm + nguyên âm: 'check_in' -> /tʃe-kɪn/; 'an_hour' -> /ə-naʊər/.\n• Trọng âm câu: Nhấn vào từ mang nội dung (N, V chính, Adj, Adv); lướt nhẹ từ chức năng (a, the, in, of, to, is).\n• US Flap T: âm /t/ giữa 2 nguyên âm đọc nhẹ gần /d/ ('water' -> /ˈwɔːdər/, 'meeting' -> /ˈmiːdɪŋ/).",
+    "position": "Phụ âm cuối quyết định ngữ pháp & nghĩa: 'price' (/s/) ≠ 'prize' (/z/); 'work' (/k/) ≠ 'worked' (/kt/).",
+    "usage": "1) Phát âm đủ âm cuối để phân biệt số nhiều (-s), quá khứ (-ed) và cặp từ gần âm.\n2) Nhận diện 4 giọng TOEIC chính thức (Mỹ, Anh, Úc, Canada): giọng Anh/Úc thường lược âm /r/ cuối âm tiết ('car' /kɑː/, 'schedule' /ˈʃedjuːl/).",
+    "signals": "Nghe bẫy Part 1–2: cặp âm /θ/-/s/ (thank/sank), /ʃ/-/s/ (sheet/seat), /r/-/l/ (arrive/alive), /p/-/b/ (pay/bay).",
+    "exampleEn": "Can you check in at the front desk right away?",
+    "exampleVi": "Bạn có thể làm thủ tục nhận phòng ở quầy lễ tân ngay lập tức không?",
+    "sentenceAnalysis": "Nhấn trọng âm câu: CHECK IN — FRONT DESK — RIGHT a-WAY | Nối âm: check_in (/tʃe-kɪn/), right_away (/raɪ-də-weɪ/ kiểu Mỹ).",
+    "commonMistakes": "Bỏ âm cuối khiến 'seat/see/seed' đọc giống nhau; không biết nối âm nên nghe 'pick it up' (/pɪ-kɪ-tʌp/) không nhận ra 3 từ quen thuộc.",
+    "comparison": "So sánh Danh từ vs Động từ 2 âm tiết cùng chữ viết:\n• 'PREsent' (n: món quà) vs 'preSENT' (v: trình bày).\n• 'REcord' (n: hồ sơ) vs 'reCORD' (v: ghi âm).\n• 'PROject' (n: dự án) vs 'proJECT' (v: dự phóng).",
+    "practice": "1. Từ nào có phụ âm câm (không phát âm)? (A) receipt  (B) accept  (C) inspect  (D) respect\n2. Cụm 'turn it off' khi người bản xứ nối âm nghe gần giống: (A) turn-it-of  (B) tur-ni-toff  (C) tur-nit-o  (D) tu-ni-to",
+    "answer": "1. (A) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Từ nào có phụ âm câm (không phát âm)?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "receipt"
+          },
+          {
+            "label": "B",
+            "text": "accept"
+          },
+          {
+            "label": "C",
+            "text": "inspect"
+          },
+          {
+            "label": "D",
+            "text": "respect"
+          }
+        ],
+        "answer": "A"
+      },
+      {
+        "num": 2,
+        "question": "Cụm 'turn it off' khi người bản xứ nối âm nghe gần giống:",
+        "choices": [
+          {
+            "label": "A",
+            "text": "turn-it-of"
+          },
+          {
+            "label": "B",
+            "text": "tur-ni-toff"
+          },
+          {
+            "label": "C",
+            "text": "tur-nit-o"
+          },
+          {
+            "label": "D",
+            "text": "tu-ni-to"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (A) 'receipt' /rɪˈsiːt/ có chữ 'p' câm hoàn toàn; các từ (B), (C), (D) đều phát âm rõ cụm phụ âm cuối /pt/, /kt/.\nCâu 2: (B) Phụ âm /n/ nối sang /ɪ/ -> 'ni', phụ âm /t/ nối sang /ɒ/ -> 'toff' (/tɜːr-nɪ-tɔːf/).",
+    "difficulty": "Cơ bản",
+    "day": 2
+  },
+  {
+    "id": "GRM03",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "9 Từ loại (Parts of Speech) & Vị trí bắt buộc trong câu tiếng Anh",
+    "definition": "Mọi từ tiếng Anh đều thuộc 1 trong 9 từ loại chính: Noun (Danh từ), Verb (Động từ), Adjective (Tính từ), Adverb (Trạng từ), Pronoun (Đại từ), Preposition (Giới từ), Conjunction (Liên từ), Determiner (Từ hạn định), Articles (Mạo từ — nhóm con của Determiner).",
+    "formula": "• Vị trí NOUN (N): Chủ ngữ (đầu câu), Tân ngữ (sau V / sau Giới từ), sau Mạo từ/Tính từ sở hữu/Lượng từ/Tính từ.\n• Vị trí VERB (V): Ngay sau Chủ ngữ (S + V).\n• Vị trí ADJ: Trước Danh từ (Adj + N) hoặc sau To Be / Linking Verbs (seem, become, feel, remain, look).\n• Vị trí ADV: Bổ nghĩa cho Verb (V + Adv / Adv + V), trước Adj (Adv + Adj), trước Adv khác, hoặc đầu câu bổ nghĩa cả câu.",
+    "position": "Trong cụm danh từ chuẩn: [Determiner/Article] + [Adverb] + [Adjective] + [NOUN CHÍNH]. Ví dụ: 'a remarkably efficient manager'.",
+    "usage": "Đây là nền móng số 1 để dịch đúng câu không bị ngược nghĩa VÀ giải quyết 35–40% câu Part 5 (Word Form) bằng phân tích vị trí trước-sau chỗ trống.",
+    "signals": "Hậu tố nhận diện cơ bản: N (-tion, -ment, -ity, -er/-or, -ness); Adj (-ive, -ous, -able, -al, -ful); Adv (-ly); V (-ize, -ify, -ate).",
+    "exampleEn": "Our highly experienced director carefully reviewed the financial report before the meeting.",
+    "exampleVi": "Giám đốc rất giàu kinh nghiệm của chúng tôi đã xem xét kỹ lưỡng bản báo cáo tài chính trước cuộc họp.",
+    "sentenceAnalysis": "Our (Det) + highly (Adv) + experienced (Adj) + director (N-S) | carefully (Adv) + reviewed (V) | the (Art) + financial (Adj) + report (N-O) | before (Prep) + the meeting (N).",
+    "commonMistakes": "Người Việt hay đặt Tính từ SAU Danh từ theo thói quen tiếng Việt ('report financial' ❌ -> 'financial report' ✅), hoặc dùng Tính từ bổ nghĩa Động từ ('work efficient' ❌ -> 'work efficiently' ✅).",
+    "comparison": "Phân biệt ADJ sau Linking Verb vs ADV sau Action Verb:\n• 'The manager looked angry.' (Linking verb: trông có vẻ tức giận -> ADJ).\n• 'The manager looked angrily at the screen.' (Action verb: nhìn một cách giận dữ -> ADV).",
+    "practice": "1. The company needs an _____ solution to reduce shipping delays. (A) innovate  (B) innovation  (C) innovative  (D) innovatively\n2. All technicians must inspect the valves _____ before restarting the pump. (A) careful  (B) carefully  (C) care  (D) carefulness",
+    "answer": "1. (C) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "The company needs an _____ solution to reduce shipping delays.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "innovate"
+          },
+          {
+            "label": "B",
+            "text": "innovation"
+          },
+          {
+            "label": "C",
+            "text": "innovative"
+          },
+          {
+            "label": "D",
+            "text": "innovatively"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "All technicians must inspect the valves _____ before restarting the pump.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "careful"
+          },
+          {
+            "label": "B",
+            "text": "carefully"
+          },
+          {
+            "label": "C",
+            "text": "care"
+          },
+          {
+            "label": "D",
+            "text": "carefulness"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (C) Chỗ trống nằm giữa mạo từ 'an' và danh từ 'solution' -> cần Tính từ 'innovative'. (A) là V, (B) là N, (D) là Adv.\nCâu 2: (B) Cần Trạng từ 'carefully' bổ nghĩa cho động từ hành động 'inspect' (đứng sau tân ngữ 'the valves'). (A) là Adj, (C) là V/N, (D) là N.",
+    "difficulty": "Cơ bản",
+    "day": 3
+  },
+  {
+    "id": "GRM04",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Thành phần câu & 6 Cấu trúc câu cốt lõi của tiếng Anh",
+    "definition": "Mọi câu tiếng Anh chuẩn đều xoay quanh 5 thành phần: Subject (S - Chủ ngữ), Verb (V - Động từ), Object (O - Tân ngữ), Complement (C - Bổ ngữ), Adverbial (Adv - Trạng ngữ). Mọi câu đơn đều quy về 6 khung cốt lõi.",
+    "formula": "1) S + V (Nội động từ): Prices rose.\n2) S + V + O (Ngoại động từ): Staff signed the form.\n3) S + Be/Linking V + Adj (Bổ ngữ tính từ): The lobby is spotless.\n4) S + Be/Linking V + N (Bổ ngữ danh từ): Ms. Lee is an architect.\n5) S + V + O1(người) + O2(vật): He sent me the invoice.\n6) S + V + O + C (Adj/N bổ nghĩa cho O): We found the app useful. / They appointed her director.",
+    "position": "Tiếng Anh tuân thủ chặt trật tự S – V – O – (Cách thức) – (Địa điểm) – (Thời gian).",
+    "usage": "Giúp người mất gốc không bao giờ viết câu thiếu động từ (VD: 'She very busy' ❌ -> thiếu 'is') và nhận diện ngay cấu trúc Part 5 (nhất là mẫu 6: find/make/keep/consider + O + ADJ!).",
+    "signals": "Động từ hay tạo mẫu 5 (2 tân ngữ): give, send, offer, show, bring, tell.\nĐộng từ hay tạo mẫu 6 (S+V+O+Adj): make, keep, find, consider, leave.",
+    "exampleEn": "Customers found our updated booking portal extremely convenient.",
+    "exampleVi": "Khách hàng nhận thấy cổng đặt chỗ cập nhật của chúng tôi cực kỳ tiện lợi.",
+    "sentenceAnalysis": "S: Customers | V: found | O: our updated booking portal | C (Object Complement): extremely convenient (Adv + Adj bổ nghĩa cho O).",
+    "commonMistakes": "Lỗi mẫu 6 kinh điển: thấy động từ 'found/made/kept' nên chọn Trạng từ ('made the process efficiently' ❌) -> SAI! Phải dùng TÍNH TỪ bổ nghĩa cho tân ngữ ('made the process efficient' ✅).",
+    "comparison": "So sánh Mẫu 5 (S+V+O+O) vs Mẫu 6 (S+V+O+C):\n• 'She made me a coffee.' (O1 ≠ O2: tôi ≠ ly cà phê -> Mẫu 5).\n• 'She made me happy.' (C mô tả O: tôi vui -> Mẫu 6).",
+    "practice": "1. Regular maintenance keeps office printers _____ for years. (A) rely  (B) reliable  (C) reliably  (D) reliability\n2. Which sentence follows the pattern S + V + O + O? (A) The train arrived early.  (B) She is our branch manager.  (C) The agency sent clients a brochure.  (D) The report looks accurate.",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Regular maintenance keeps office printers _____ for years.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "rely"
+          },
+          {
+            "label": "B",
+            "text": "reliable"
+          },
+          {
+            "label": "C",
+            "text": "reliably"
+          },
+          {
+            "label": "D",
+            "text": "reliability"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Which sentence follows the pattern S + V + O + O?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "The train arrived early."
+          },
+          {
+            "label": "B",
+            "text": "She is our branch manager."
+          },
+          {
+            "label": "C",
+            "text": "The agency sent clients a brochure."
+          },
+          {
+            "label": "D",
+            "text": "The report looks accurate."
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Cấu trúc Mẫu 6 'keep + O (office printers) + Adj (reliable)' = giữ cho máy in luôn ổn định. (A) V, (C) Adv sai vì không bổ nghĩa 'keeps', (D) N sai.\nCâu 2: (C) 'sent' có 2 tân ngữ: 'clients' (O1 người) và 'a brochure' (O2 vật). (A) S+V+Adv, (B) S+Be+N, (D) S+Linking V+Adj.",
+    "difficulty": "Cơ bản",
+    "day": 4
+  },
+  {
+    "id": "GRM05",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Hệ thống Động từ (V0, V-ing, V-ed/V3) & Quy tắc chính tả -s/-es, -ed, -ing",
+    "definition": "Động từ tiếng Anh biến đổi hình thái theo chủ ngữ và thời gian qua 5 dạng: V0 (nguyên mẫu), V-s/es (ngôi 3 số ít hiện tại), V-ing (hiện tại phân từ), V2 (quá khứ đơn), V3 (quá khứ phân từ — dùng cho thì Hoàn thành & Bị động).",
+    "formula": "• Thêm -s/-es: Tận cùng o, s, x, z, ch, sh -> +es (goes, fixes, watches); phụ âm + y -> ies (apply -> applies, carry -> carries).\n• Thêm -ed: Tận cùng e -> +d (managed); phụ âm + y -> ied (replied); 1 âm tiết CVC (trừ w,x,y) hoặc 2 âm tiết nhấn âm 2 -> gấp đôi phụ âm cuối (plan -> planned, submit -> submitted).\n• Thêm -ing: Bỏ 'e' câm + ing (make -> making); 'ie' -> ying (tie -> tying); gấp đôi phụ âm cuối (stop -> stopping, begin -> beginning).",
+    "position": "Động từ chính luôn đứng sau Chủ ngữ. Dạng V-ing đứng một mình KHÔNG làm được động từ chính của câu (phải có 'be' đi trước: 'is working').",
+    "usage": "Nắm quy tắc chia và đọc đuôi -s/-es (/s/, /z/, /ɪz/) và -ed (/t/ sau p,k,f,s,ʃ,tʃ; /ɪd/ sau t,d; /d/ còn lại) để vừa viết đúng chính tả vừa nghe chuẩn thì quá khứ trong Listening.",
+    "signals": "Đuôi -ed phát âm /ɪd/: wanted, needed, updated, submitted.\nĐuôi -ed phát âm /t/: worked, finished, shipped, asked.",
+    "exampleEn": "The supervisor carefully reviewed and submitted all updated safety checklists yesterday.",
+    "exampleVi": "Người giám sát đã xem xét kỹ lưỡng và nộp tất cả các danh sách kiểm tra an toàn cập nhật hôm qua.",
+    "sentenceAnalysis": "S: The supervisor | V1: reviewed (review + ed) | V2: submitted (submit nhấn âm 2 -> gấp đôi 't' + ed) | O: all updated safety checklists.",
+    "commonMistakes": "Quên gấp đôi phụ âm ('planed' ❌ -> 'planned' ✅, 'submited' ❌ -> 'submitted' ✅); hoặc đổi 'y' thành 'i' khi thêm '-ing' ('carriing' ❌ -> 'carrying' ✅).",
+    "comparison": "Phân biệt động từ có quy tắc (work–worked–worked) vs bất quy tắc (send–sent–sent; buy–bought–bought; write–wrote–written; cost–cost–cost).",
+    "practice": "1. Dạng quá khứ đơn đúng của động từ 'submit' và 'apply' là: (A) submited / applyed  (B) submitted / applied  (C) submitted / applyed  (D) submited / applied\n2. Động từ nào có đuôi -ed phát âm là /ɪd/? (A) shipped  (B) worked  (C) updated  (D) planned",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Dạng quá khứ đơn đúng của động từ 'submit' và 'apply' là:",
+        "choices": [
+          {
+            "label": "A",
+            "text": "submited / applyed"
+          },
+          {
+            "label": "B",
+            "text": "submitted / applied"
+          },
+          {
+            "label": "C",
+            "text": "submitted / applyed"
+          },
+          {
+            "label": "D",
+            "text": "submited / applied"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Động từ nào có đuôi -ed phát âm là /ɪd/?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "shipped"
+          },
+          {
+            "label": "B",
+            "text": "worked"
+          },
+          {
+            "label": "C",
+            "text": "updated"
+          },
+          {
+            "label": "D",
+            "text": "planned"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) 'submit' nhấn âm 2 kết thúc phụ âm-nguyên âm-phụ âm -> gấp đôi 't' (submitted); 'apply' kết thúc phụ âm 'l' + 'y' -> đổi 'y' thành 'ied' (applied).\nCâu 2: (C) 'update' kết thúc bằng âm /t/ nên +ed đọc /ɪd/. (A) /t/, (B) /t/, (D) /d/.",
+    "difficulty": "Cơ bản",
+    "day": 5
+  },
+  {
+    "id": "GRM06",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Động từ 'To Be' (am / is / are / was / were) & Sự khác biệt với Động từ thường",
+    "definition": "'To Be' là động từ liên kết (linking verb) nối Chủ ngữ với danh từ, tính từ hoặc cụm giới từ chỉ vị trí/trạng thái — mang nghĩa 'thì, là, ở'. To Be tự làm trợ động từ cho chính nó khi phủ định và đặt câu hỏi.",
+    "formula": "• Hiện tại: I am | He/She/It/N(số ít/U) is | You/We/They/N(số nhiều) are.\n• Quá khứ: I/He/She/It was | You/We/They were.\n• Phủ định: S + be + not (isn't / aren't / wasn't / weren't).\n• Nghi vấn: Be + S + Adj/N/Prep Phrase?",
+    "position": "Đứng ngay sau Chủ ngữ trong câu trần thuật; đảo lên trước Chủ ngữ trong câu hỏi Yes/No.",
+    "usage": "1) Giới thiệu nghề nghiệp, tính chất, vị trí ('The office is on the 3rd floor').\n2) Làm trợ động từ cho thì Tiếp diễn (be + V-ing) và Câu Bị động (be + V3).",
+    "signals": "Không dùng 'do/does/did' với To Be! ('Do you be busy?' ❌ -> 'Are you busy?' ✅).",
+    "exampleEn": "The conference rooms on the fourth floor are currently available for booking.",
+    "exampleVi": "Các phòng hội nghị trên tầng bốn hiện đang trống để đặt lịch.",
+    "sentenceAnalysis": "S: The conference rooms (số nhiều — 'on the fourth floor' chỉ là cụm giới từ phụ) | V: are | Adv: currently | C: available.",
+    "commonMistakes": "LỖI KINH ĐIỂN CỦA NGƯỜI VIỆT: Đặt 'is/are' trước động từ thường nguyên mẫu ('I am work here' ❌ -> 'I work here' ✅; 'She is agree' ❌ -> 'She agrees' ✅).",
+    "comparison": "To Be + V0 = SAI NGỮ PHÁP!\nTo Be chỉ đi cùng: (1) Adj/N/Prep ('is ready'), (2) V-ing chủ động ('is working'), (3) V3 bị động ('is closed').",
+    "practice": "1. All training materials _____ available on the employee intranet right now. (A) is  (B) are  (C) do  (D) be\n2. Câu nào ĐÚNG ngữ pháp? (A) He is work in Milan.  (B) Does she ready now?  (C) The lobby was crowded yesterday.  (D) They wasn't at the meeting.",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "All training materials _____ available on the employee intranet right now.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "is"
+          },
+          {
+            "label": "B",
+            "text": "are"
+          },
+          {
+            "label": "C",
+            "text": "do"
+          },
+          {
+            "label": "D",
+            "text": "be"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Câu nào ĐÚNG ngữ pháp?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "He is work in Milan."
+          },
+          {
+            "label": "B",
+            "text": "Does she ready now?"
+          },
+          {
+            "label": "C",
+            "text": "The lobby was crowded yesterday."
+          },
+          {
+            "label": "D",
+            "text": "They wasn't at the meeting."
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Chủ ngữ 'All training materials' là số nhiều + tính từ 'available' -> dùng 'are'. (A) số ít, (C) không dùng 'do' với Adj, (D) chưa chia.\nCâu 2: (C) Đúng cấu trúc S (số ít) + was + Adj. (A) thừa 'is' trước V0, (B) dùng sai 'Does' với Adj, (D) 'They' phải đi với 'weren't'.",
+    "difficulty": "Cơ bản",
+    "day": 6
+  },
+  {
+    "id": "GRM07",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Thì Hiện tại đơn (Present Simple)",
+    "definition": "Diễn tả thói quen lặp lại, sự thật hiển nhiên, quy trình công việc cố định và lịch trình tàu xe/hội nghị đã ấn định sẵn.",
+    "formula": "• Khẳng định: S(I/You/We/They/Pl) + V0 | S(He/She/It/Sing/U) + V-s/es.\n• Phủ định: S + do/does + not + V0.\n• Nghi vấn: Do/Does + S + V0?",
+    "position": "Động từ chính của mệnh đề chính. Trạng từ tần suất (always, usually, often, sometimes, rarely, never) đứng TRƯỚC động từ thường và SAU To Be.",
+    "usage": "1) Quy trình/chính sách công ty ('The warehouse ships orders daily').\n2) Lịch trình cố định tương lai ('The flight departs at 7:30 a.m. tomorrow').\n3) Mệnh đề điều kiện loại 1 và mệnh đề thời gian (when/before/until).",
+    "signals": "every day/week/month, always, usually, regularly, routinely, annually, quarterly, on Mondays.",
+    "exampleEn": "Our accounting office routinely processes vendor invoices every Tuesday morning.",
+    "exampleVi": "Phòng kế toán của chúng tôi thường xuyên xử lý hóa đơn nhà cung cấp vào mỗi sáng thứ Ba.",
+    "sentenceAnalysis": "S: Our accounting office (số ít) | Adv: routinely | V: processes (+es) | O: vendor invoices | Adv time: every Tuesday morning.",
+    "commonMistakes": "1) Quên thêm -s/-es với chủ ngữ ngôi thứ 3 số ít.\n2) Đã mượn 'does/doesn't' nhưng vẫn chia -s ở động từ chính ('Does he works?' ❌ -> 'Does he work?' ✅).",
+    "comparison": "Present Simple (thói quen/lịch cố định: 'She manages the branch') vs Present Continuous (đang xảy ra ngay lúc nói/tạm thời: 'She is managing the branch this week while Mark is away').",
+    "practice": "1. The express shuttle to Central Station _____ every fifteen minutes on weekdays. (A) depart  (B) departs  (C) departing  (D) is depart\n2. Our branch does not _____ personal checks for purchases under twenty dollars. (A) accepts  (B) accepted  (C) accept  (D) accepting",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "The express shuttle to Central Station _____ every fifteen minutes on weekdays.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "depart"
+          },
+          {
+            "label": "B",
+            "text": "departs"
+          },
+          {
+            "label": "C",
+            "text": "departing"
+          },
+          {
+            "label": "D",
+            "text": "is depart"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Our branch does not _____ personal checks for purchases under twenty dollars.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "accepts"
+          },
+          {
+            "label": "B",
+            "text": "accepted"
+          },
+          {
+            "label": "C",
+            "text": "accept"
+          },
+          {
+            "label": "D",
+            "text": "accepting"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Chủ ngữ 'The express shuttle' số ít + dấu hiệu lịch trình lặp lại 'every fifteen minutes' -> 'departs'. (A) thiếu -s, (C) thiếu be, (D) sai cấu trúc be+V0.\nCâu 2: (C) Sau trợ động từ phủ định 'does not', động từ chính luôn ở dạng nguyên mẫu V0 'accept'.",
+    "difficulty": "Cơ bản",
+    "day": 7
+  },
+  {
+    "id": "GRM08",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Thì Hiện tại tiếp diễn (Present Continuous) & Động từ trạng thái (Stative Verbs)",
+    "definition": "Diễn tả hành động đang diễn ra ngay tại thời điểm nói, dự án đang triển khai trong giai đoạn hiện tại, hoặc kế hoạch cá nhân đã chốt chắc chắn trong tương lai gần.",
+    "formula": "• Khẳng định: S + am/is/are + V-ing.\n• Phủ định: S + am/is/are + not + V-ing.\n• Nghi vấn: Am/Is/Are + S + V-ing?\n• Bị động (Part 1!): S + am/is/are + being + V3.",
+    "position": "Động từ chính. Trong TOEIC Part 1, 70%+ câu mô tả người hành động dùng Present Continuous.",
+    "usage": "1) Hành động đang diễn ra trước mắt ('A woman is typing on a laptop').\n2) Tình trạng tạm thời ('We are currently renovating the lobby').\n3) Ngoại lệ: Động từ trạng thái (know, believe, own, belong, prefer, understand, seem, need) KHÔNG chia tiếp diễn!",
+    "signals": "now, right now, currently, at the moment, at present, this week/month, Look!, Listen!.",
+    "exampleEn": "The IT department is currently upgrading our email servers to improve security.",
+    "exampleVi": "Phòng CNTT hiện đang nâng cấp máy chủ email của chúng tôi để cải thiện bảo mật.",
+    "sentenceAnalysis": "S: The IT department (số ít) | Aux: is | Adv: currently | V-ing: upgrading | O: our email servers | Purpose: to improve security.",
+    "commonMistakes": "Chia tiếp diễn cho động từ trạng thái ('I am knowing the answer' ❌ -> 'I know the answer' ✅); hoặc quên To Be ('He holding a box' ❌ -> 'He is holding a box' ✅).",
+    "comparison": "Part 1 bẫy lớn: 'The box is being stacked' (đang CÓ NGƯỜI thực hiện hành động xếp) ≠ 'The boxes are stacked' (trạng thái sẵn trên kệ, không cần có người trong ảnh).",
+    "practice": "1. Please use the side staircase because maintenance workers _____ the main elevator now. (A) repair  (B) repaired  (C) are repairing  (D) repairs\n2. Câu nào ĐÚNG ngữ pháp? (A) This warehouse is belonging to Apex Corp.  (B) She currently needs extra printer paper.  (C) They are own three retail stores.  (D) I am understand your concern.",
+    "answer": "1. (C) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Please use the side staircase because maintenance workers _____ the main elevator now.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "repair"
+          },
+          {
+            "label": "B",
+            "text": "repaired"
+          },
+          {
+            "label": "C",
+            "text": "are repairing"
+          },
+          {
+            "label": "D",
+            "text": "repairs"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "Câu nào ĐÚNG ngữ pháp?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "This warehouse is belonging to Apex Corp."
+          },
+          {
+            "label": "B",
+            "text": "She currently needs extra printer paper."
+          },
+          {
+            "label": "C",
+            "text": "They are own three retail stores."
+          },
+          {
+            "label": "D",
+            "text": "I am understand your concern."
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (C) Dấu hiệu 'now' + hành động đang diễn ra với chủ ngữ số nhiều 'workers' -> 'are repairing'.\nCâu 2: (B) 'need' là động từ trạng thái (Stative Verb) nên chia Present Simple kể cả khi có 'currently'. Các từ belong, own, understand ở (A), (C), (D) đều không chia tiếp diễn.",
+    "difficulty": "Cơ bản",
+    "day": 8
+  },
+  {
+    "id": "GRM09",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Thì Quá khứ đơn (Past Simple)",
+    "definition": "Diễn tả hành động đã bắt đầu VÀ đã kết thúc hoàn toàn tại một thời điểm xác định trong quá khứ.",
+    "formula": "• Khẳng định: S + V-ed / V2 (cột 2 bất quy tắc) | S + was/were.\n• Phủ định: S + did not (didn't) + V0 | S + wasn't/weren't.\n• Nghi vấn: Did + S + V0? | Was/Were + S ...?",
+    "position": "Động từ chính cho sự kiện đã chấm dứt trong quá khứ.",
+    "usage": "1) Kể chuỗi hành động đã xong ('We received the invoice, verified the total, and paid it').\n2) Báo cáo kết quả năm/quý/tháng trước ('Sales increased by 12% last quarter').",
+    "signals": "yesterday, last week/month/year/quarter, ... ago (two days ago), in 2022, previously, formerly, earlier today.",
+    "exampleEn": "Last quarter, Meridian Labs opened a new research facility in Singapore.",
+    "exampleVi": "Quý trước, Meridian Labs đã khai trương một cơ sở nghiên cứu mới tại Singapore.",
+    "sentenceAnalysis": "Adv time: Last quarter | S: Meridian Labs | V2/ed: opened | O: a new research facility | Adv place: in Singapore.",
+    "commonMistakes": "Chia quá khứ sau 'did/didn't' ('Did you received the email?' ❌ -> 'Did you receive the email?' ✅); dùng nhầm Present Perfect khi câu đã có mốc thời gian kết thúc như 'yesterday / last year'.",
+    "comparison": "Past Simple ('She worked here in 2021' — đã kết thúc năm 2021) vs Present Perfect ('She has worked here since 2021' — đến nay vẫn còn làm).",
+    "practice": "1. The courier _____ the signed contract to our downtown branch two hours ago. (A) delivers  (B) delivered  (C) has delivered  (D) delivering\n2. Did the vendor _____ the revised quotation before five o'clock yesterday? (A) sent  (B) sends  (C) send  (D) sending",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "The courier _____ the signed contract to our downtown branch two hours ago.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "delivers"
+          },
+          {
+            "label": "B",
+            "text": "delivered"
+          },
+          {
+            "label": "C",
+            "text": "has delivered"
+          },
+          {
+            "label": "D",
+            "text": "delivering"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Did the vendor _____ the revised quotation before five o'clock yesterday?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "sent"
+          },
+          {
+            "label": "B",
+            "text": "sends"
+          },
+          {
+            "label": "C",
+            "text": "send"
+          },
+          {
+            "label": "D",
+            "text": "sending"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Dấu hiệu 'two hours ago' là mốc quá khứ đã chấm dứt -> bắt buộc Past Simple 'delivered' (không dùng Present Perfect với 'ago').\nCâu 2: (C) Câu hỏi đã có trợ động từ 'Did' nên động từ chính trở về nguyên mẫu V0 'send'.",
+    "difficulty": "Cơ bản",
+    "day": 9
+  },
+  {
+    "id": "GRM10",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Thì Tương lai đơn (Future Simple — will + V0)",
+    "definition": "Diễn tả quyết định đưa ra ngay lúc nói, lời hứa, đề nghị giúp đỡ, dự đoán hoặc thông báo chính thức về sự kiện sẽ xảy ra trong tương lai.",
+    "formula": "• Khẳng định: S + will + V0 (bị động: S + will be + V3).\n• Phủ định: S + will not (won't) + V0.\n• Nghi vấn: Will + S + V0?",
+    "position": "Động từ chính mệnh đề chính. KHÔNG ĐƯỢC chia 'will' trong mệnh đề phụ chỉ thời gian (when, after, before, until, as soon as) hay điều kiện (if, unless)!",
+    "usage": "1) Thông báo chính thức TOEIC ('The new policy will take effect on July 1').\n2) Phản hồi hứa hẹn trong hội thoại ('I'll email you the brochure right away').",
+    "signals": "tomorrow, next week/month/year, soon, shortly, in the near future, in two days, upcoming.",
+    "exampleEn": "The renovated auditorium will reopen to the public next Monday morning.",
+    "exampleVi": "Khán phòng sau cải tạo sẽ mở cửa trở lại cho công chúng vào sáng thứ Hai tới.",
+    "sentenceAnalysis": "S: The renovated auditorium | Aux + V0: will reopen | Prep phrase: to the public | Adv time: next Monday morning.",
+    "commonMistakes": "1) Chia -s/-ed sau 'will' ('will reopens' ❌ -> 'will reopen' ✅).\n2) Dùng 'will' trong mệnh đề 'when/if' ('When he will arrive, call me' ❌ -> 'When he arrives, call me' ✅).",
+    "comparison": "Will (quyết định tức thời/thông báo chính thức) vs Be going to (kế hoạch đã dự tính từ trước hoặc dự đoán có dấu hiệu trước mắt) — học sâu ở GRM20.",
+    "practice": "1. Our customer care team _____ your warranty claim within three business days. (A) process  (B) processed  (C) will process  (D) will processing\n2. Please notify the receptionist as soon as the guest speaker _____. (A) arrives  (B) will arrive  (C) arrived  (D) arriving",
+    "answer": "1. (C) | 2. (A)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Our customer care team _____ your warranty claim within three business days.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "process"
+          },
+          {
+            "label": "B",
+            "text": "processed"
+          },
+          {
+            "label": "C",
+            "text": "will process"
+          },
+          {
+            "label": "D",
+            "text": "will processing"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "Please notify the receptionist as soon as the guest speaker _____.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "arrives"
+          },
+          {
+            "label": "B",
+            "text": "will arrive"
+          },
+          {
+            "label": "C",
+            "text": "arrived"
+          },
+          {
+            "label": "D",
+            "text": "arriving"
+          }
+        ],
+        "answer": "A"
+      }
+    ],
+    "explanation": "Câu 1: (C) Tương lai đơn 'will + V0' diễn tả cam kết dịch vụ. (D) sai vì sau 'will' không dùng trực tiếp V-ing không có 'be'.\nCâu 2: (A) Sau liên từ thời gian 'as soon as' (ngay khi), dùng Present Simple ('arrives') để diễn tả tương lai, TUYỆT ĐỐI không dùng 'will arrive'.",
+    "difficulty": "Cơ bản",
+    "day": 10
+  },
+  {
+    "id": "GRM11",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Câu Khẳng định, Phủ định & Câu Nghi vấn (Yes/No & Wh-Questions)",
+    "definition": "Cấu trúc đảo trợ động từ trước chủ ngữ là xương sống của câu hỏi tiếng Anh. Hiểu sâu 8 từ để hỏi Wh- giúp giải quyết ngay 60%+ câu TOEIC Part 2.",
+    "formula": "• Yes/No Question: [Do/Does/Did / Be / Will / Modal / Have] + S + V...?\n• Wh-Question: [Who/What/Where/When/Why/Which/Whose/How] + [Trợ động từ] + S + V...?\n• Ngoại lệ Wh- làm Chủ ngữ (không mượn do/does/did): 'Who designed this poster?'",
+    "position": "Từ để hỏi luôn đứng ĐẦU câu hỏi trực tiếp. (Lưu ý: trong câu hỏi gián tiếp 'Could you tell me where the printer IS?', KHÔNG đảo ngữ!).",
+    "usage": "Phản xạ câu hỏi Part 2:\n• Who -> tên người, chức vụ, phòng ban.\n• Where -> địa điểm, chỉ đường.\n• When -> giờ, ngày, mốc sự kiện.\n• Why -> because, to-V, lý do gián tiếp.\n• How long/often/much/many -> khoảng thời gian / tần suất / giá / số lượng.",
+    "signals": "Trợ động từ khởi đầu câu hỏi quyết định thì: Did (quá khứ), Will (tương lai), Have (hoàn thành), Would/Could (đề nghị lịch sự).",
+    "exampleEn": "Where did the logistics coordinator store the extra shipping labels?",
+    "exampleVi": "Điều phối viên hậu cần đã cất các nhãn vận chuyển dự phòng ở đâu?",
+    "sentenceAnalysis": "Wh-word: Where | Aux: did | S: the logistics coordinator | V0: store | O: the extra shipping labels.",
+    "commonMistakes": "Quên đảo trợ động từ ('Where you work?' ❌ -> 'Where do you work?' ✅); hoặc lại đảo ngữ sai trong câu hỏi gián tiếp ('Do you know where is the bank?' ❌ -> 'where the bank is' ✅).",
+    "comparison": "Phân biệt 'Who + V' (hỏi Chủ ngữ: 'Who called?' -> Mr. Kim did) vs 'Who + aux + S + V' (hỏi Tân ngữ: 'Who did you call?' -> I called Mr. Kim).",
+    "practice": "1. _____ approved the travel budget for the Tokyo conference? (A) Who  (B) Where  (C) When  (D) Why\n2. Could you tell me when the shuttle bus _____ for the airport? (A) does leave  (B) leaves  (C) did leave  (D) leaving",
+    "answer": "1. (A) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "_____ approved the travel budget for the Tokyo conference?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "Who"
+          },
+          {
+            "label": "B",
+            "text": "Where"
+          },
+          {
+            "label": "C",
+            "text": "When"
+          },
+          {
+            "label": "D",
+            "text": "Why"
+          }
+        ],
+        "answer": "A"
+      },
+      {
+        "num": 2,
+        "question": "Could you tell me when the shuttle bus _____ for the airport?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "does leave"
+          },
+          {
+            "label": "B",
+            "text": "leaves"
+          },
+          {
+            "label": "C",
+            "text": "did leave"
+          },
+          {
+            "label": "D",
+            "text": "leaving"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (A) Sau chỗ trống là động từ chia trực tiếp 'approved' (không có chủ ngữ lẫn trợ động từ) -> cần 'Who' làm chủ ngữ câu hỏi.\nCâu 2: (B) Đây là câu hỏi gián tiếp sau 'Could you tell me when...' nên giữ trật tự trần thuật S + V ('the shuttle bus leaves'), KHÔNG đảo trợ động từ 'does'.",
+    "difficulty": "Cơ bản",
+    "day": 11
+  },
+  {
+    "id": "GRM12",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Mạo từ (Articles: a / an / the / zero article)",
+    "definition": "Mạo từ đứng trước danh từ để xác định đối tượng đó là chung chung chưa rõ (a/an) hay đã xác định cụ thể cả người nói và người nghe đều biết (the).",
+    "formula": "• a + danh từ đếm được số ít bắt đầu bằng ÂM PHỤ ÂM (a desk, a university /juː/, a one-day pass /wʌn/).\n• an + danh từ đếm được số ít bắt đầu bằng ÂM NGUYÊN ÂM (an office, an hour /aʊ/, an MBA /em/).\n• the + danh từ đã nhắc trước đó / duy nhất / có so sánh nhất / có cụm giới từ hoặc mệnh đề xác định phía sau.\n• Zero article (Ø): danh từ số nhiều hoặc không đếm được nói chung chung ('Information is valuable').",
+    "position": "Đứng ở vị trí ĐẦU TIÊN trong cụm danh từ (trước trạng từ, tính từ, danh từ). Không dùng đồng thời Mạo từ với Tính từ sở hữu ('the my file' ❌).",
+    "usage": "Dùng mạo từ đúng là dấu hiệu nhận biết cụm danh từ ngay lập tức trong Part 5: thấy 'a/an/the' -> chắc chắn phía sau phải có DANH TỪ chính!",
+    "signals": "Bẫy âm vs chữ cái: an hour, an honor, an honest mistake, an umbrella vs a university, a uniform, a European firm, a useful tool.",
+    "exampleEn": "An experienced consultant reviewed the proposal we submitted last week.",
+    "exampleVi": "Một chuyên gia tư vấn giàu kinh nghiệm đã xem xét bản đề xuất mà chúng tôi nộp tuần trước.",
+    "sentenceAnalysis": "An (âm nguyên âm /ɪ/ của experienced) + experienced consultant (chưa xác định) | the proposal (đã xác định bởi 'we submitted last week').",
+    "commonMistakes": "1) Nhìn chữ cái thay vì âm đọc ('an university' ❌, 'a hour' ❌).\n2) Dùng 'a/an' với danh từ không đếm được ('an equipment' ❌, 'an information' ❌).\n3) Bỏ quên mạo từ trước danh từ đếm được số ít ('She is manager' ❌ -> 'She is a manager' ✅).",
+    "comparison": "'a' / 'an' phụ thuộc vào từ đứng NGAY LIỀN SAU nó: 'a consultant' -> 'an experienced consultant'!",
+    "practice": "1. All guests must wait in the lobby for _____ hour while the banquet room is prepared. (A) a  (B) an  (C) the  (D) some\n2. Ms. Rivera graduated from _____ university in Madrid with a degree in finance. (A) a  (B) an  (C) many  (D) these",
+    "answer": "1. (B) | 2. (A)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "All guests must wait in the lobby for _____ hour while the banquet room is prepared.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "a"
+          },
+          {
+            "label": "B",
+            "text": "an"
+          },
+          {
+            "label": "C",
+            "text": "the"
+          },
+          {
+            "label": "D",
+            "text": "some"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Ms. Rivera graduated from _____ university in Madrid with a degree in finance.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "a"
+          },
+          {
+            "label": "B",
+            "text": "an"
+          },
+          {
+            "label": "C",
+            "text": "many"
+          },
+          {
+            "label": "D",
+            "text": "these"
+          }
+        ],
+        "answer": "A"
+      }
+    ],
+    "explanation": "Câu 1: (B) 'hour' có chữ 'h' câm, phát âm bắt đầu bằng nguyên âm /aʊ/ -> dùng 'an hour'.\nCâu 2: (A) 'university' bắt đầu bằng phụ âm /j/ (/ˌjuːnɪˈvɜːrsəti/) -> dùng 'a university' (không dùng 'an').",
+    "difficulty": "Cơ bản",
+    "day": 12
+  },
+  {
+    "id": "GRM13",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Danh từ Số ít, Số nhiều, Đếm được & Không đếm được (Countable vs Uncountable)",
+    "definition": "Danh từ tiếng Anh phân thành Đếm được (có dạng số ít/số nhiều: a file / two files) và Không đếm được (luôn ở dạng số ít, KHÔNG thêm -s, KHÔNG dùng a/an: equipment, information, furniture, advice, luggage, merchandise, feedback, maintenance).",
+    "formula": "• Số nhiều thông thường: +s / +es (boxes, branches); phụ âm+y -> ies (policies, inquiries); f/fe -> ves (shelf -> shelves).\n• Số nhiều bất quy tắc hay gặp: person -> people; child -> children; man -> men; woman -> women; foot -> feet; criterion -> criteria.\n• Không đếm được -> LUÔN đi với động từ SỐ ÍT + much / little / a great deal of / some / a piece of.",
+    "position": "Làm Chủ ngữ (quyết định chia động từ số ít hay số nhiều) hoặc Tân ngữ.",
+    "usage": "Tránh mất điểm oan ở Part 5 khi đề bẫy 'equipments / informations / furnitures / advices / feedbacks / luggages' — TẤT CẢ đều sai!",
+    "signals": "Danh từ không đếm được 'đặc sản' TOEIC: equipment, furniture, information, advice, luggage, baggage, merchandise, feedback, mail, access, permission, news, machinery.",
+    "exampleEn": "All office equipment purchased this year is covered by a two-year service warranty.",
+    "exampleVi": "Toàn bộ trang thiết bị văn phòng mua trong năm nay được bảo hành dịch vụ hai năm.",
+    "sentenceAnalysis": "S: All office equipment (danh từ không đếm được -> chia động từ SỐ ÍT!) | Rút gọn: purchased this year | V: is covered.",
+    "commonMistakes": "Thấy 'All' phía trước nên chia động từ số nhiều ('All equipment are...' ❌ -> 'All equipment IS...' ✅); hoặc thêm '-s' vào 'feedback / advice / merchandise'.",
+    "comparison": "So sánh: 'document / item / product' (Đếm được -> many items, an item) vs 'documentation / merchandise / equipment' (Không đếm được -> much equipment, a piece of equipment).",
+    "practice": "1. The new laboratory _____ installed yesterday operates much more quietly than the old unit. (A) equipments  (B) equipment  (C) equip  (D) equipped\n2. Much of the _____ gathered during the customer survey will guide next year's design. (A) feedback  (B) feedbacks  (C) comment  (D) suggestions",
+    "answer": "1. (B) | 2. (A)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "The new laboratory _____ installed yesterday operates much more quietly than the old unit.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "equipments"
+          },
+          {
+            "label": "B",
+            "text": "equipment"
+          },
+          {
+            "label": "C",
+            "text": "equip"
+          },
+          {
+            "label": "D",
+            "text": "equipped"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Much of the _____ gathered during the customer survey will guide next year's design.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "feedback"
+          },
+          {
+            "label": "B",
+            "text": "feedbacks"
+          },
+          {
+            "label": "C",
+            "text": "comment"
+          },
+          {
+            "label": "D",
+            "text": "suggestions"
+          }
+        ],
+        "answer": "A"
+      }
+    ],
+    "explanation": "Câu 1: (B) 'equipment' là danh từ không đếm được (không có 'equipments') và khớp động từ số ít 'operates'. (C) động từ, (D) phân từ.\nCâu 2: (A) 'Much of the...' bắt buộc đi với danh từ KHÔNG đếm được -> 'feedback'. (B) sai chính tả, (C) đếm được số ít không đi với 'much', (D) số nhiều dùng 'many'.",
+    "difficulty": "Cơ bản",
+    "day": 13
+  },
+  {
+    "id": "GRM14",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Hệ thống 5 Cột Đại từ (Subject, Object, Possessive Adj, Possessive Pron, Reflexive)",
+    "definition": "Đại từ thay thế cho danh từ đã biết để tránh lặp từ. Mỗi vị trí trong câu bắt buộc dùng đúng 1 trong 5 cột đại từ — đây là dạng câu 'ăn điểm chắc chắn' trong TOEIC Part 5.",
+    "formula": "Cột 1 (Chủ ngữ — trước V): I, you, he, she, it, we, they\nCột 2 (Tân ngữ — sau V/Prep): me, you, him, her, it, us, them\nCột 3 (Tính từ sở hữu — TRƯỚC N): my, your, his, her, its, our, their\nCột 4 (Đại từ sở hữu — THAY cả cụm N): mine, yours, his, hers, —, ours, theirs\nCột 5 (Phản thân — S và O là 1 / nhấn mạnh / 'by oneself'): myself, yourself/yourselves, himself, herself, itself, ourselves, themselves.",
+    "position": "• Trước V -> Cột 1.\n• Sau V hoặc Giới từ -> Cột 2.\n• Trước Danh từ (___ + N) -> Cột 3.\n• Cuối câu/sau 'than' thay thế sở hữu + N -> Cột 4.\n• Sau 'by ___' hoặc trùng chủ ngữ -> Cột 5.",
+    "usage": "1) Giải nhanh Part 5 trong 10 giây bằng cách nhìn ngay từ đứng sau chỗ trống (có Danh từ -> Cột 3; không có Danh từ -> xét Cột 2/4/5).\n2) Giải câu hỏi quy chiếu đại từ (Reference) trong Part 6–7.",
+    "signals": "Cụm cố định: by oneself (= on one's own: tự mình làm); introduce oneself; dedicate oneself to.",
+    "exampleEn": "Ms. Tanaka drafted the entire marketing strategy by herself before presenting it to us.",
+    "exampleVi": "Cô Tanaka đã tự mình soạn thảo toàn bộ chiến lược tiếp thị trước khi trình bày nó cho chúng tôi.",
+    "sentenceAnalysis": "S: Ms. Tanaka | V: drafted | O: the entire marketing strategy | by herself (Cột 5 = tự cô ấy) | it (Cột 2 thay strategy) | to us (Cột 2 sau Prep).",
+    "commonMistakes": "Nhầm 'its' (tính từ sở hữu của 'it' — KHÔNG có dấu nháy) với 'it's' (= it is / it has)! Nhầm 'their' (của họ) với 'there' (ở đó).",
+    "comparison": "Phân biệt Cột 3 vs Cột 4:\n• 'Our proposal is shorter than THEIR proposal.' -> rút gọn thành 'Our proposal is shorter than THEIRS.' (Cột 4 thay thế 'their proposal' để không lặp từ).",
+    "practice": "1. Although the branch opened recently, _____ customer base has grown rapidly. (A) it  (B) its  (C) it's  (D) itself\n2. Because the technician was ill, Mr. Park configured the new router by _____. (A) he  (B) him  (C) his  (D) himself",
+    "answer": "1. (B) | 2. (D)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Although the branch opened recently, _____ customer base has grown rapidly.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "it"
+          },
+          {
+            "label": "B",
+            "text": "its"
+          },
+          {
+            "label": "C",
+            "text": "it's"
+          },
+          {
+            "label": "D",
+            "text": "itself"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Because the technician was ill, Mr. Park configured the new router by _____.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "he"
+          },
+          {
+            "label": "B",
+            "text": "him"
+          },
+          {
+            "label": "C",
+            "text": "his"
+          },
+          {
+            "label": "D",
+            "text": "himself"
+          }
+        ],
+        "answer": "D"
+      }
+    ],
+    "explanation": "Câu 1: (B) Trước cụm danh từ 'customer base' cần Tính từ sở hữu 'its' (của chi nhánh đó). (A) chủ ngữ/tân ngữ, (C) it's = it is, (D) phản thân.\nCâu 2: (D) Cụm cố định 'by + đại từ phản thân' (= tự mình làm) ứng với chủ ngữ Mr. Park -> 'by himself'.",
+    "difficulty": "Cơ bản",
+    "day": 14
+  },
+  {
+    "id": "GRM15",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Giới từ cơ bản chỉ Thời gian & Địa điểm (in / on / at / by / until / from...to)",
+    "definition": "Giới từ đứng trước danh từ/cụm danh từ hoặc V-ing để chỉ mối quan hệ về thời gian, nơi chốn, phương hướng.",
+    "formula": "• THỜI GIAN: AT (giờ cụ thể: at 9 a.m., at noon) | ON (ngày/thứ/ngày cụ thể: on Monday, on May 5) | IN (tháng/năm/mùa/buổi/khoảng sau bao lâu: in July, in 2026, in two weeks).\n• ĐỊA ĐIỂM: AT (điểm cụ thể/địa chỉ có số nhà: at the front desk, at 42 Oak St) | ON (bề mặt/tầng lầu/tên đường: on the third floor, on Main Street) | IN (không gian khép kín/thành phố/quốc gia: in the lobby, in Osaka).\n• HẠN CHÓT vs KÉO DÀI: BY (chậm nhất trước mốc đó) vs UNTIL (kéo dài liên tục đến mốc đó).",
+    "position": "Giới từ + Noun / Pronoun (Cột 2) / V-ing. Không đặt mệnh đề đầy đủ (S + V) ngay sau giới từ.",
+    "usage": "Bắt buộc chính xác khi đọc lịch trình, email hẹn gặp, hạn chót nộp hồ sơ và biển chỉ dẫn tầng lầu trong TOEIC.",
+    "signals": "Cặp hay ra thi nhất: BY Friday (nộp lúc nào cũng được miễn trước thứ Sáu) vs UNTIL Friday (diễn ra liên tục suốt tới thứ Sáu).",
+    "exampleEn": "Please submit your signed contract by Friday; our office remains open until six p.m.",
+    "exampleVi": "Vui lòng nộp hợp đồng đã ký chậm nhất vào thứ Sáu; văn phòng chúng tôi mở cửa đến sáu giờ chiều.",
+    "sentenceAnalysis": "by Friday (hành động nộp chỉ xảy ra 1 điểm thời gian trước hạn) | until six p.m. (trạng thái mở cửa kéo dài liên tục đến 6h).",
+    "commonMistakes": "Dùng nhầm 'until' cho hạn chót nộp bài ('Submit it until Friday' ❌ -> 'Submit it BY Friday' ✅); dùng nhầm 'in the 3rd floor' ❌ -> 'ON the 3rd floor' ✅.",
+    "comparison": "Phân biệt: 'IN two days' (sau 2 ngày nữa kể từ hiện tại) vs 'WITHIN two days' (trong vòng không quá 2 ngày) vs 'FOR two days' (kéo dài suốt 2 ngày).",
+    "practice": "1. All scholarship applications must reach our office _____ October fifteenth to be considered. (A) until  (B) by  (C) during  (D) at\n2. The seminar will take place _____ the second floor _____ Wednesday morning. (A) in / at  (B) at / in  (C) on / on  (D) on / in",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "All scholarship applications must reach our office _____ October fifteenth to be considered.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "until"
+          },
+          {
+            "label": "B",
+            "text": "by"
+          },
+          {
+            "label": "C",
+            "text": "during"
+          },
+          {
+            "label": "D",
+            "text": "at"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "The seminar will take place _____ the second floor _____ Wednesday morning.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "in / at"
+          },
+          {
+            "label": "B",
+            "text": "at / in"
+          },
+          {
+            "label": "C",
+            "text": "on / on"
+          },
+          {
+            "label": "D",
+            "text": "on / in"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Hành động 'reach' (đến nơi) có hạn chót cụ thể là 15/10 -> dùng 'by'. 'until' chỉ dùng cho trạng thái/hành động kéo dài liên tục.\nCâu 2: (C) Tầng lầu dùng 'on' (on the second floor); buổi của một ngày cụ thể dùng 'on' (on Wednesday morning, khác với 'in the morning' chung chung).",
+    "difficulty": "Cơ bản",
+    "day": 15
+  },
+  {
+    "id": "GRM16",
+    "phase": "Giai đoạn 1: English Foundation",
+    "title": "Từ hạn định & Lượng từ (Determiners & Quantifiers)",
+    "definition": "Lượng từ đứng trước danh từ để chỉ số lượng hoặc phạm vi, và bị ràng buộc nghiêm ngặt bởi loại danh từ (đếm được số ít / số nhiều / không đếm được).",
+    "formula": "• + N đếm được số ít (+ V số ít): each, every, another, either, neither.\n• + N đếm được số nhiều (+ V số nhiều): many, several, a few (một vài - đủ), few (rất ít - gần như không), both, other.\n• + N không đếm được (+ V số ít): much, a little (một chút), little (rất ít), a great deal of.\n• Dùng cho cả số nhiều & không đếm được: some (khẳng định/mời), any (phủ định/nghi vấn/'bất kỳ'), all, most, a lot of, plenty of.",
+    "position": "Đứng trước danh từ (hoặc 'Quantifier + OF + the/these/my + N'). Lưu ý: KHÔNG nói 'most of people' ❌ -> 'most people' ✅ hoặc 'most of THE people' ✅!",
+    "usage": "Giải quyết chính xác nhóm câu Lượng từ & Đại từ bất định (another / other / the other / others) cực hay gài bẫy ở Part 5.",
+    "signals": "Cụm phân biệt: another + N(ít) | other + N(nhiều/U) | others (= other + N số nhiều, KHÔNG có N sau).",
+    "exampleEn": "Each attendee will receive a printed schedule, while several workshops offer additional handouts.",
+    "exampleVi": "Mỗi người tham dự sẽ nhận một lịch trình bản in, trong khi một vài hội thảo cung cấp thêm tài liệu phát tay.",
+    "sentenceAnalysis": "Each + attendee (N ít) -> will receive | several + workshops (N nhiều) -> offer (V nhiều).",
+    "commonMistakes": "1) 'Every employees' ❌ -> 'Every employee' ✅.\n2) 'Another options' ❌ -> 'Other options' ✅ hoặc 'Another option' ✅.\n3) 'Almost employees' ❌ -> 'Almost ALL employees' hoặc 'Most employees' ✅ ('almost' là trạng từ, không đứng trực tiếp trước N!).",
+    "comparison": "CỰC HAY RA PART 5: 'Most employees' ✅ vs 'Most of the employees' ✅ vs 'Almost all employees' ✅ (SAI: 'Almost employees' ❌, 'Most of employees' ❌).",
+    "practice": "1. _____ department head must review the updated safety guidelines before Monday. (A) Every  (B) Many  (C) Several  (D) Both\n2. If this meeting room is booked, we can reserve _____ suite on the fifth floor. (A) other  (B) others  (C) another  (D) most",
+    "answer": "1. (A) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "_____ department head must review the updated safety guidelines before Monday.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "Every"
+          },
+          {
+            "label": "B",
+            "text": "Many"
+          },
+          {
+            "label": "C",
+            "text": "Several"
+          },
+          {
+            "label": "D",
+            "text": "Both"
+          }
+        ],
+        "answer": "A"
+      },
+      {
+        "num": 2,
+        "question": "If this meeting room is booked, we can reserve _____ suite on the fifth floor.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "other"
+          },
+          {
+            "label": "B",
+            "text": "others"
+          },
+          {
+            "label": "C",
+            "text": "another"
+          },
+          {
+            "label": "D",
+            "text": "most"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (A) 'department head' là danh từ đếm được số ít -> chỉ đi với 'Every'. (B), (C), (D) đều bắt buộc danh từ số nhiều.\nCâu 2: (C) 'suite' là danh từ đếm được số ít -> dùng 'another' (một phòng khác). 'other' cần số nhiều, 'others' đứng một mình không kèm N, 'most' cần số nhiều.",
+    "difficulty": "Cơ bản",
+    "day": 16
+  },
+  {
+    "id": "GRM17",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Thì Hiện tại hoàn thành (Present Perfect) vs Quá khứ đơn (Past Simple)",
+    "definition": "Present Perfect kết nối QUÁ KHỨ với HIỆN TẠI: hành động bắt đầu trong quá khứ kéo dài đến nay, hoặc vừa xảy ra/đã từng xảy ra nhưng kết quả vẫn còn ảnh hưởng đến hiện tại (không nêu mốc thời gian chấm dứt).",
+    "formula": "• Khẳng định: S + have/has + V3 (bị động: S + have/has + been + V3).\n• Phủ định: S + haven't/hasn't + V3.\n• Nghi vấn: Have/Has + S + V3?\n• Dấu hiệu thời gian: SINCE + mốc thời gian (since 2020, since May) | FOR + khoảng thời gian (for five years).",
+    "position": "Động từ chính của câu. Rất hay đi với 'since + mệnh đề Past Simple' ('Sales have doubled since we launched the app').",
+    "usage": "1) Báo cáo thành tựu tích lũy đến hiện tại ('Over 500 clients have registered so far').\n2) Kinh nghiệm nghề nghiệp ('She has managed regional teams for ten years').",
+    "signals": "since, for, already, yet, just, recently, lately, so far, up to now, over the past/last + [khoảng thời gian].",
+    "exampleEn": "Over the past three years, our company has expanded its distribution network across Asia.",
+    "exampleVi": "Trong suốt ba năm qua, công ty chúng tôi đã mở rộng mạng lưới phân phối khắp châu Á.",
+    "sentenceAnalysis": "Adv: Over the past three years (dấu hiệu đặc trưng Present Perfect!) | S: our company (ít) | V: has expanded | O: its distribution network.",
+    "commonMistakes": "Thấy chữ 'past/last' trong 'over the PAST three years' lại nhầm sang Past Simple! Lưu ý: 'last year' = Past Simple, nhưng 'over/in/for the past/last + [số] years' = Present Perfect!",
+    "comparison": "• 'last year / in 2023 / two weeks ago' -> Past Simple (đã đóng mốc).\n• 'since 2023 / for two weeks / over the past year' -> Present Perfect (kéo tới nay).",
+    "practice": "1. Since the downtown branch opened in March, weekly sales _____ by thirty percent. (A) rose  (B) have risen  (C) rise  (D) are rising\n2. Mr. Chen _____ as our senior financial auditor for more than eight years. (A) works  (B) worked  (C) has worked  (D) working",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Since the downtown branch opened in March, weekly sales _____ by thirty percent.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "rose"
+          },
+          {
+            "label": "B",
+            "text": "have risen"
+          },
+          {
+            "label": "C",
+            "text": "rise"
+          },
+          {
+            "label": "D",
+            "text": "are rising"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Mr. Chen _____ as our senior financial auditor for more than eight years.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "works"
+          },
+          {
+            "label": "B",
+            "text": "worked"
+          },
+          {
+            "label": "C",
+            "text": "has worked"
+          },
+          {
+            "label": "D",
+            "text": "working"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Mệnh đề 'Since + Past Simple' (opened) kéo kết quả tới hiện tại -> mệnh đề chính chia Present Perfect 'have risen'.\nCâu 2: (C) Khoảng thời gian kéo dài 'for more than eight years' cho thấy trạng thái làm việc từ quá khứ đến nay -> 'has worked'.",
+    "difficulty": "Trung cấp",
+    "day": 21
+  },
+  {
+    "id": "GRM18",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Thì Quá khứ tiếp diễn (Past Continuous) & Phối hợp thì với When / While",
+    "definition": "Diễn tả hành động ĐANG diễn ra tại một thời điểm cụ thể trong quá khứ hoặc đang diễn ra thì một hành động khác xen vào.",
+    "formula": "• Công thức: S + was/were + V-ing.\n• Hành động xen vào: While + S + was/were V-ing, S + V2/ed  <=>  S + was/were V-ing + when + S + V2/ed.\n• Hai hành động song song trong quá khứ: While + S1 + was/were V-ing, S2 + was/were V-ing.",
+    "position": "Thường đứng trong câu phức tường thuật sự cố, bối cảnh cuộc họp hoặc lý do bỏ lỡ cuộc gọi.",
+    "usage": "Giúp hiểu đúng trình tự sự kiện trong bài nghe Part 3–4 (VD: 'I was reviewing the budget when the power went out').",
+    "signals": "at [giờ] yesterday, while, when, as, at that time.",
+    "exampleEn": "While the technicians were installing the new router, the office network went offline briefly.",
+    "exampleVi": "Trong lúc các kỹ thuật viên đang lắp bộ định tuyến mới, mạng văn phòng đã tạm thời ngoại tuyến.",
+    "sentenceAnalysis": "Mệnh đề phụ (hành động nền đang diễn ra): While + the technicians + were installing | Mệnh đề chính (xen vào): went offline (Past Simple).",
+    "commonMistakes": "Dùng 'during' thay cho 'while' trước mệnh đề có S+V ('During they were installing' ❌ -> 'While they were installing' ✅).",
+    "comparison": "While + mệnh đề S+V (thường chia Tiếp diễn) vs During + cụm Danh từ (không có động từ chia thì).",
+    "practice": "1. Ms. Gomez _____ a client call when the delivery truck arrived at the rear gate. (A) takes  (B) was taking  (C) has taken  (D) will take\n2. _____ we were preparing the exhibition booth, the printed banners arrived. (A) During  (B) While  (C) Despite  (D) Because of",
+    "answer": "1. (B) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Ms. Gomez _____ a client call when the delivery truck arrived at the rear gate.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "takes"
+          },
+          {
+            "label": "B",
+            "text": "was taking"
+          },
+          {
+            "label": "C",
+            "text": "has taken"
+          },
+          {
+            "label": "D",
+            "text": "will take"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "_____ we were preparing the exhibition booth, the printed banners arrived.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "During"
+          },
+          {
+            "label": "B",
+            "text": "While"
+          },
+          {
+            "label": "C",
+            "text": "Despite"
+          },
+          {
+            "label": "D",
+            "text": "Because of"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (B) Hành động đang diễn ra ('was taking') bị hành động ngắn quá khứ ('arrived') xen vào.\nCâu 2: (B) Sau chỗ trống là mệnh đề đầy đủ 'we were preparing' -> cần liên từ 'While'. (A), (C), (D) đều là giới từ chỉ đi với danh từ.",
+    "difficulty": "Trung cấp",
+    "day": 22
+  },
+  {
+    "id": "GRM19",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Thì Quá khứ hoàn thành (Past Perfect — had + V3)",
+    "definition": "Diễn tả một hành động đã xảy ra và hoàn tất TRƯỚC một hành động hoặc một mốc thời gian khác trong quá khứ ('quá khứ của quá khứ').",
+    "formula": "• Công thức: S + had + V3 (bị động: S + had been + V3).\n• Phối hợp: By the time / Before + S + V2, S + had + V3  |  After + S + had + V3, S + V2.",
+    "position": "Chỉ dùng khi trong câu hoặc ngữ cảnh CÓ một mốc quá khứ thứ hai làm điểm đối chiếu.",
+    "usage": "Rất hay xuất hiện trong tiểu sử diễn giả Part 4, bài báo doanh nghiệp Part 7 và câu Part 5 có cụm 'By the time + Past Simple' / 'Before joining X, she had worked at Y'.",
+    "signals": "by the time + V2, before + V2, prior to + mốc quá khứ, already (trong mạch quá khứ), until then.",
+    "exampleEn": "By the time the repair crew reached the warehouse, staff had already moved the cartons to dry storage.",
+    "exampleVi": "Vào lúc đội sửa chữa tới nhà kho, nhân viên đã di chuyển xong các thùng hàng sang kho khô rồi.",
+    "sentenceAnalysis": "Mốc quá khứ sau: reached (V2) | Hành động hoàn tất trước đó: had already moved (Past Perfect).",
+    "commonMistakes": "Lạm dụng Past Perfect cho hành động quá khứ đơn lẻ không có mốc đối chiếu, hoặc nhầm với Present Perfect khi câu kể chuyện hoàn toàn trong quá khứ.",
+    "comparison": "So sánh:\n• 'By the time she arrives (hiện tại), we WILL HAVE finished (tương lai hoàn thành).'\n• 'By the time she arrived (quá khứ), we HAD finished (quá khứ hoàn thành).'",
+    "practice": "1. Before accepting the director role in Boston, Mr. Sato _____ for ten years in Osaka. (A) works  (B) has worked  (C) had worked  (D) will work\n2. By the time the conference began, all complimentary welcome kits _____. (A) distribute  (B) have distributed  (C) had been distributed  (D) are distributed",
+    "answer": "1. (C) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Before accepting the director role in Boston, Mr. Sato _____ for ten years in Osaka.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "works"
+          },
+          {
+            "label": "B",
+            "text": "has worked"
+          },
+          {
+            "label": "C",
+            "text": "had worked"
+          },
+          {
+            "label": "D",
+            "text": "will work"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "By the time the conference began, all complimentary welcome kits _____.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "distribute"
+          },
+          {
+            "label": "B",
+            "text": "have distributed"
+          },
+          {
+            "label": "C",
+            "text": "had been distributed"
+          },
+          {
+            "label": "D",
+            "text": "are distributed"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (C) Hành động làm việc 10 năm ở Osaka xảy ra trước mốc quá khứ nhận chức tại Boston -> Past Perfect 'had worked'.\nCâu 2: (C) 'By the time + began (quá khứ)' + chủ ngữ vật 'kits' chịu tác động -> Bị động Quá khứ hoàn thành 'had been distributed'.",
+    "difficulty": "Trung cấp",
+    "day": 23
+  },
+  {
+    "id": "GRM20",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Tổng hợp 4 Dạng diễn đạt Tương lai (will / be going to / Present Continuous / Present Simple)",
+    "definition": "Tiếng Anh không chỉ dùng 'will' cho tương lai mà phân biệt rõ 4 sắc thái dự định, lịch hẹn, thông báo và lịch trình cố định.",
+    "formula": "1) will + V0: quyết định tức thì, hứa hẹn, thông báo chính thức, dự đoán chung.\n2) be going to + V0: kế hoạch đã dự tính sẵn / dự đoán có căn cứ rõ trước mắt.\n3) am/is/are + V-ing: cuộc hẹn cá nhân/họp đã chốt thời gian & địa điểm.\n4) Present Simple (V0/Vs): lịch trình cố định công cộng (tàu, bay, giờ mở cửa, sự kiện chính thức) & trong mệnh đề thời gian (when/before/until/as soon as).",
+    "position": "Trong mệnh đề phụ chỉ thời gian/điều kiện tương lai -> BẮT BUỘC dùng Present Simple (hoặc Present Perfect), KHÔNG dùng 'will'.",
+    "usage": "Hiểu chuẩn sắc thái giúp nghe đúng ý định người nói ở Part 2–3 (VD: 'I'm meeting the printer at 3' = lịch đã chốt chiều nay, không phải đang họp bây giờ!).",
+    "signals": "next week, tonight, tomorrow, as soon as, once, until, before, by next month (kích hoạt Future Perfect 'will have V3').",
+    "exampleEn": "Once the legal team approves the final draft, we will distribute it to all branch managers.",
+    "exampleVi": "Ngay khi đội pháp lý phê duyệt bản thảo cuối cùng, chúng tôi sẽ phân phối nó tới mọi giám đốc chi nhánh.",
+    "sentenceAnalysis": "Mệnh đề thời gian: Once + S + approves (Present Simple thay cho tương lai) | Mệnh đề chính: will distribute (Future Simple).",
+    "commonMistakes": "Chia 'will' ở cả 2 vế câu ('Once the team will approve, we will distribute' ❌).",
+    "comparison": "Phân biệt thêm Future Perfect (will have + V3): dùng khi có 'BY + mốc tương lai' ('By next Friday, we will have completed the audit').",
+    "practice": "1. We will begin boarding Group B as soon as the cabin crew _____ the safety check. (A) completes  (B) will complete  (C) completed  (D) completing\n2. By the end of this fiscal year, our firm _____ three new logistics hubs. (A) opens  (B) opened  (C) will have opened  (D) was opening",
+    "answer": "1. (A) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "We will begin boarding Group B as soon as the cabin crew _____ the safety check.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "completes"
+          },
+          {
+            "label": "B",
+            "text": "will complete"
+          },
+          {
+            "label": "C",
+            "text": "completed"
+          },
+          {
+            "label": "D",
+            "text": "completing"
+          }
+        ],
+        "answer": "A"
+      },
+      {
+        "num": 2,
+        "question": "By the end of this fiscal year, our firm _____ three new logistics hubs.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "opens"
+          },
+          {
+            "label": "B",
+            "text": "opened"
+          },
+          {
+            "label": "C",
+            "text": "will have opened"
+          },
+          {
+            "label": "D",
+            "text": "was opening"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (A) Mệnh đề thời gian sau 'as soon as' dùng Present Simple 'completes' thay cho tương lai.\nCâu 2: (C) Dấu hiệu 'By + mốc tương lai (the end of this fiscal year)' diễn tả hành động hoàn tất trước mốc đó -> Future Perfect 'will have opened'.",
+    "difficulty": "Trung cấp",
+    "day": 24
+  },
+  {
+    "id": "GRM21",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Sự hòa hợp Chủ ngữ – Động từ (Subject-Verb Agreement — 8 Quy tắc vàng TOEIC)",
+    "definition": "Động từ bắt buộc chia khớp số ít/số nhiều với CHỦ NGỮ THẬT của câu, không bị đánh lừa bởi các danh từ đứng gần động từ.",
+    "formula": "1) S + [cụm giới từ of/in/on/with/along with...] + V -> chia theo S đầu tiên!\n2) Each / Every / Someone / Anyone / Nothing + V SỐ ÍT.\n3) V-ing / To-V / Mệnh đề That làm Chủ ngữ -> V SỐ ÍT ('Installing new lights saves energy').\n4) The number of + N(nhiều) -> V SỐ ÍT | A number of + N(nhiều) -> V SỐ NHIỀU.\n5) Either A or B / Neither A nor B / Not only A but also B -> chia theo B (gần V nhất).\n6) Danh từ không đếm được (equipment, information, staff [khi coi 1 tập thể]) -> V SỐ ÍT.\n7) Một số danh từ tận cùng -s nhưng là số ít: news, economics, statistics (môn học), headquarters (có thể ít/nhiều).\n8) All/Some/Most/Percent + of + N -> chia theo N sau 'of'.",
+    "position": "Luôn gạch bỏ các cụm giới từ chen giữa S và V để tìm đúng Danh từ trung tâm làm chủ ngữ.",
+    "usage": "Đây là một trong 3 chủ điểm xuất hiện nhiều nhất ở TOEIC Part 5–6!",
+    "signals": "Bẫy kinh điển: 'The list of approved vendors IS...' (chủ ngữ là 'list', KHÔNG phải 'vendors'!).",
+    "exampleEn": "A wide range of complimentary workshops is offered to all registered summit delegates.",
+    "exampleVi": "Một loạt hội thảo miễn phí đa dạng được cung cấp cho tất cả đại biểu hội nghị đã đăng ký.",
+    "sentenceAnalysis": "Chủ ngữ thật: 'A wide range' (số ít) | Cụm giới từ nhiễu: 'of complimentary workshops' | Động từ: 'is offered' (chia số ít theo 'range').",
+    "commonMistakes": "Nhìn thấy 'workshops' (số nhiều) ngay sát chỗ trống nên chọn nhầm 'are offered' ❌!",
+    "comparison": "Cặp bẫy số 1 Part 5:\n• 'A number of employees ARE attending.' (= Nhiều nhân viên -> số nhiều).\n• 'The number of employees IS rising.' (= Con số nhân viên -> số ít).",
+    "practice": "1. The schedule of regional training sessions _____ posted on the intranet yesterday. (A) were  (B) are  (C) was  (D) have been\n2. A growing number of retail chains _____ adopting self-checkout kiosks this year. (A) is  (B) are  (C) was  (D) has been",
+    "answer": "1. (C) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "The schedule of regional training sessions _____ posted on the intranet yesterday.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "were"
+          },
+          {
+            "label": "B",
+            "text": "are"
+          },
+          {
+            "label": "C",
+            "text": "was"
+          },
+          {
+            "label": "D",
+            "text": "have been"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "A growing number of retail chains _____ adopting self-checkout kiosks this year.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "is"
+          },
+          {
+            "label": "B",
+            "text": "are"
+          },
+          {
+            "label": "C",
+            "text": "was"
+          },
+          {
+            "label": "D",
+            "text": "has been"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (C) Chủ ngữ thật là 'The schedule' (số ít — bỏ cụm 'of regional training sessions') + 'yesterday' -> 'was'.\nCâu 2: (B) 'A (growing) number of + N số nhiều' (= nhiều chuỗi bán lẻ) luôn đi với động từ SỐ NHIỀU -> 'are'.",
+    "difficulty": "Trung cấp",
+    "day": 25
+  },
+  {
+    "id": "GRM22",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Động từ khuyết thiếu (Modal Verbs: can, could, may, might, must, should, have to)",
+    "definition": "Động từ khuyết thiếu diễn tả khả năng, sự cho phép, lời đề nghị lịch sự, lời khuyên, nghĩa vụ hoặc suy đoán. MỌI Modal Verb luôn đứng ngay trước V0 (không chia -s, không thêm 'to').",
+    "formula": "• Chủ động: S + Modal + V0 (must wear, should review, may apply).\n• Bị động: S + Modal + be + V3 (must be submitted, can be redeemed).\n• Suy đoán quá khứ: Modal + have + V3 (must have left = chắc hẳn đã rời đi; should have checked = đáng lẽ nên kiểm tra).",
+    "position": "Đứng ngay sau Chủ ngữ và trước động từ nguyên mẫu V0. Không ghép 2 modal liền nhau ('will can' ❌ -> 'will be able to' ✅).",
+    "usage": "Phân biệt sắc thái trong thông báo công sở TOEIC:\n• must / have to: bắt buộc.\n• should / ought to: khuyến nghị nên làm.\n• may / can: được phép / có thể.\n• could / would: yêu cầu, đề nghị cực lịch sự (Part 2–3).",
+    "signals": "must not (cấm tuyệt đối) ≠ don't have to (không cần thiết, làm cũng được không làm cũng không sao).",
+    "exampleEn": "All expense claims must be accompanied by itemized receipts to be reimbursed.",
+    "exampleVi": "Mọi yêu cầu hoàn chi phí bắt buộc phải đi kèm biên lai chi tiết mới được hoàn tiền.",
+    "sentenceAnalysis": "S: All expense claims (vật) | Modal bị động: must be accompanied | Agent/Instrument: by itemized receipts.",
+    "commonMistakes": "Thêm 'to' sau modal ('must to submit' ❌ -> 'must submit' ✅); nhầm 'mustn't' (cấm) với 'don't have to' (không bắt buộc).",
+    "comparison": "• 'Visitors MUST NOT enter the lab.' (= Cấm vào!).\n• 'Visitors DO NOT HAVE TO bring lunch.' (= Không cần mang, vì đã có sẵn).",
+    "practice": "1. Applicants who wish to request a fee waiver _____ submit proof of income by Friday. (A) must  (B) must to  (C) musting  (D) have\n2. Because the parking garage is free on weekends, guests _____ pay at the kiosk. (A) must not  (B) do not have to  (C) cannot  (D) should not",
+    "answer": "1. (A) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Applicants who wish to request a fee waiver _____ submit proof of income by Friday.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "must"
+          },
+          {
+            "label": "B",
+            "text": "must to"
+          },
+          {
+            "label": "C",
+            "text": "musting"
+          },
+          {
+            "label": "D",
+            "text": "have"
+          }
+        ],
+        "answer": "A"
+      },
+      {
+        "num": 2,
+        "question": "Because the parking garage is free on weekends, guests _____ pay at the kiosk.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "must not"
+          },
+          {
+            "label": "B",
+            "text": "do not have to"
+          },
+          {
+            "label": "C",
+            "text": "cannot"
+          },
+          {
+            "label": "D",
+            "text": "should not"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (A) Sau modal 'must' dùng trực tiếp V0 'submit'. (B) thừa 'to', (C) sai dạng, (D) thiếu 'to' ('have to submit').\nCâu 2: (B) Bãi xe miễn phí nên 'không cần thiết phải trả tiền' -> 'do not have to'. 'must not' mang nghĩa cấm đoán, sai ngữ cảnh.",
+    "difficulty": "Trung cấp",
+    "day": 26
+  },
+  {
+    "id": "GRM23",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Danh động từ (Gerunds — V-ing đóng vai trò Danh từ)",
+    "definition": "Danh động từ (V-ing) mang hình thức động từ nhưng hoạt động như một Danh từ: làm Chủ ngữ, Tân ngữ sau một số động từ nhất định, và BẮT BUỘC đứng sau mọi Giới từ.",
+    "formula": "1) Làm Chủ ngữ (+ V số ít): 'Updating the catalog takes two days.'\n2) Sau MỌI giới từ (in, on, at, for, by, without, before, after, of, about, to [khi là giới từ]): 'Thank you for attending.' / 'look forward to V-ing'.\n3) Sau các động từ TOEIC kinh điển: consider, avoid, suggest, recommend, postpone, delay, finish, enjoy, mind, quit, discontinue, appreciate, keep.",
+    "position": "Chủ ngữ đầu câu, sau giới từ, hoặc tân ngữ trực tiếp của nhóm động từ + V-ing.",
+    "usage": "Cực kỳ quan trọng cho Part 5 khi gặp cụm chứa giới từ 'to' dễ đánh lừa: look forward to, be dedicated to, be committed to, be accustomed to, object to, contribute to, prior to, in addition to -> TẤT CẢ theo sau là V-ING!",
+    "signals": "by + V-ing (bằng cách); without + V-ing (mà không); look forward to + V-ing; consider/suggest/avoid/postpone + V-ing.",
+    "exampleEn": "We look forward to welcoming your executive team to our new headquarters next month.",
+    "exampleVi": "Chúng tôi mong đợi được chào đón ban lãnh đạo của quý công ty đến trụ sở mới vào tháng tới.",
+    "sentenceAnalysis": "S: We | V: look forward | Prep: to | Gerund Phrase: welcoming your executive team...",
+    "commonMistakes": "Nhìn thấy chữ 'to' trong 'look forward to / committed to / prior to' nên chọn nhầm V0 ('look forward to welcome' ❌ -> 'welcoming' ✅)!",
+    "comparison": "Phân biệt: 'to' trong 'want TO go / decide TO expand' là dấu hiệu nguyên mẫu (Infinitive) vs 'to' trong 'look forward TO seeing / dedicated TO improving' là GIỚI TỪ (+ V-ing/N).",
+    "practice": "1. Our agency is fully committed to _____ small businesses reduce their shipping overhead. (A) help  (B) helped  (C) helping  (D) helpful\n2. Management is currently considering _____ a second assembly plant in northern Vietnam. (A) open  (B) to open  (C) opening  (D) opened",
+    "answer": "1. (C) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Our agency is fully committed to _____ small businesses reduce their shipping overhead.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "help"
+          },
+          {
+            "label": "B",
+            "text": "helped"
+          },
+          {
+            "label": "C",
+            "text": "helping"
+          },
+          {
+            "label": "D",
+            "text": "helpful"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "Management is currently considering _____ a second assembly plant in northern Vietnam.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "open"
+          },
+          {
+            "label": "B",
+            "text": "to open"
+          },
+          {
+            "label": "C",
+            "text": "opening"
+          },
+          {
+            "label": "D",
+            "text": "opened"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (C) Cụm 'be committed to + V-ing/N' (cam kết tận tâm làm gì) có 'to' là giới từ -> bắt buộc V-ing 'helping'.\nCâu 2: (C) Động từ 'consider' luôn đi với V-ing ('considering opening'), không dùng to-V.",
+    "difficulty": "Trung cấp",
+    "day": 27
+  },
+  {
+    "id": "GRM24",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Động từ nguyên mẫu (Infinitives: to-V và V0)",
+    "definition": "Động từ nguyên mẫu có 'to' (to-V) thường diễn tả mục đích, kế hoạch hướng tới tương lai hoặc bổ ngữ sau tính từ; nguyên mẫu không 'to' (V0) dùng sau Modal Verbs và nhóm sai khiến (make/let/help).",
+    "formula": "1) Chỉ mục đích (= in order to V): 'Call extension 201 to schedule a tour.'\n2) Sau động từ + to-V: decide, plan, agree, afford, offer, promise, expect, hope, manage, fail, refuse, intend, strive, wish.\n3) Sau V + O + to-V: ask, tell, remind, encourage, advise, allow, permit, require, invite, urge, persuade, expect.\n4) Sau Tính từ: It is + Adj + (for sb) + to-V ('It is easy to navigate').\n5) Nguyên mẫu không 'to' (V0): Modal + V0; make/let + O + V0; help + O + V0/to-V.",
+    "position": "Đứng sau động từ chính, sau tân ngữ người, sau tính từ, hoặc đầu câu làm cụm chỉ mục đích ('To register, visit our site').",
+    "usage": "Giải quyết triệt để cấu trúc V + O + to-V và dạng bị động của nó (be required/encouraged/reminded/expected + to-V) xuất hiện dày đặc trong thông báo TOEIC.",
+    "signals": "in order to V, so as to V, be able to V, be eligible to V, be scheduled to V, be pleased to V.",
+    "exampleEn": "To minimize checkout lines, customers are encouraged to use our mobile payment app.",
+    "exampleVi": "Để giảm thiểu hàng chờ thanh toán, khách hàng được khuyến khích sử dụng ứng dụng thanh toán di động của chúng tôi.",
+    "sentenceAnalysis": "Purpose Infinitive: To minimize checkout lines | S: customers | Passive V: are encouraged | Infinitive: to use...",
+    "commonMistakes": "1) Dùng 'for + V-ing' sai thay cho 'to + V' khi nói mục đích hành động cụ thể của chủ ngữ.\n2) Dùng 'V-ing' sau 'encourage/require/remind + O' ('reminded him locking' ❌ -> 'to lock' ✅).",
+    "comparison": "• 'make + O + V0' (chủ động: The rule makes staff wear badges) -> sang bị động PHẢI thêm 'to': 'Staff are made TO wear badges.'",
+    "practice": "1. _____ qualify for early-bird registration rates, participants must sign up by April tenth. (A) For  (B) To  (C) So  (D) Because\n2. All department supervisors are expected _____ the quarterly review briefing tomorrow. (A) attend  (B) attending  (C) to attend  (D) attended",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "_____ qualify for early-bird registration rates, participants must sign up by April tenth.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "For"
+          },
+          {
+            "label": "B",
+            "text": "To"
+          },
+          {
+            "label": "C",
+            "text": "So"
+          },
+          {
+            "label": "D",
+            "text": "Because"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "All department supervisors are expected _____ the quarterly review briefing tomorrow.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "attend"
+          },
+          {
+            "label": "B",
+            "text": "attending"
+          },
+          {
+            "label": "C",
+            "text": "to attend"
+          },
+          {
+            "label": "D",
+            "text": "attended"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Cụm nguyên mẫu chỉ mục đích đầu câu 'To + V0 (= In order to qualify)' -> dùng 'To'. 'For' không đi với V0.\nCâu 2: (C) Cấu trúc bị động 'be expected + to-V' (được kỳ vọng/yêu cầu làm gì) -> 'to attend'.",
+    "difficulty": "Trung cấp",
+    "day": 28
+  },
+  {
+    "id": "GRM25",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "So sánh Gerund (V-ing) vs Infinitive (to-V) & Nhóm động từ ĐỔI NGHĨA",
+    "definition": "Một số động từ đi được với cả V-ing lẫn to-V nhưng THAY ĐỔI HOÀN TOÀN ý nghĩa — thường kiểm tra độ hiểu sâu bản chất trong Part 5–6.",
+    "formula": "• remember / forget + V-ing (nhớ/quên việc ĐÃ làm trong quá khứ) vs + to-V (nhớ/quên PHẢI làm việc sắp tới).\n• stop + V-ing (ngừng hẳn việc đang làm) vs + to-V (dừng lại để làm việc khác).\n• try + V-ing (thử một phương án xem có hiệu quả không) vs + to-V (cố gắng nỗ lực làm).\n• regret + V-ing (hối tiếc việc đã làm) vs + to-V (lấy làm tiếc phải thông báo tin buồn — 'We regret to inform you...').\n• advise / allow / permit / recommend: KHÔNG có tân ngữ -> + V-ing; CÓ tân ngữ -> + O + to-V!",
+    "position": "Xét ngay sau động từ chính xem có tân ngữ người hay không và ngữ cảnh là việc đã xong hay việc cần làm.",
+    "usage": "Cụm mở thư từ chối kinh điển TOEIC: 'We regret TO inform you that...' (Chúng tôi rất tiếc phải thông báo rằng...).",
+    "signals": "regret to inform/announce (rất tiếc phải báo tin); remember to bring/attach (nhớ mang/đính kèm); stop using (ngừng sử dụng).",
+    "exampleEn": "Please remember to attach your updated resume; we allow applicants to upload PDF files.",
+    "exampleVi": "Vui lòng nhớ đính kèm sơ yếu lý lịch cập nhật; chúng tôi cho phép ứng viên tải lên tệp PDF.",
+    "sentenceAnalysis": "remember + to attach (nhắc nhở việc cần làm) | allow + applicants (O) + to upload (to-V vì có tân ngữ).",
+    "commonMistakes": "Nhầm 'allow parking' (không tân ngữ -> V-ing) với 'allow guests to park' (có tân ngữ -> to-V); dùng sai 'regret informing' khi mở thư từ chối.",
+    "comparison": "Tóm gọn quy tắc 'allow/permit/advise':\n• Không có O -> V-ing ('We do not permit smoking here').\n• Có O -> to-V ('We do not permit guests to smoke here').",
+    "practice": "1. We regret _____ you that the afternoon ferry has been canceled due to rough seas. (A) inform  (B) informing  (C) to inform  (D) informed\n2. Building policy does not permit _____ bicycles inside the main reception lobby. (A) park  (B) to park  (C) parking  (D) parked",
+    "answer": "1. (C) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "We regret _____ you that the afternoon ferry has been canceled due to rough seas.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "inform"
+          },
+          {
+            "label": "B",
+            "text": "informing"
+          },
+          {
+            "label": "C",
+            "text": "to inform"
+          },
+          {
+            "label": "D",
+            "text": "informed"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "Building policy does not permit _____ bicycles inside the main reception lobby.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "park"
+          },
+          {
+            "label": "B",
+            "text": "to park"
+          },
+          {
+            "label": "C",
+            "text": "parking"
+          },
+          {
+            "label": "D",
+            "text": "parked"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (C) 'regret + to-V' dùng khi lấy làm tiếc phải báo tin không vui ('regret to inform/announce'). 'regret + V-ing' là hối hận việc mình đã làm.\nCâu 2: (C) Động từ 'permit' ở đây KHÔNG có tân ngữ người đi ngay sau -> dùng V-ing 'parking'.",
+    "difficulty": "Trung cấp",
+    "day": 28
+  },
+  {
+    "id": "GRM26",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "So sánh Bằng, So sánh Hơn & So sánh Nhất (Comparisons & Intensifiers)",
+    "definition": "So sánh mức độ của tính từ/trạng từ giữa 2 hoặc nhiều đối tượng. Cực kỳ quan trọng cho bài đọc so sánh bảng giá/sản phẩm và câu Part 5 có trạng từ nhấn mạnh.",
+    "formula": "• Bằng: as + Adj/Adv + as (phủ định: not as/so + Adj/Adv + as).\n• Hơn (2 đối tượng): Adj/Adv ngắn + -er + than | more/less + Adj/Adv dài + than.\n• Nhất (>=3 đối tượng): the + Adj/Adv ngắn + -est | the most/least + Adj/Adv dài (+ in/of/that...).\n• Bất quy tắc: good/well -> better -> best; bad/badly -> worse -> worst; far -> farther/further -> farthest/furthest; many/much -> more -> most; little -> less -> least.\n• Từ nhấn mạnh TRƯỚC so sánh hơn: much, far, even, a lot, significantly, considerably, slightly (KHÔNG dùng 'very'!).",
+    "position": "Giữ đúng từ loại Adj (với To Be/Linking V/N) hay Adv (với Action V) bên trong cấu trúc so sánh!",
+    "usage": "Dùng khi đánh giá hiệu suất, so sánh gói dịch vụ, báo cáo tăng trưởng giữa các quý.",
+    "signals": "than (so sánh hơn); of the two -> 'the + so sánh hơn'; of all / in the industry / ever -> 'the + so sánh nhất'; by far (nhấn so sánh nhất).",
+    "exampleEn": "The upgraded model prints significantly faster and is by far the most economical printer in our catalog.",
+    "exampleVi": "Mẫu nâng cấp in nhanh hơn đáng kể và vượt xa là chiếc máy in tiết kiệm nhất trong danh mục của chúng tôi.",
+    "sentenceAnalysis": "prints (Action V) -> faster (Adv so sánh hơn, nhấn bằng 'significantly') | is (To Be) -> the most economical (Adj so sánh nhất, nhấn bằng 'by far').",
+    "commonMistakes": "1) Dùng 'very' trước so sánh hơn ('very faster' ❌ -> 'much faster' ✅).\n2) So sánh kép thừa ('more quicker' ❌ -> 'quicker' ✅).\n3) Dùng Adj trong 'as...as' bổ nghĩa động từ thường ('work as quick as' ❌ -> 'as quickly as' ✅).",
+    "comparison": "Phân biệt: 'very + Adj nguyên gốc' (very efficient) vs 'much / far / significantly + so sánh hơn' (much more efficient) vs 'by far + so sánh nhất' (by far the most efficient).",
+    "practice": "1. Thanks to the new logistics software, orders now arrive _____ faster than before. (A) very  (B) much  (C) too  (D) so\n2. Please respond as _____ as possible so we can finalize the banquet seating chart. (A) prompt  (B) promptly  (C) promptness  (D) prompter",
+    "answer": "1. (B) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Thanks to the new logistics software, orders now arrive _____ faster than before.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "very"
+          },
+          {
+            "label": "B",
+            "text": "much"
+          },
+          {
+            "label": "C",
+            "text": "too"
+          },
+          {
+            "label": "D",
+            "text": "so"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Please respond as _____ as possible so we can finalize the banquet seating chart.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "prompt"
+          },
+          {
+            "label": "B",
+            "text": "promptly"
+          },
+          {
+            "label": "C",
+            "text": "promptness"
+          },
+          {
+            "label": "D",
+            "text": "prompter"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (B) Trước dạng so sánh hơn 'faster' chỉ dùng nhóm từ nhấn mạnh (much, far, even, significantly); TUYỆT ĐỐI không dùng 'very / too / so'.\nCâu 2: (B) Chỗ trống nằm trong 'as...as' bổ nghĩa cho động từ hành động 'respond' -> cần Trạng từ nguyên gốc 'promptly'.",
+    "difficulty": "Trung cấp",
+    "day": 29
+  },
+  {
+    "id": "GRM27",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Câu Bị động (Passive Voice — Nhận diện Chủ động vs Bị động trong 5 giây)",
+    "definition": "Dùng Câu Bị động khi chủ ngữ là đối tượng CHỊU TÁC ĐỘNG của hành động hoặc khi không cần/không biết ai thực hiện hành động (rất phổ biến trong thông báo, quy trình, mô tả đồ vật TOEIC).",
+    "formula": "• Công thức tổng quát: S + BE (chia theo thì) + V3 (+ by Agent).\n  - Hiện tại đơn: am/is/are + V3\n  - Hiện tại tiếp diễn: am/is/are + being + V3\n  - Quá khứ đơn: was/were + V3\n  - Hiện tại hoàn thành: have/has + been + V3\n  - Tương lai / Modal: will / must / can / should + be + V3.",
+    "position": "Mẹo xác định 5 giây cho Ngoại động từ: Nhìn ngay SAU chỗ trống — nếu KHÔNG có Tân ngữ (mà là giới từ, trạng từ, to-V, dấu chấm) -> 90% là BỊ ĐỘNG! Nếu CÓ Tân ngữ trực tiếp -> CHỦ ĐỘNG!",
+    "usage": "1) Quy trình & thông báo công sở ('Invoices are issued monthly').\n2) Tránh bẫy Nội động từ KHÔNG BAO GIỜ chia bị động: happen, occur, arrive, rise, fall, exist, remain, consist of, belong to, disappear!",
+    "signals": "by + tác nhân, be located in, be scheduled for, be held at, be equipped with, be accompanied by, be expected to.",
+    "exampleEn": "All warranty repairs are performed at our certified regional service centers.",
+    "exampleVi": "Tất cả việc sửa chữa bảo hành được thực hiện tại các trung tâm dịch vụ khu vực đạt chuẩn của chúng tôi.",
+    "sentenceAnalysis": "S: All warranty repairs (vật) | V bị động: are performed | Ngay sau chỗ trống là giới từ 'at' (không có tân ngữ O) -> khẳng định 100% bị động!",
+    "commonMistakes": "1) Chia bị động cho nội động từ ('The accident was happened' ❌ -> 'The accident happened' ✅).\n2) Thiếu 'be' hoặc quên V3 ('will delivered' ❌ -> 'will be delivered' ✅).",
+    "comparison": "Cặp động từ có 2 tân ngữ vẫn có 1 tân ngữ sau bị động: 'Applicants were GIVEN a booklet' (vẫn là bị động vì người nhận được trao cuốn sách!).",
+    "practice": "1. Refreshments will _____ in the courtyard immediately following the keynote lecture. (A) serve  (B) be serving  (C) be served  (D) served\n2. A minor power outage _____ in the east warehouse shortly after noon yesterday. (A) was occurred  (B) occurred  (C) has been occurred  (D) occurring",
+    "answer": "1. (C) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Refreshments will _____ in the courtyard immediately following the keynote lecture.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "serve"
+          },
+          {
+            "label": "B",
+            "text": "be serving"
+          },
+          {
+            "label": "C",
+            "text": "be served"
+          },
+          {
+            "label": "D",
+            "text": "served"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "A minor power outage _____ in the east warehouse shortly after noon yesterday.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "was occurred"
+          },
+          {
+            "label": "B",
+            "text": "occurred"
+          },
+          {
+            "label": "C",
+            "text": "has been occurred"
+          },
+          {
+            "label": "D",
+            "text": "occurring"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (C) Chủ ngữ vật 'Refreshments' + phía sau là giới từ 'in' (không có tân ngữ) -> Bị động tương lai 'will be served'.\nCâu 2: (B) 'occur' (xảy ra) là NỘI ĐỘNG TỪ nên TUYỆT ĐỐI không có dạng bị động ('was occurred' ❌) -> chọn Past Simple chủ động 'occurred'.",
+    "difficulty": "Trung cấp",
+    "day": 30
+  },
+  {
+    "id": "GRM28",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Mệnh đề Quan hệ (Relative Clauses: who, whom, which, that, whose, where, when)",
+    "definition": "Mệnh đề quan hệ đứng ngay sau một danh từ để bổ sung thông tin xác định rõ hơn danh từ đó, giúp ghép 2 câu đơn thành 1 câu phức chuyên nghiệp.",
+    "formula": "• who (+ V / + S+V): thay NGƯỜI (chủ ngữ hoặc tân ngữ).\n• whom (+ S+V): thay NGƯỜI làm tân ngữ (bắt buộc sau giới từ: 'to whom').\n• which (+ V / + S+V): thay VẬT/SỰ VIỆC.\n• that: thay cho who/whom/which trong mệnh đề xác định (KHÔNG dùng sau dấu phẩy ',' và KHÔNG dùng sau giới từ!).\n• whose + DANH TỪ: chỉ SỞ HỮU của người hoặc vật ('the firm whose CEO retired').\n• where (= in/at which) + S+V đầy đủ: chỉ nơi chốn | when (= on/in which) + S+V đầy đủ: chỉ thời gian.",
+    "position": "Đứng ngay sau danh từ tiền ngữ mà nó bổ nghĩa. Mệnh đề quan hệ không xác định (kẹp giữa 2 dấu phẩy) không dùng 'that'.",
+    "usage": "1) Giải câu điền đại từ quan hệ Part 5 (nhất là bẫy 'whose + N' và ', which').\n2) Đọc hiểu câu dài Part 7 không bị mất dấu chủ ngữ chính.",
+    "signals": "Trước chỗ trống có dấu phẩy ',' -> LOẠI NGAY 'that'! Sau chỗ trống là [Danh từ không mạo từ] -> kiểm tra ngay 'whose'!",
+    "exampleEn": "Candidates whose applications arrive after the deadline will be considered for the autumn intake.",
+    "exampleVi": "Các ứng viên có đơn ứng tuyển đến sau hạn chót sẽ được xem xét cho đợt tuyển mùa thu.",
+    "sentenceAnalysis": "Tiền ngữ: Candidates | whose + applications (đơn của họ) | Động từ mệnh đề phụ: arrive | Động từ mệnh đề chính: will be considered.",
+    "commonMistakes": "1) Dùng 'that' sau dấu phẩy (', that' ❌ -> ', which' ✅).\n2) Nhầm 'where' với 'which': 'the office WHERE I work' (đủ thành phần) vs 'the office WHICH I visited' (thiếu tân ngữ cho visited!).",
+    "comparison": "Kiểm tra nhanh WHICH vs WHERE:\n• 'The factory _____ produces batteries' -> thiếu Chủ ngữ -> WHICH ✅.\n• 'The factory _____ we produce batteries' -> đủ S+V+O -> WHERE ✅.",
+    "practice": "1. The regional warehouse, _____ opened last October, now handles forty percent of our exports. (A) that  (B) which  (C) where  (D) who\n2. Customers _____ orders exceed two hundred dollars receive complimentary express delivery. (A) who  (B) whom  (C) whose  (D) which",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "The regional warehouse, _____ opened last October, now handles forty percent of our exports.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "that"
+          },
+          {
+            "label": "B",
+            "text": "which"
+          },
+          {
+            "label": "C",
+            "text": "where"
+          },
+          {
+            "label": "D",
+            "text": "who"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Customers _____ orders exceed two hundred dollars receive complimentary express delivery.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "who"
+          },
+          {
+            "label": "B",
+            "text": "whom"
+          },
+          {
+            "label": "C",
+            "text": "whose"
+          },
+          {
+            "label": "D",
+            "text": "which"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Có dấu phẩy trước chỗ trống -> loại 'that'; sau chỗ trống là động từ 'opened' (thiếu chủ ngữ) -> dùng 'which' (không dùng 'where').\nCâu 2: (C) 'orders' thuộc sở hữu của 'Customers' (đơn hàng của khách hàng) -> dùng đại từ sở hữu 'whose + N'.",
+    "difficulty": "Trung cấp",
+    "day": 31
+  },
+  {
+    "id": "GRM29",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Câu Điều kiện cơ bản (Conditionals Types 0, 1, 2) & Liên từ điều kiện",
+    "definition": "Diễn tả giả định và kết quả tương ứng tùy theo mức độ có thật ở hiện tại/tương lai hoặc trái ngược thực tế.",
+    "formula": "• Loại 0 (Sự thật/Quy định chung): If + Present Simple, Present Simple.\n• Loại 1 (Có thể xảy ra ở hiện tại/tương lai): If + Present Simple, S + will/can/may/should + V0 (hoặc câu mệnh lệnh!).\n• Loại 2 (Không có thật ở hiện tại/giả định thấp): If + Past Simple (To Be dùng 'were' cho mọi ngôi), S + would/could/might + V0.\n• Từ thay thế 'If': unless (= if...not), provided (that) / providing (that) (= miễn là), as long as (= chừng nào mà), in case (= phòng khi).",
+    "position": "Mệnh đề If đứng đầu câu (có dấu phẩy giữa 2 vế) hoặc đứng sau mệnh đề chính (không cần dấu phẩy).",
+    "usage": "Cực kỳ hay xuất hiện trong điều khoản bảo hành, chính sách đổi trả, ưu đãi thành viên và quy trình xử lý sự cố.",
+    "signals": "If, Unless (= If...not -> mệnh đề sau unless thường ở thể khẳng định!), Provided that, As long as, In case.",
+    "exampleEn": "Unless the supplier lowers its freight charges, we will switch to a local distributor.",
+    "exampleVi": "Trừ khi nhà cung cấp hạ cước vận chuyển, chúng tôi sẽ chuyển sang một nhà phân phối địa phương.",
+    "sentenceAnalysis": "Mệnh đề điều kiện Loại 1: Unless + S + lowers (Present Simple) | Mệnh đề chính: will switch (Future Simple).",
+    "commonMistakes": "1) Dùng 'will' trong mệnh đề If ('If you will need help' ❌ -> 'If you need help' ✅).\n2) Phủ định kép sau 'unless' ('Unless you don't pay' ❌ -> 'Unless you pay' ✅).",
+    "comparison": "Phân biệt: 'in case + S + V' (liên từ: phòng khi trời mưa) vs 'in case OF + N' (giới từ: trong trường hợp khẩn cấp — 'In case of fire, use the stairs').",
+    "practice": "1. If the shipment _____ before noon tomorrow, our crew can unpack it the same day. (A) arrives  (B) will arrive  (C) arrived  (D) would arrive\n2. _____ you present a valid employee badge, security cannot grant access to the lab. (A) If  (B) Unless  (C) Provided  (D) Because",
+    "answer": "1. (A) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "If the shipment _____ before noon tomorrow, our crew can unpack it the same day.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "arrives"
+          },
+          {
+            "label": "B",
+            "text": "will arrive"
+          },
+          {
+            "label": "C",
+            "text": "arrived"
+          },
+          {
+            "label": "D",
+            "text": "would arrive"
+          }
+        ],
+        "answer": "A"
+      },
+      {
+        "num": 2,
+        "question": "_____ you present a valid employee badge, security cannot grant access to the lab.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "If"
+          },
+          {
+            "label": "B",
+            "text": "Unless"
+          },
+          {
+            "label": "C",
+            "text": "Provided"
+          },
+          {
+            "label": "D",
+            "text": "Because"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (A) Điều kiện Loại 1 (vế chính có 'can unpack') -> mệnh đề If chia Present Simple 'arrives', không dùng 'will arrive'.\nCâu 2: (B) Logic nghĩa phủ định: 'Trừ khi bạn xuất trình thẻ hợp lệ, bảo vệ không thể cho vào' -> 'Unless' (= If you do not).",
+    "difficulty": "Trung cấp",
+    "day": 32
+  },
+  {
+    "id": "GRM30",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Liên từ đẳng lập & Liên từ phụ thuộc (Conjunctions vs Prepositions — Bẫy số 1 Part 5)",
+    "definition": "Liên từ nối hai MỆNH ĐỀ có chủ ngữ và động từ chia thì (S + V); trong khi Giới từ chỉ đứng trước CỤM DANH TỪ hoặc V-ing. Đây là cặp bẫy kinh điển nhất trong mọi kỳ thi TOEIC.",
+    "formula": "• Nhóm Tương phản: Although / Even though / Though (+ S + V)  ≠  Despite / In spite of (+ N / V-ing).\n• Nhóm Nguyên nhân: Because / Since / As / Now that (+ S + V)  ≠  Because of / Due to / Owing to (+ N / V-ing).\n• Nhóm Thời gian: While (+ S + V)  ≠  During (+ N).\n• Liên từ đẳng lập FANBOYS (nối 2 vế ngang hàng): For, And, Nor, But, Or, Yet, So.\n• Liên từ tương hỗ: both...and, either...or, neither...nor, not only...but also, whether...or.",
+    "position": "Bước giải 3 giây Part 5: Nhìn sau chỗ trống xem có Động từ chia thì (S + V) hay chỉ có Cụm danh từ (N) -> loại ngay 2 đáp án sai loại ngữ pháp!",
+    "usage": "Nắm bảng đối chiếu 3 cặp Liên từ ↔ Giới từ giúp tăng tức thì 10–15% điểm Part 5–6.",
+    "signals": "Cẩn thận: 'Although' KHÔNG đi cùng 'but' trong cùng 1 câu! ('Although it rained, but we went' ❌).",
+    "exampleEn": "Although the renovation took longer than planned, customer traffic increased immediately after reopening.",
+    "exampleVi": "Mặc dù việc cải tạo kéo dài hơn dự kiến, lượng khách hàng đã tăng ngay sau khi mở cửa lại.",
+    "sentenceAnalysis": "Sau 'Although' có mệnh đề đầy đủ 'the renovation (S) + took (V)' -> bắt buộc dùng Liên từ, không dùng 'Despite'.",
+    "commonMistakes": "1) Dùng 'Despite + S + V' ❌ (muốn nối mệnh đề phải viết 'Despite the fact that + S + V').\n2) Dùng thừa 'Although ... but ...' hoặc 'Because ... so ...'.",
+    "comparison": "Kiểm tra nhanh 3 cặp vàng:\n• Although (+ S+V)  ↔  Despite (+ N)\n• Because (+ S+V)   ↔  Because of / Due to (+ N)\n• While (+ S+V)     ↔  During (+ N)",
+    "practice": "1. _____ heavy fog delayed morning flights, all afternoon departures remained on schedule. (A) Despite  (B) In spite of  (C) Although  (D) Because of\n2. The outdoor concert was moved indoors _____ the sudden thunderstorm warning. (A) because  (B) due to  (C) since  (D) although",
+    "answer": "1. (C) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "_____ heavy fog delayed morning flights, all afternoon departures remained on schedule.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "Despite"
+          },
+          {
+            "label": "B",
+            "text": "In spite of"
+          },
+          {
+            "label": "C",
+            "text": "Although"
+          },
+          {
+            "label": "D",
+            "text": "Because of"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "The outdoor concert was moved indoors _____ the sudden thunderstorm warning.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "because"
+          },
+          {
+            "label": "B",
+            "text": "due to"
+          },
+          {
+            "label": "C",
+            "text": "since"
+          },
+          {
+            "label": "D",
+            "text": "although"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (C) Sau chỗ trống là mệnh đề đầy đủ 'heavy fog (S) delayed (V)' mang nghĩa tương phản -> dùng Liên từ 'Although'. (A), (B), (D) đều là giới từ.\nCâu 2: (B) Sau chỗ trống là cụm danh từ 'the sudden thunderstorm warning' (không có động từ chia thì) chỉ nguyên nhân -> dùng Giới từ 'due to'.",
+    "difficulty": "Trung cấp",
+    "day": 33
+  },
+  {
+    "id": "GRM31",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Giới từ công sở nâng cao & Cụm cố định (Prepositions of Movement, Cause & Business)",
+    "definition": "Bên cạnh in/on/at, tiếng Anh công sở TOEIC dùng thường xuyên một nhóm giới từ trang trọng và các cụm V/Adj + Giới từ cố định.",
+    "formula": "• Thời gian & Phạm vi: within (trong vòng không quá), throughout (xuyên suốt cả thời gian/không gian), prior to (trước khi), following (ngay sau khi), pending (trong lúc chờ đợi).\n• Chủ đề & Ngoại trừ: regarding / concerning (về việc), regardless of (bất kể), except for / aside from (ngoại trừ), in addition to (ngoài ra còn).\n• V/Adj + Prep cố định: comply with, adhere to, eligible for, responsible for, familiar with, dedicated to, exempt from, contingent upon, in charge of.",
+    "position": "Đứng trước Cụm danh từ hoặc V-ing (không theo sau bởi mệnh đề S + V).",
+    "usage": "Vừa giúp giải nhanh câu Giới từ Part 5 (chiếm 3–4 câu/đề), vừa giúp đọc hiểu nhanh tiêu đề và điều kiện trong email Part 7.",
+    "signals": "within 30 days | throughout the region | prior to departure | regardless of cost | pending approval.",
+    "exampleEn": "All warranty claims are processed within five business days, regardless of where the item was purchased.",
+    "exampleVi": "Mọi yêu cầu bảo hành được xử lý trong vòng năm ngày làm việc, bất kể sản phẩm được mua ở đâu.",
+    "sentenceAnalysis": "within + 5 business days (trong phạm vi thời hạn tối đa) | regardless of + mệnh đề danh từ (bất kể).",
+    "commonMistakes": "Nhầm 'between' (giữa 2 đối tượng riêng biệt) với 'among' (trong số >=3 đối tượng chung nhóm); nhầm 'within' (trong vòng) với 'during' (trong suốt sự kiện).",
+    "comparison": "Phân biệt: 'in addition to + N' (Giới từ: ngoài X ra còn Y) vs 'in addition, + S + V' (Trạng từ liên kết đầu câu: thêm vào đó).",
+    "practice": "1. Customers must report missing items _____ seven days of receiving their parcel. (A) among  (B) within  (C) throughout  (D) between\n2. All manufacturing plants must strictly comply _____ regional water-safety regulations. (A) to  (B) for  (C) with  (D) at",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Customers must report missing items _____ seven days of receiving their parcel.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "among"
+          },
+          {
+            "label": "B",
+            "text": "within"
+          },
+          {
+            "label": "C",
+            "text": "throughout"
+          },
+          {
+            "label": "D",
+            "text": "between"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "All manufacturing plants must strictly comply _____ regional water-safety regulations.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "to"
+          },
+          {
+            "label": "B",
+            "text": "for"
+          },
+          {
+            "label": "C",
+            "text": "with"
+          },
+          {
+            "label": "D",
+            "text": "at"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Diễn tả giới hạn tối đa không vượt quá 7 ngày -> dùng 'within'.\nCâu 2: (C) Collocation giới từ bắt buộc: 'comply WITH' (= adhere TO).",
+    "difficulty": "Trung cấp",
+    "day": 34
+  },
+  {
+    "id": "GRM32",
+    "phase": "Giai đoạn 2: Basic English",
+    "title": "Phân loại Mệnh đề, Câu Ghép & Câu Phức (Clauses, Compound & Complex Sentences)",
+    "definition": "Câu tiếng Anh dài 25–35 từ trong TOEIC thực chất chỉ được ghép từ các mệnh đề (Clause = S + V): Câu ghép (2 mệnh đề độc lập nối bằng FANBOYS hoặc dấu ';') và Câu phức (1 mệnh đề chính + 1 hoặc nhiều mệnh đề phụ: Danh từ, Tính từ/Quan hệ, Trạng ngữ).",
+    "formula": "• Mệnh đề Danh từ (Noun Clause — làm S hoặc O): That / Whether / What / Who / How + S + V.\n  VD: 'What the survey revealed surprised management.' (Chủ ngữ mệnh đề danh từ -> V chia SỐ ÍT!).\n• Mệnh đề Tính từ (Adjective/Relative Clause): bổ nghĩa danh từ (who/which/that/whose).\n• Mệnh đề Trạng ngữ (Adverb Clause): chỉ thời gian/lý do/điều kiện/tương phản (when, because, if, although).",
+    "position": "Quy tắc đếm động từ vàng: Một câu có N động từ chia thì bắt buộc phải có (N – 1) liên từ/đại từ quan hệ! Không được nối 2 mệnh đề độc lập chỉ bằng 1 dấu phẩy (lỗi Comma Splice).",
+    "usage": "Giúp đọc hiểu mượt mọi câu văn dài ở Part 6–7 bằng kỹ thuật 'tìm động từ chính của mệnh đề độc lập trước, tách các mệnh đề phụ vào ngoặc'.",
+    "signals": "whether ... or not (liệu có ... hay không); that + S + V (rằng — đầy đủ thành phần); what + V/S+V (cái mà — thiếu S hoặc O!).",
+    "exampleEn": "Whether the downtown branch remains open on Sundays depends on next quarter's foot traffic.",
+    "exampleVi": "Việc chi nhánh trung tâm có tiếp tục mở cửa vào Chủ nhật hay không phụ thuộc vào lượng khách quý tới.",
+    "sentenceAnalysis": "S (Mệnh đề danh từ): [Whether the downtown branch remains open on Sundays] -> luôn coi là SỐ ÍT | V chính: depends | Prep + O: on next quarter's foot traffic.",
+    "commonMistakes": "Nhầm 'that' với 'what' trong Mệnh đề danh từ: 'I know THAT he said it' (đủ tân ngữ 'it') vs 'I know WHAT he said' (thiếu tân ngữ cho 'said' -> dùng 'what').",
+    "comparison": "Phân biệt WHETHER vs IF khi làm chủ ngữ đầu câu hoặc đứng sau giới từ:\n• CHỈ dùng 'Whether' đầu câu ('Whether we expand depends on cost' ✅; 'If we expand depends...' ❌) và sau giới từ ('discuss about whether...').",
+    "practice": "1. _____ the client selects the basic or premium plan will determine our staffing schedule. (A) If  (B) Whether  (C) That  (D) What\n2. Please let us know _____ we can ship the brochures directly to the convention hotel. (A) what  (B) that  (C) whether  (D) which",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "_____ the client selects the basic or premium plan will determine our staffing schedule.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "If"
+          },
+          {
+            "label": "B",
+            "text": "Whether"
+          },
+          {
+            "label": "C",
+            "text": "That"
+          },
+          {
+            "label": "D",
+            "text": "What"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Please let us know _____ we can ship the brochures directly to the convention hotel.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "what"
+          },
+          {
+            "label": "B",
+            "text": "that"
+          },
+          {
+            "label": "C",
+            "text": "whether"
+          },
+          {
+            "label": "D",
+            "text": "which"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Mệnh đề danh từ làm chủ ngữ đầu câu mang nghĩa lựa chọn '...hay...' ('or') -> BẮT BUỘC dùng 'Whether', không dùng 'If' đầu câu làm chủ ngữ.\nCâu 2: (C) Mệnh đề phía sau đủ thành phần S-V-O và mang nghĩa nghi vấn 'liệu rằng có thể...' -> dùng 'whether' (hoặc 'if').",
+    "difficulty": "Trung cấp",
+    "day": 35
+  },
+  {
+    "id": "GRM33",
+    "phase": "Giai đoạn 3: TOEIC Foundation",
+    "title": "Word Forms & Hậu tố Từ loại nâng cao + 10 Ngoại lệ bẫy TOEIC Part 5",
+    "definition": "Câu Word Form (4 đáp án cùng gốc từ khác đuôi) chiếm ~10–12/30 câu Part 5. Nắm bản đồ hậu tố và các ngoại lệ đánh lừa giúp giải chuẩn xác dưới 15 giây/câu.",
+    "formula": "• Danh từ (Vật/Khái niệm): -tion/-sion, -ment, -ity, -ness, -ance/-ence, -ship, -cy.\n• Danh từ (Người): -er/-or, -ist, -ant/-ent, -ee (applicant, employee, attendee, supervisor).\n• Tính từ: -ive, -ous, -able/-ible, -al, -ful/-less, -ic, -ent/-ant.\n• Động từ: -ize/-ise, -ify, -ate, -en.\n• Trạng từ: Adj + -ly.\n• 10 NGOẠI LỆ SIÊU BẪY TOEIC:\n  - Đuôi -al là DANH TỪ: approval, proposal, renewal, arrival, withdrawal, dismissal, disposal, manual, potential.\n  - Đuôi -ly là TÍNH TỪ: timely, costly, friendly, weekly/monthly/quarterly, orderly, likely.\n  - Đuôi -ive là DANH TỪ: representative, executive, objective, initiative, alternative, incentive.",
+    "position": "Bước 1: Nhìn 4 đáp án nhận diện câu Word Form. Bước 2: Xác định vị trí chỗ trống cần N / V / Adj / Adv (chú ý cả danh từ ghép N + N!). Bước 3: Kiểm tra danh từ chỉ NGƯỜI vs VẬT và số ít vs số nhiều!",
+    "usage": "Đặc sản TOEIC: đôi khi chỗ trống trước Danh từ lại cần 1 DANH TỪ khác tạo Cụm Danh Từ Ghép (Compound Noun): 'safety inspection', 'customer satisfaction', 'budget proposal', 'application form'.",
+    "signals": "Mạo từ + ___ + giới từ -> chắc chắn cần DANH TỪ ('the ___ of'). Be + Adv + ___ -> cần ADJ/V3 ('is highly ___').",
+    "exampleEn": "Management expressed sincere appreciation for Ms. Park's timely proposal regarding inventory reduction.",
+    "exampleVi": "Ban quản lý bày tỏ sự cảm kích chân thành đối với đề xuất kịp thời của cô Park về việc giảm tồn kho.",
+    "sentenceAnalysis": "Ms. Park's (sở hữu cách) + timely (TÍNH TỪ đuôi -ly!) + proposal (DANH TỪ đuôi -al!) | regarding + inventory reduction (danh từ ghép N+N).",
+    "commonMistakes": "Thấy đuôi '-ly' của 'timely/costly' vội gạch vì tưởng là trạng từ; thấy đuôi '-al' của 'proposal/approval/renewal' tưởng là tính từ!",
+    "comparison": "Phân biệt Danh từ Người vs Vật cùng gốc:\n• 'apply' -> applicant (người nộp đơn) vs application (tờ đơn).\n• 'employ' -> employer (chủ) vs employee (nhân viên) vs employment (việc làm).\n• 'represent' -> representative (người đại diện) vs representation (sự đại diện).",
+    "practice": "1. All overtime payments require written _____ from the regional finance director. (A) approve  (B) approved  (C) approval  (D) approving\n2. Submitting receipts in a _____ manner ensures faster reimbursement for business travel. (A) time  (B) timely  (C) timing  (D) timed",
+    "answer": "1. (C) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "All overtime payments require written _____ from the regional finance director.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "approve"
+          },
+          {
+            "label": "B",
+            "text": "approved"
+          },
+          {
+            "label": "C",
+            "text": "approval"
+          },
+          {
+            "label": "D",
+            "text": "approving"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "Submitting receipts in a _____ manner ensures faster reimbursement for business travel.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "time"
+          },
+          {
+            "label": "B",
+            "text": "timely"
+          },
+          {
+            "label": "C",
+            "text": "timing"
+          },
+          {
+            "label": "D",
+            "text": "timed"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (C) Sau tính từ 'written' cần Danh từ làm tân ngữ cho 'require' -> 'approval' (đuôi -al là Danh từ!).\nCâu 2: (B) Giữa 'a' và danh từ 'manner' cần Tính từ -> 'timely' (kịp thời — đuôi -ly nhưng là TÍNH TỪ!).",
+    "difficulty": "Nâng cao TOEIC",
+    "day": 36
+  },
+  {
+    "id": "GRM34",
+    "phase": "Giai đoạn 3: TOEIC Foundation",
+    "title": "Phân từ V-ing & V-ed làm Tính từ (Participles as Adjectives)",
+    "definition": "Hiện tại phân từ (V-ing) và Quá khứ phân từ (V-ed/V3) thường đứng trước danh từ hoặc sau To Be như tính từ để mô tả bản chất chủ động hay trạng thái bị tác động.",
+    "formula": "• V-ing (Chủ động / Gây ra tính chất): an exciting launch (buổi ra mắt thú vị), growing demand (nhu cầu đang tăng), leading manufacturer (nhà sản xuất dẫn đầu), challenging task (nhiệm vụ đầy thách thức).\n• V-ed/V3 (Bị động / Đã hoàn tất / Cảm xúc của người): an excited audience (khán giả hào hứng), updated schedule (lịch trình ĐÃ được cập nhật), attached file (tệp ĐƯỢC đính kèm), experienced staff (nhân viên có kinh nghiệm), satisfied customers (khách hàng hài lòng).",
+    "position": "Đứng trước Danh từ (___ + N) hoặc sau To Be / Linking Verbs (feel, seem, remain, look).",
+    "usage": "Cực hay kiểm tra trong Part 5 ở nhóm từ công sở: attached/enclosing, updated/updating, revised/revising, requested/requesting, qualified/qualifying.",
+    "signals": "Nhìn mối quan hệ giữa Phân từ và Danh từ ngay sau nó: Danh từ TỰ làm hành động -> V-ing; Danh từ ĐƯỢC/BỊ làm -> V-ed/V3!",
+    "exampleEn": "Please review the revised contract attached to this message before Friday's signing.",
+    "exampleVi": "Vui lòng xem lại bản hợp đồng đã chỉnh sửa được đính kèm trong tin nhắn này trước buổi ký thứ Sáu.",
+    "sentenceAnalysis": "revised (hợp đồng ĐƯỢC chỉnh sửa -> V-ed) + contract + attached (ĐƯỢC đính kèm -> V-ed rút gọn mệnh đề quan hệ).",
+    "commonMistakes": "Nhầm lẫn cảm xúc: 'The workshop was interested' ❌ (buổi học không tự có cảm xúc -> 'interesting' ✅); 'We are interesting in your offer' ❌ -> 'interested' ✅.",
+    "comparison": "So sánh:\n• 'a demanding client' (khách hàng đòi hỏi khắt khe — chủ động).\n• 'the requested documents' (tài liệu được yêu cầu — bị động).",
+    "practice": "1. Kindly bring a printed copy of the _____ itinerary to the airport check-in counter. (A) confirm  (B) confirming  (C) confirmed  (D) confirmation\n2. Due to _____ demand for electric bicycles, our factory added a weekend shift. (A) grow  (B) grew  (C) growing  (D) grown",
+    "answer": "1. (C) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Kindly bring a printed copy of the _____ itinerary to the airport check-in counter.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "confirm"
+          },
+          {
+            "label": "B",
+            "text": "confirming"
+          },
+          {
+            "label": "C",
+            "text": "confirmed"
+          },
+          {
+            "label": "D",
+            "text": "confirmation"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "Due to _____ demand for electric bicycles, our factory added a weekend shift.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "grow"
+          },
+          {
+            "label": "B",
+            "text": "grew"
+          },
+          {
+            "label": "C",
+            "text": "growing"
+          },
+          {
+            "label": "D",
+            "text": "grown"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (C) Lịch trình ĐÃ ĐƯỢC xác nhận (bị động) -> dùng quá khứ phân từ 'confirmed' làm tính từ trước 'itinerary'.\nCâu 2: (C) Nhu cầu ĐANG TĂNG lên (chủ động tiếp diễn) -> dùng hiện tại phân từ 'growing' ('growing demand').",
+    "difficulty": "Nâng cao TOEIC",
+    "day": 38
+  },
+  {
+    "id": "GRM35",
+    "phase": "Giai đoạn 3: TOEIC Foundation",
+    "title": "Rút gọn Mệnh đề Quan hệ & Mệnh đề Trạng ngữ (Reduced Clauses)",
+    "definition": "Để câu văn gọn gàng, súc tích hơn trong email và bài báo, tiếng Anh lược bỏ đại từ quan hệ/chủ ngữ và động từ 'to be', chỉ giữ lại V-ing (chủ động) hoặc V-ed/V3 (bị động).",
+    "formula": "1) Rút gọn Mệnh đề Quan hệ (đứng sau N):\n   - Chủ động: 'Applicants who submit early...' -> 'Applicants SUBMITTING early...'\n   - Bị động: 'Items that are ordered online...' -> 'Items ORDERED online...'\n2) Rút gọn Mệnh đề Trạng ngữ (đầu câu — điều kiện BẮT BUỘC: 2 vế cùng 1 Chủ ngữ!):\n   - Chủ động: 'When you inspect the unit, wear gloves.' -> '(When) INSPECTING the unit, wear gloves.'\n   - Bị động: 'Because it was founded in 1995, the firm...' -> 'FOUNDED in 1995, the firm...'",
+    "position": "Cụm V-ing / V3 đứng ngay sau danh từ (giữa câu) hoặc đứng đầu câu trước dấu phẩy ',' (sau dấu phẩy là Chủ ngữ chính!).",
+    "usage": "Kiểm tra tần suất cao ở Part 5–6! Bước giải: Tìm Chủ ngữ ngay sau dấu phẩy, hỏi xem Chủ ngữ đó TỰ làm (chọn V-ing) hay BỊ làm (chọn V3)!",
+    "signals": "Liên từ giữ lại trước phân từ: When/While/Once/If/Although/Unless + V-ing / V3 ('Once approved, the order ships within 24 hours').",
+    "exampleEn": "Once signed by both directors, the agreement takes effect immediately.",
+    "exampleVi": "Một khi đã được cả hai giám đốc ký, thỏa thuận sẽ có hiệu lực ngay lập tức.",
+    "sentenceAnalysis": "Chủ ngữ chính sau dấu phẩy: 'the agreement' (hợp đồng ĐƯỢC ký -> bị động) -> rút gọn 'Once [it is] signed' = 'Once signed'.",
+    "commonMistakes": "Quên kiểm tra câu ĐÃ có động từ chính ở phía sau hay chưa -> chọn nhầm động từ chia thì làm câu bị dư 2 động từ chính không có liên từ!",
+    "comparison": "Kiểm tra 2 động từ: 'The packages _____ yesterday arrived intact.' -> Câu ĐÃ có động từ chính 'arrived', nên chỗ trống là rút gọn bị động 'shipped' (KHÔNG chọn 'were shipped'!).",
+    "practice": "1. _____ in 1984, Harbor Foods now supplies organic snacks to twelve countries. (A) Founding  (B) Founded  (C) Found  (D) To found\n2. Passengers _____ on Flight 402 should proceed immediately to Gate Nine. (A) travel  (B) traveled  (C) traveling  (D) are traveling",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "_____ in 1984, Harbor Foods now supplies organic snacks to twelve countries.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "Founding"
+          },
+          {
+            "label": "B",
+            "text": "Founded"
+          },
+          {
+            "label": "C",
+            "text": "Found"
+          },
+          {
+            "label": "D",
+            "text": "To found"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Passengers _____ on Flight 402 should proceed immediately to Gate Nine.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "travel"
+          },
+          {
+            "label": "B",
+            "text": "traveled"
+          },
+          {
+            "label": "C",
+            "text": "traveling"
+          },
+          {
+            "label": "D",
+            "text": "are traveling"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Chủ ngữ chính 'Harbor Foods' ĐƯỢC thành lập (bị động của 'found – founded – founded') -> chọn quá khứ phân từ 'Founded'.\nCâu 2: (C) Câu đã có động từ chính 'should proceed' (loại D và A); hành khách chủ động di chuyển -> rút gọn mệnh đề quan hệ chủ động 'traveling'.",
+    "difficulty": "Nâng cao TOEIC",
+    "day": 41
+  },
+  {
+    "id": "GRM36",
+    "phase": "Giai đoạn 3: TOEIC Foundation",
+    "title": "Cấu trúc Song song (Parallel Structure)",
+    "definition": "Khi liệt kê hoặc liên kết 2 hay nhiều yếu tố bằng liên từ đẳng lập (and, or, but) hoặc liên từ tương hỗ (both...and, either...or, neither...nor, not only...but also, rather than), các yếu tố đó PHẢI đồng nhất về mặt ngữ pháp (cùng N, cùng Adj, cùng V-ing, hoặc cùng to-V).",
+    "formula": "• A, B, and C (cùng từ loại/cấu trúc).\n• both A and B | either A or B | neither A nor B | not only A but also B | A rather than B.",
+    "position": "Nhìn đối xứng ngay phía trước và phía sau các từ 'and / or / but / nor / than' để khớp đúng dạng từ.",
+    "usage": "Cực kỳ hữu ích cho Part 5 khi câu dài: chỉ cần xác định thành phần đứng trước 'and' là dạng gì -> chọn y hệt dạng đó cho chỗ trống!",
+    "signals": "and, or, but, as well as, rather than, both...and, either...or, neither...nor, not only...but also.",
+    "exampleEn": "The coordinator is responsible for booking venues, managing budgets, and hiring caterers.",
+    "exampleVi": "Điều phối viên chịu trách nhiệm đặt địa điểm, quản lý ngân sách và thuê đơn vị tiệc.",
+    "sentenceAnalysis": "Song song 3 cụm V-ing sau giới từ 'for': booking venues (V-ing), managing budgets (V-ing), and hiring caterers (V-ing).",
+    "commonMistakes": "Phá vỡ tính song song ('responsible for booking venues, budget management, and to hire caterers' ❌); hoặc ghép sai cặp tương hỗ ('both A or B' ❌ -> 'both A AND B' ✅; 'neither A or B' ❌ -> 'neither A NOR B' ✅).",
+    "comparison": "Nhớ chính xác 4 cặp bất di bất dịch:\n• BOTH ... AND\n• EITHER ... OR\n• NEITHER ... NOR\n• NOT ONLY ... BUT ALSO (hoặc but ... as well).",
+    "practice": "1. Our wellness program aims to reduce stress, boost energy, and _____ workplace morale. (A) improving  (B) improvement  (C) improve  (D) improved\n2. Neither the marketing director _____ the regional accountants have approved the revised quote yet. (A) or  (B) and  (C) nor  (D) but",
+    "answer": "1. (C) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Our wellness program aims to reduce stress, boost energy, and _____ workplace morale.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "improving"
+          },
+          {
+            "label": "B",
+            "text": "improvement"
+          },
+          {
+            "label": "C",
+            "text": "improve"
+          },
+          {
+            "label": "D",
+            "text": "improved"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "Neither the marketing director _____ the regional accountants have approved the revised quote yet.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "or"
+          },
+          {
+            "label": "B",
+            "text": "and"
+          },
+          {
+            "label": "C",
+            "text": "nor"
+          },
+          {
+            "label": "D",
+            "text": "but"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (C) Song song sau 'aims to': reduce (V0), boost (V0), and improve (V0).\nCâu 2: (C) Cặp liên từ tương hỗ bắt buộc đi với 'Neither' là 'nor' ('Neither A nor B').",
+    "difficulty": "Nâng cao TOEIC",
+    "day": 42
+  },
+  {
+    "id": "GRM37",
+    "phase": "Giai đoạn 3: TOEIC Foundation",
+    "title": "Trạng từ liên kết (Conjunctive Adverbs) vs Liên từ vs Giới từ",
+    "definition": "Trạng từ liên kết (however, therefore, nevertheless, moreover, furthermore, consequently, meanwhile, otherwise, instead) liên kết ý nghĩa giữa HAI CÂU ĐỘC LẬP, nhưng về ngữ pháp chúng KHÔNG phải liên từ.",
+    "formula": "• Câu 1. However, Câu 2.\n• Câu 1; therefore, Câu 2.\n• (TUYỆT ĐỐI SAI: 'Câu 1, however, Câu 2' khi chỉ có dấu phẩy ngăn 2 mệnh đề độc lập!).\n• Phân loại nghĩa:\n  - Tương phản: however, nevertheless, nonetheless, instead, conversely.\n  - Kết quả: therefore, consequently, thus, hence, accordingly.\n  - Bổ sung: furthermore, moreover, additionally, besides.\n  - Điều kiện ngược: otherwise (= nếu không thì).\n  - Thời gian song song: meanwhile.",
+    "position": "Đứng đầu câu mới (sau dấu chấm '.'), hoặc sau dấu chấm phẩy ';', và luôn có dấu phẩy ',' theo sau.",
+    "usage": "Trọng tâm sống còn của Part 6 (Text Completion) — chiếm ít nhất 2–4 câu trong 16 câu Part 6!",
+    "signals": "Dấu hiệu nhận diện tức thì: [Dấu chấm hoặc ';'] + ___ + [Dấu phẩy ','] -> 95% cần TRẠNG TỪ LIÊN KẾT!",
+    "exampleEn": "We received twice as many orders as expected; consequently, shipping will take two extra days.",
+    "exampleVi": "Chúng tôi nhận được số đơn hàng gấp đôi dự kiến; kết quả là việc vận chuyển sẽ mất thêm hai ngày.",
+    "sentenceAnalysis": "Câu độc lập 1 + dấu chấm phẩy ';' + Trạng từ liên kết chỉ kết quả 'consequently' + dấu phẩy ',' + Câu độc lập 2.",
+    "commonMistakes": "Chọn 'although' hay 'because' vào vị trí [; ___ ,] (SAI vì liên từ không đứng một mình trước dấu phẩy tách rời mệnh đề!); hoặc nhầm 'otherwise' (= nếu không thì) với 'however'.",
+    "comparison": "3 tầng công cụ nối ý cùng nghĩa 'tuy nhiên/mặc dù':\n1) Giới từ (+ N): Despite the delay, ...\n2) Liên từ (+ S+V trong 1 câu): Although it was delayed, ...\n3) Trạng từ liên kết (2 câu riêng): It was delayed; however, ...",
+    "practice": "1. The hotel lobby is undergoing tile work; _____, guests should check in at the lounge desk. (A) although  (B) therefore  (C) despite  (D) because\n2. Please confirm your attendance by Tuesday; _____, we will release your seat to the waitlist. (A) moreover  (B) meanwhile  (C) otherwise  (D) similarly",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "The hotel lobby is undergoing tile work; _____, guests should check in at the lounge desk.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "although"
+          },
+          {
+            "label": "B",
+            "text": "therefore"
+          },
+          {
+            "label": "C",
+            "text": "despite"
+          },
+          {
+            "label": "D",
+            "text": "because"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "Please confirm your attendance by Tuesday; _____, we will release your seat to the waitlist.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "moreover"
+          },
+          {
+            "label": "B",
+            "text": "meanwhile"
+          },
+          {
+            "label": "C",
+            "text": "otherwise"
+          },
+          {
+            "label": "D",
+            "text": "similarly"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Vị trí sau dấu chấm phẩy và trước dấu phẩy cần Trạng từ liên kết mang nghĩa kết quả ('do đó') -> 'therefore'. (A), (D) là liên từ; (C) là giới từ.\nCâu 2: (C) Quan hệ hệ quả nếu không làm theo yêu cầu ('nếu không thì chúng tôi sẽ nhường ghế') -> 'otherwise'.",
+    "difficulty": "Nâng cao TOEIC",
+    "day": 43
+  },
+  {
+    "id": "GRM38",
+    "phase": "Giai đoạn 3: TOEIC Foundation",
+    "title": "Câu Điều kiện loại 3 & Đảo ngữ Câu Điều kiện (Inverted Conditionals: Should / Were / Had)",
+    "definition": "Trong văn bản thương mại trang trọng TOEIC, người ta thường bỏ 'If' và đảo trợ động từ (Should / Were / Had) lên đầu câu để tăng sắc thái lịch sự và chuyên nghiệp.",
+    "formula": "• Điều kiện loại 3 (Trái sự thật trong quá khứ): If + S + had + V3, S + would/could + have + V3.\n• ĐẢO NGỮ LOẠI 1 (hay gặp nhất TOEIC!): Should + S + V0, mệnh đề chính (= If S should V0).\n  VD: 'Should you have any questions, please contact us.'\n• ĐẢO NGỮ LOẠI 2: Were + S + (to V / Adj / N), S + would + V0.\n  VD: 'Were the firm to relocate, costs would drop.'\n• ĐẢO NGỮ LOẠI 3: Had + S + V3, S + would have + V3.\n  VD: 'Had we ordered earlier, the parts would have arrived on time.'",
+    "position": "Đứng ngay đầu câu thay thế hoàn toàn chữ 'If' (KHÔNG bao giờ viết 'If should you have...'!).",
+    "usage": "Xuất hiện cực kỳ đều đặn ở câu kết email thương mại ('Should you require further assistance...') và câu điểm cao (700–850+) Part 5–6!",
+    "signals": "Đầu câu là chỗ trống + S + V0 (mà KHÔNG có dấu chấm hỏi cuối câu!) -> chọn ngay 'Should'! Đầu câu + S + V3 + ... would have V3 -> chọn 'Had'!",
+    "exampleEn": "Should you require any special dietary accommodations, please notify our catering desk by Monday.",
+    "exampleVi": "Nếu quý vị cần bất kỳ yêu cầu đặc biệt nào về chế độ ăn, vui lòng báo cho quầy tiệc của chúng tôi trước thứ Hai.",
+    "sentenceAnalysis": "Đảo ngữ Điều kiện Loại 1: Should (= If) + you (S) + require (V0) | Mệnh đề chính: please notify (câu mệnh lệnh).",
+    "commonMistakes": "Thấy 'Should' đầu câu tưởng là câu hỏi hoặc dịch thành 'Bạn nên...' ❌ -> khi cuối câu là dấu chấm '.' và có 2 vế thì 'Should' đầu câu dịch là 'NẾU'!",
+    "comparison": "Nhìn vế chính chốt ngay trợ từ đảo ngữ:\n• Vế chính là mệnh lệnh / will / can -> 'Should + S + V0'.\n• Vế chính là would + V0 -> 'Were + S + to V'.\n• Vế chính là would have + V3 -> 'Had + S + V3'.",
+    "practice": "1. _____ a client experience any issues logging into the portal, please contact our technical help desk.\n(A) If  (B) Should  (C) Had  (D) Were\n2. _____ the supplier shipped the order on Monday, it would have reached us before the expo.\n(A) Should  (B) Were  (C) Had  (D) Did",
+    "answer": "1. (B) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "_____ a client experience any issues logging into the portal, please contact our technical help desk.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "If"
+          },
+          {
+            "label": "B",
+            "text": "Should"
+          },
+          {
+            "label": "C",
+            "text": "Had"
+          },
+          {
+            "label": "D",
+            "text": "Were"
+          }
+        ],
+        "answer": "B"
+      },
+      {
+        "num": 2,
+        "question": "_____ the supplier shipped the order on Monday, it would have reached us before the expo.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "Should"
+          },
+          {
+            "label": "B",
+            "text": "Were"
+          },
+          {
+            "label": "C",
+            "text": "Had"
+          },
+          {
+            "label": "D",
+            "text": "Did"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (B) Chủ ngữ số ít 'a client' đi với động từ nguyên mẫu 'experience' (không chia -s) -> chỉ có đảo ngữ Điều kiện Loại 1 'Should + S + V0' mới đúng! Nếu dùng 'If' thì bắt buộc phải chia 'experiences'.\nCâu 2: (C) Vế chính có 'would have reached' (Điều kiện Loại 3) + vế phụ có V3 'shipped' -> đảo ngữ 'Had + S + V3'.",
+    "difficulty": "Nâng cao TOEIC",
+    "day": 44
+  },
+  {
+    "id": "GRM39",
+    "phase": "Giai đoạn 3: TOEIC Foundation",
+    "title": "Thức Giả định (Subjunctive Mood) & Câu Tường thuật (Reported Speech)",
+    "definition": "Thức giả định dùng sau các động từ/tính từ mang ý yêu cầu, đề xuất, khẩn thiết — đặc trưng là động từ trong mệnh đề 'that' LUÔN Ở NGUYÊN MẪU V0 (hoặc 'be + V3') bất kể chủ ngữ số ít hay thì quá khứ!",
+    "formula": "• Công thức Giả định: S1 + [recommend / suggest / request / require / demand / insist / propose / advise / ask / stipulate] + that + S2 + (should) + V0 / not V0 / be V3.\n• Với Tính từ: It is + [essential / vital / crucial / imperative / mandatory / necessary / important] + that + S + (should) + V0 / be V3.\n• Câu Tường thuật: Khi động từ tường thuật ở quá khứ (said, told, announced, explained), lùi thì mệnh đề sau (Present -> Past; will -> would; can -> could).",
+    "position": "Mệnh đề sau 'that' của động từ/tính từ yêu cầu-đề xuất.",
+    "usage": "Một trong những câu ngữ pháp 'đặc sản phân loại điểm 700+' ở Part 5: thấy 'insisted that the manager BE / SUBMIT' (không thêm -s, không chia 'was'!).",
+    "signals": "suggest/recommend/require/insist/request/propose/stipulate + that; It is essential/vital/imperative/mandatory + that.",
+    "exampleEn": "The safety inspector insisted that every fire extinguisher be checked before opening day.",
+    "exampleVi": "Thanh tra an toàn yêu cầu kiên quyết rằng mọi bình chữa cháy phải được kiểm tra trước ngày khai trương.",
+    "sentenceAnalysis": "V chính quá khứ: insisted | Mệnh đề giả định: that + every fire extinguisher (ít) + BE checked (nguyên mẫu 'be', KHÔNG chia 'is/was'!).",
+    "commonMistakes": "Thấy 'every extinguisher' số ít + 'insisted' quá khứ nên chọn nhầm 'was checked' hoặc 'is checked' ❌!",
+    "comparison": "Phân biệt: 'say + (that) + S+V' hoặc 'say + TO sb' vs 'tell + SB + (that) + S+V' (LUÔN có tân ngữ người ngay sau 'tell'!).",
+    "practice": "1. The legal director recommended that each branch _____ a backup copy of its signed leases. (A) keeps  (B) kept  (C) keep  (D) keeping\n2. It is imperative that all confidential files _____ securely locked overnight. (A) are  (B) were  (C) be  (D) being",
+    "answer": "1. (C) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "The legal director recommended that each branch _____ a backup copy of its signed leases.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "keeps"
+          },
+          {
+            "label": "B",
+            "text": "kept"
+          },
+          {
+            "label": "C",
+            "text": "keep"
+          },
+          {
+            "label": "D",
+            "text": "keeping"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "It is imperative that all confidential files _____ securely locked overnight.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "are"
+          },
+          {
+            "label": "B",
+            "text": "were"
+          },
+          {
+            "label": "C",
+            "text": "be"
+          },
+          {
+            "label": "D",
+            "text": "being"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (C) Động từ 'recommended that' kích hoạt Thức Giả định -> dù chủ ngữ 'each branch' là số ít và 'recommended' ở quá khứ, động từ sau vẫn phải ở nguyên mẫu V0 'keep'.\nCâu 2: (C) 'It is imperative that' kích hoạt Thức Giả định bị động -> dùng nguyên mẫu 'be' ('be securely locked').",
+    "difficulty": "Nâng cao TOEIC",
+    "day": 45
+  },
+  {
+    "id": "GRM40",
+    "phase": "Giai đoạn 3: TOEIC Foundation",
+    "title": "Thể Sai khiến (Causative Verbs: have / get / make / let) & Câu hỏi Gián tiếp",
+    "definition": "Thể sai khiến diễn đạt việc thuê/nhờ ai làm gì hoặc để thiết bị được sửa/xử lý. Câu hỏi gián tiếp giúp hỏi thông tin lịch sự trong email/điện thoại mà không đảo trợ động từ.",
+    "formula": "• Nhờ NGƯỜI làm (Chủ động): have + sb + V0  |  get + sb + TO-V  |  make/let + sb + V0.\n• Cho VẬT được làm (Bị động — CỰC HAY RA TOEIC!): have / get + STH + V3 ('We had the roof repaired').\n• Câu hỏi Gián tiếp: Could you tell me / I wonder / Please let me know + [Wh-word / whether / if] + S + V (KHÔNG đảo ngữ!).",
+    "position": "Chú ý tân ngữ sau 'have/get' là NGƯỜI (chủ động) hay VẬT (bị động V3)!",
+    "usage": "Rất hay xuất hiện trong bối cảnh bảo trì, in ấn, dịch thuật ('have the brochures printed', 'get the van serviced') và email hỏi thông tin lịch sự.",
+    "signals": "have sth + V3 (repaired/printed/translated/delivered); get sth + V3; Could you let me know + Wh- + S + V.",
+    "exampleEn": "We need to have the updated product catalog translated before the Berlin trade show.",
+    "exampleVi": "Chúng ta cần cho dịch cuốn danh mục sản phẩm cập nhật trước hội chợ thương mại ở Berlin.",
+    "sentenceAnalysis": "have + O vật (the updated product catalog) + V3 (translated = được dịch bởi người khác).",
+    "commonMistakes": "Nhầm 'have + người + to-V' ❌ ('have him to call' ❌ -> 'have him call' ✅; còn 'get him TO call' ✅); hoặc chọn V0 cho tân ngữ vật ('have the file print' ❌ -> 'printed' ✅).",
+    "comparison": "Bảng tóm tắt 4 động từ sai khiến:\n• have + người + V0 | have + vật + V3\n• get + người + to-V | get + vật + V3\n• make / let + người + V0",
+    "practice": "1. Before launching the site, we will have an external agency _____ our security code. (A) audit  (B) to audit  (C) audited  (D) auditing\n2. Ms. Sato plans to get the delivery van _____ at the downtown garage tomorrow. (A) service  (B) to service  (C) serviced  (D) servicing",
+    "answer": "1. (A) | 2. (C)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Before launching the site, we will have an external agency _____ our security code.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "audit"
+          },
+          {
+            "label": "B",
+            "text": "to audit"
+          },
+          {
+            "label": "C",
+            "text": "audited"
+          },
+          {
+            "label": "D",
+            "text": "auditing"
+          }
+        ],
+        "answer": "A"
+      },
+      {
+        "num": 2,
+        "question": "Ms. Sato plans to get the delivery van _____ at the downtown garage tomorrow.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "service"
+          },
+          {
+            "label": "B",
+            "text": "to service"
+          },
+          {
+            "label": "C",
+            "text": "serviced"
+          },
+          {
+            "label": "D",
+            "text": "servicing"
+          }
+        ],
+        "answer": "C"
+      }
+    ],
+    "explanation": "Câu 1: (A) Tân ngữ 'an external agency' là chủ thể thực hiện hành động kiểm tra -> cấu trúc chủ động 'have + sb + V0' -> 'audit'.\nCâu 2: (C) Tân ngữ 'the delivery van' là vật chịu tác động bảo dưỡng -> cấu trúc bị động 'get + sth + V3' -> 'serviced'.",
+    "difficulty": "Nâng cao TOEIC",
+    "day": 46
+  },
+  {
+    "id": "GRM41",
+    "phase": "Giai đoạn 3: TOEIC Foundation",
+    "title": "So sánh Kép, Trạng từ Thời gian (still / yet / already / no longer) & Từ bổ nghĩa",
+    "definition": "Nhóm trạng từ chỉ trạng thái thời gian và cấu trúc so sánh nâng cao thường xuất hiện để bẫy ngữ nghĩa trong cả Listening Part 2–3 và Reading Part 5–7.",
+    "formula": "• So sánh kép (Càng... càng...): The + so sánh hơn + S + V, the + so sánh hơn + S + V ('The earlier you book, the less you pay').\n• already: đã rồi (khẳng định, hoặc câu hỏi ngạc nhiên).\n• yet: vẫn chưa (cuối câu phủ định/nghi vấn) — 'not yet'.\n• still: vẫn còn đang tiếp diễn (khẳng định/nghi vấn).\n• no longer (= not ... anymore): không còn nữa (đứng trước V thường, sau To Be: 'is no longer available').\n• ever / once / recently / soon / shortly.",
+    "position": "Trạng từ 'still / already / no longer' thường đứng giữa trợ động từ và động từ chính ('has already shipped', 'is still pending').",
+    "usage": "Cực kỳ hữu ích cho câu hỏi chi tiết Part 7: thấy 'no longer offers' -> loại ngay đáp án nói dịch vụ đó hiện vẫn còn!",
+    "signals": "still (tiếp diễn), yet (chưa — cuối câu phủ định), no longer (đã chấm dứt), the more...the more.",
+    "exampleEn": "The earlier you reserve your exhibition booth, the better floor location you will receive.",
+    "exampleVi": "Bạn đặt gian hàng triển lãm càng sớm, bạn sẽ càng nhận được vị trí mặt bằng tốt hơn.",
+    "sentenceAnalysis": "So sánh kép: The earlier (so sánh hơn Adv) + S + V, the better (so sánh hơn Adj) + N + S + V.",
+    "commonMistakes": "Dùng 'yet' trong câu khẳng định thông thường ('He has yet arrived' ❌ -> 'already arrived' ✅); hoặc dùng 'no longer' kèm thêm 'not' tạo phủ định kép ('is not no longer' ❌).",
+    "comparison": "Phân biệt: 'He is STILL working here' (vẫn làm) vs 'He is NO LONGER working here' (= He isn't working here ANYMORE: đã nghỉ rồi) vs 'He hasn't arrived YET' (chưa đến).",
+    "practice": "1. Unfortunately, that promotional discount code is _____ valid for online orders. (A) yet  (B) still  (C) no longer  (D) anymore\n2. Has the regional manager reviewed our revised shipping budget _____? (A) already  (B) yet  (C) still  (D) no longer",
+    "answer": "1. (C) | 2. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Unfortunately, that promotional discount code is _____ valid for online orders.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "yet"
+          },
+          {
+            "label": "B",
+            "text": "still"
+          },
+          {
+            "label": "C",
+            "text": "no longer"
+          },
+          {
+            "label": "D",
+            "text": "anymore"
+          }
+        ],
+        "answer": "C"
+      },
+      {
+        "num": 2,
+        "question": "Has the regional manager reviewed our revised shipping budget _____?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "already"
+          },
+          {
+            "label": "B",
+            "text": "yet"
+          },
+          {
+            "label": "C",
+            "text": "still"
+          },
+          {
+            "label": "D",
+            "text": "no longer"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (C) 'Unfortunately' báo tin tiêu cực + động từ khẳng định 'is' -> dùng 'no longer' (không còn hiệu lực nữa). 'anymore' cần câu phủ định ('is not... anymore').\nCâu 2: (B) Cuối câu hỏi Present Perfect hỏi xem một việc mong đợi đã xong chưa -> dùng 'yet'.",
+    "difficulty": "Nâng cao TOEIC",
+    "day": 47
+  },
+  {
+    "id": "GRM42",
+    "phase": "Giai đoạn 3: TOEIC Foundation",
+    "title": "Liên kết Đoạn văn (Cohesion), Đại từ Quy chiếu & Chiến thuật Điền câu Part 6–7",
+    "definition": "Trong Part 6 (4/16 câu) và Part 7 (câu chèn [1]-[4]), thí sinh phải chọn một câu hoàn chỉnh khớp mạch logic với cả câu đứng trước VÀ câu đứng sau. Không bao giờ chỉ đọc riêng câu trống!",
+    "formula": "4 Móc nối logic bắt buộc kiểm tra:\n1) Đại từ quy chiếu (This / These / Such + N / They / It / He / She): nếu câu sau viết 'This delay...', câu chèn PHẢI nhắc đến 1 sự chậm trễ!\n2) Mạch thời gian & thì động từ: câu trước quá khứ -> câu chèn thường quá khứ hoặc hiện tại hoàn thành dẫn sang hiện tại.\n3) Từ nối logic: However / Therefore / In addition / For example / As a result.\n4) Dòng chảy Ý cũ -> Ý mới (Topic progression): câu chèn thường mở rộng ý cuối câu trước và làm bàn đạp cho câu sau.",
+    "position": "Đọc kỹ 1–2 câu TRƯỚC chỗ trống và đặc biệt là 1 câu NGAY SAU chỗ trống trước khi nhìn 4 đáp án.",
+    "usage": "Là kỹ năng quyết định giúp đạt 14–16/16 câu Part 6 và ăn trọn điểm câu chèn câu [1]-[4] ở Part 7.",
+    "signals": "Móc nối mạnh nhất: This/That/These/Those + Danh từ tóm tắt ('This upgrade', 'These changes', 'Such feedback').",
+    "exampleEn": "Our lobby elevator will undergo motor replacement on Tuesday. [During this maintenance, please use the north stairwell.] We apologize for any inconvenience.",
+    "exampleVi": "Thang máy sảnh của chúng tôi sẽ được thay động cơ vào thứ Ba. [Trong thời gian bảo trì này, vui lòng dùng cầu thang bộ phía bắc.] Chúng tôi xin lỗi vì mọi bất tiện.",
+    "sentenceAnalysis": "'this maintenance' móc ngược về 'motor replacement' ở câu 1; câu giải pháp tạm thời dẫn tự nhiên sang lời xin lỗi 'any inconvenience' ở câu 3.",
+    "commonMistakes": "Chỉ đọc câu đứng trước mà bỏ qua câu đứng sau chỗ trống -> chọn nhầm câu nghe có vẻ hợp chủ đề nhưng làm câu kế tiếp bị đứt mạch đại từ!",
+    "comparison": "Mẹo loại trừ: Nếu 1 lựa chọn giới thiệu nhân vật/sự kiện hoàn toàn mới không liên quan câu trước lẫn câu sau -> loại ngay!",
+    "practice": "1. Đoạn văn: 'ClearView Optics will open a new downtown showroom on June 10. _____ Customers who attend the opening weekend will receive a complimentary lens-cleaning kit.' Câu nào nối mạch đúng nhất?\n(A) Our former warehouse closed three years ago.  (B) The spacious facility will showcase over five hundred frame styles.  (C) Please return your damaged glasses by mail.  (D) Their annual report was published last month.",
+    "answer": "1. (B)",
+    "quizItems": [
+      {
+        "num": 1,
+        "question": "Đoạn văn: 'ClearView Optics will open a new downtown showroom on June 10. _____ Customers who attend the opening weekend will receive a complimentary lens-cleaning kit.' Câu nào nối mạch đúng nhất?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "Our former warehouse closed three years ago."
+          },
+          {
+            "label": "B",
+            "text": "The spacious facility will showcase over five hundred frame styles."
+          },
+          {
+            "label": "C",
+            "text": "Please return your damaged glasses by mail."
+          },
+          {
+            "label": "D",
+            "text": "Their annual report was published last month."
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    "explanation": "Câu 1: (B) 'The spacious facility' quy chiếu trực tiếp về 'a new downtown showroom' ở câu trước, đồng thời tạo sự hào hứng dẫn tự nhiên sang ưu đãi cho khách đến dự lễ khai trương ở câu sau. (A), (C), (D) đều lệch mạch thời gian và chủ đề.",
+    "difficulty": "Nâng cao TOEIC",
+    "day": 48
+  }
+]

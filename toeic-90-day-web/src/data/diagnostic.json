@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "D01",
+    "section": "Phần 1: Ngữ âm & Listening nền tảng",
+    "skill": "Listening",
+    "cefr": "A0–A1",
+    "prompt": "[Đọc/TTS] 'Please take a seat near the window.' — Từ 'seat' chứa nguyên âm nào?",
+    "audio": {
+      "mode": "tts_prompt",
+      "photoDesc": "",
+      "ttsTranscript": "Please take a seat near the window.",
+      "passageType": "Listening",
+      "passageText": "",
+      "printedQuestion": "Từ 'seat' chứa nguyên âm nào?",
+      "sharedRefId": null,
+      "rawPrompt": "[Đọc/TTS] 'Please take a seat near the window.' — Từ 'seat' chứa nguyên âm nào?"
+    },
+    "choicesRaw": "(A) /e/ như 'set' | (B) /æ/ như 'sat' | (C) /ɪ/ ngắn như 'sit' | (D) /iː/ dài như 'see'",
+    "choices": [
+      {
+        "label": "A",
+        "text": "/e/ như 'set'"
+      },
+      {
+        "label": "B",
+        "text": "/æ/ như 'sat'"
+      },
+      {
+        "label": "C",
+        "text": "/ɪ/ ngắn như 'sit'"
+      },
+      {
+        "label": "D",
+        "text": "/iː/ dài như 'see'"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): 'seat' (/siːt/ = chỗ ngồi) có nguyên âm dài /iː/. Các phương án khác là nguyên âm ngắn tạo thành từ khác nghĩa.",
+    "knowledge": "IPA nguyên âm dài/ngắn",
+    "targetSec": 30
+  },
+  {
+    "id": "D02",
+    "section": "Phần 1: Ngữ âm & Listening nền tảng",
+    "skill": "Listening",
+    "cefr": "A0–A1",
+    "prompt": "[Đọc/TTS] 'The office opens at eight-thirty.' — Văn phòng mở cửa lúc mấy giờ?",
+    "audio": {
+      "mode": "tts_prompt",
+      "photoDesc": "",
+      "ttsTranscript": "The office opens at eight-thirty.",
+      "passageType": "Listening",
+      "passageText": "",
+      "printedQuestion": "Văn phòng mở cửa lúc mấy giờ?",
+      "sharedRefId": null,
+      "rawPrompt": "[Đọc/TTS] 'The office opens at eight-thirty.' — Văn phòng mở cửa lúc mấy giờ?"
+    },
+    "choicesRaw": "(A) 8:13 | (B) 8:30 | (C) 8:03 | (D) 8:40",
+    "choices": [
+      {
+        "label": "A",
+        "text": "8:13"
+      },
+      {
+        "label": "B",
+        "text": "8:30"
+      },
+      {
+        "label": "C",
+        "text": "8:03"
+      },
+      {
+        "label": "D",
+        "text": "8:40"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Đáp án (B): 'eight-thirty' = 8:30. (A) là eight-thirteen; (D) là eight-forty.",
+    "knowledge": "Nghe giờ cơ bản",
+    "targetSec": 30
+  },
+  {
+    "id": "D03",
+    "section": "Phần 1: Ngữ âm & Listening nền tảng",
+    "skill": "Listening",
+    "cefr": "A1",
+    "prompt": "[Đọc/TTS — Part 1 kiểu mẫu] Ảnh: Một người đàn ông đang ngồi gõ máy tính xách tay tại bàn. Câu nào đúng?",
+    "audio": {
+      "mode": "part1_photo",
+      "photoDesc": "Một người đàn ông đang ngồi gõ máy tính xách tay tại bàn. Câu nào đúng?",
+      "ttsTranscript": "",
+      "passageType": "Part 1 Photo",
+      "passageText": "",
+      "printedQuestion": "Nghe 4 câu mô tả (A–D) và chọn câu mô tả chính xác nhất bức ảnh.",
+      "sharedRefId": null,
+      "rawPrompt": "[Đọc/TTS — Part 1 kiểu mẫu] Ảnh: Một người đàn ông đang ngồi gõ máy tính xách tay tại bàn. Câu nào đúng?"
+    },
+    "choicesRaw": "(A) He is carrying a chair. | (B) He is painting a wall. | (C) He is standing near a doorway. | (D) He is typing on a laptop.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "He is carrying a chair."
+      },
+      {
+        "label": "B",
+        "text": "He is painting a wall."
+      },
+      {
+        "label": "C",
+        "text": "He is standing near a doorway."
+      },
+      {
+        "label": "D",
+        "text": "He is typing on a laptop."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): 'typing on a laptop' khớp hành động đang gõ máy tính. (C) đứng, (A) bê ghế, (B) sơn tường đều sai.",
+    "knowledge": "Part 1 Present Continuous",
+    "targetSec": 30
+  },
+  {
+    "id": "D04",
+    "section": "Phần 1: Ngữ âm & Listening nền tảng",
+    "skill": "Listening",
+    "cefr": "A1",
+    "prompt": "[Đọc/TTS — Part 2] 'Where is the accounting office?'",
+    "audio": {
+      "mode": "part2_audio",
+      "photoDesc": "",
+      "ttsTranscript": "Where is the accounting office?",
+      "passageType": "Listening",
+      "passageText": "",
+      "printedQuestion": "Nghe câu hỏi/câu nói và 3 phương án phản hồi (A–C).",
+      "sharedRefId": null,
+      "rawPrompt": "[Đọc/TTS — Part 2] 'Where is the accounting office?'"
+    },
+    "choicesRaw": "(A) At nine o'clock. | (B) Yes, I am an accountant. | (C) Yesterday afternoon. | (D) On the third floor.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "At nine o'clock."
+      },
+      {
+        "label": "B",
+        "text": "Yes, I am an accountant."
+      },
+      {
+        "label": "C",
+        "text": "Yesterday afternoon."
+      },
+      {
+        "label": "D",
+        "text": "On the third floor."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): Hỏi 'Where' (ở đâu) -> trả lời vị trí 'On the third floor'. (A), (C) chỉ thời gian; (B) bẫy lặp từ + Yes/No.",
+    "knowledge": "Part 2 Where-Question",
+    "targetSec": 25
+  },
+  {
+    "id": "D05",
+    "section": "Phần 1: Ngữ âm & Listening nền tảng",
+    "skill": "Listening",
+    "cefr": "A1–A2",
+    "prompt": "[Đọc/TTS — Part 2] 'Who will lead the safety training tomorrow?'",
+    "audio": {
+      "mode": "part2_audio",
+      "photoDesc": "",
+      "ttsTranscript": "Who will lead the safety training tomorrow?",
+      "passageType": "Listening",
+      "passageText": "",
+      "printedQuestion": "Nghe câu hỏi/câu nói và 3 phương án phản hồi (A–C).",
+      "sharedRefId": null,
+      "rawPrompt": "[Đọc/TTS — Part 2] 'Who will lead the safety training tomorrow?'"
+    },
+    "choicesRaw": "(A) By train. | (B) Ms. Tanaka from Operations. | (C) For two hours. | (D) In Conference Room B.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "By train."
+      },
+      {
+        "label": "B",
+        "text": "Ms. Tanaka from Operations."
+      },
+      {
+        "label": "C",
+        "text": "For two hours."
+      },
+      {
+        "label": "D",
+        "text": "In Conference Room B."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Đáp án (B): Hỏi 'Who' (ai) -> trả lời tên & phòng ban. (D) địa điểm, (A) bẫy gần âm 'train/training', (C) thời lượng.",
+    "knowledge": "Part 2 Who-Question",
+    "targetSec": 25
+  },
+  {
+    "id": "D06",
+    "section": "Phần 1: Ngữ âm & Listening nền tảng",
+    "skill": "Listening",
+    "cefr": "A2",
+    "prompt": "[Đọc/TTS — Part 2] 'Did you already send the invoice to Harbor Corp?'",
+    "audio": {
+      "mode": "part2_audio",
+      "photoDesc": "",
+      "ttsTranscript": "Did you already send the invoice to Harbor Corp?",
+      "passageType": "Listening",
+      "passageText": "",
+      "printedQuestion": "Nghe câu hỏi/câu nói và 3 phương án phản hồi (A–C).",
+      "sharedRefId": null,
+      "rawPrompt": "[Đọc/TTS — Part 2] 'Did you already send the invoice to Harbor Corp?'"
+    },
+    "choicesRaw": "(A) The harbor is busy. | (B) Yes, I emailed it ten minutes ago. | (C) Around fifteen dollars. | (D) Next Wednesday.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The harbor is busy."
+      },
+      {
+        "label": "B",
+        "text": "Yes, I emailed it ten minutes ago."
+      },
+      {
+        "label": "C",
+        "text": "Around fifteen dollars."
+      },
+      {
+        "label": "D",
+        "text": "Next Wednesday."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Đáp án (B): Câu hỏi Yes/No quá khứ -> (B) xác nhận đã gửi 10 phút trước. (A) bẫy lặp từ 'harbor'.",
+    "knowledge": "Part 2 Yes/No Past",
+    "targetSec": 25
+  },
+  {
+    "id": "D07",
+    "section": "Phần 1: Ngữ âm & Listening nền tảng",
+    "skill": "Listening",
+    "cefr": "A2",
+    "prompt": "[Đọc/TTS — Part 2] 'Would you like to meet on Tuesday or Thursday?'",
+    "audio": {
+      "mode": "part2_audio",
+      "photoDesc": "",
+      "ttsTranscript": "Would you like to meet on Tuesday or Thursday?",
+      "passageType": "Listening",
+      "passageText": "",
+      "printedQuestion": "Nghe câu hỏi/câu nói và 3 phương án phản hồi (A–C).",
+      "sharedRefId": null,
+      "rawPrompt": "[Đọc/TTS — Part 2] 'Would you like to meet on Tuesday or Thursday?'"
+    },
+    "choicesRaw": "(A) Two managers. | (B) Yes, I would. | (C) Thursday afternoon works best for me. | (D) In my office.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Two managers."
+      },
+      {
+        "label": "B",
+        "text": "Yes, I would."
+      },
+      {
+        "label": "C",
+        "text": "Thursday afternoon works best for me."
+      },
+      {
+        "label": "D",
+        "text": "In my office."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Đáp án (C): Câu hỏi lựa chọn 'or' KHÔNG trả lời Yes/No -> chọn 1 trong 2 phương án (Thursday afternoon).",
+    "knowledge": "Part 2 Choice Question",
+    "targetSec": 25
+  },
+  {
+    "id": "D08",
+    "section": "Phần 1: Ngữ âm & Listening nền tảng",
+    "skill": "Listening",
+    "cefr": "A2–B1",
+    "prompt": "[Đọc/TTS — Part 3] Woman: 'Our copier keeps jamming before the client arrives.' Man: 'I'll call IT and let you use my floor's printer.' — Người đàn ông đề nghị làm gì?",
+    "audio": {
+      "mode": "part34_audio",
+      "photoDesc": "",
+      "ttsTranscript": "Woman: 'Our copier keeps jamming before the client arrives.' Man: 'I'll call IT and let you use my floor's printer.'",
+      "passageType": "Part 3",
+      "passageText": "",
+      "printedQuestion": "Người đàn ông đề nghị làm gì?",
+      "sharedRefId": null,
+      "rawPrompt": "[Đọc/TTS — Part 3] Woman: 'Our copier keeps jamming before the client arrives.' Man: 'I'll call IT and let you use my floor's printer.' — Người đàn ông đề nghị làm gì?"
+    },
+    "choicesRaw": "(A) Hủy cuộc gặp khách hàng | (B) Gọi CNTT và cho cô ấy dùng máy in ở tầng anh | (C) Mua máy photocopy mới | (D) Đi đón khách hàng",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Hủy cuộc gặp khách hàng"
+      },
+      {
+        "label": "B",
+        "text": "Gọi CNTT và cho cô ấy dùng máy in ở tầng anh"
+      },
+      {
+        "label": "C",
+        "text": "Mua máy photocopy mới"
+      },
+      {
+        "label": "D",
+        "text": "Đi đón khách hàng"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Đáp án (B): Người đàn ông nói rõ 'call IT' và 'let you use my floor's printer'.",
+    "knowledge": "Part 3 Problem & Solution",
+    "targetSec": 35
+  },
+  {
+    "id": "D09",
+    "section": "Phần 1: Ngữ âm & Listening nền tảng",
+    "skill": "Listening",
+    "cefr": "B1",
+    "prompt": "[Đọc/TTS — Part 4] 'Attention shoppers: our bakery section is offering 25% off all freshly baked loaves until closing at 8 p.m.' — Ai là đối tượng của thông báo?",
+    "audio": {
+      "mode": "part34_audio",
+      "photoDesc": "",
+      "ttsTranscript": "Attention shoppers: our bakery section is offering 25% off all freshly baked loaves until closing at 8 p.m.",
+      "passageType": "Part 4",
+      "passageText": "",
+      "printedQuestion": "Ai là đối tượng của thông báo?",
+      "sharedRefId": null,
+      "rawPrompt": "[Đọc/TTS — Part 4] 'Attention shoppers: our bakery section is offering 25% off all freshly baked loaves until closing at 8 p.m.' — Ai là đối tượng của thông báo?"
+    },
+    "choicesRaw": "(A) Kế toán cửa hàng | (B) Thợ làm bánh | (C) Khách mua sắm siêu thị | (D) Tài xế giao hàng",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Kế toán cửa hàng"
+      },
+      {
+        "label": "B",
+        "text": "Thợ làm bánh"
+      },
+      {
+        "label": "C",
+        "text": "Khách mua sắm siêu thị"
+      },
+      {
+        "label": "D",
+        "text": "Tài xế giao hàng"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Đáp án (C): Câu mở đầu 'Attention shoppers' chỉ rõ đối tượng là khách mua sắm.",
+    "knowledge": "Part 4 Audience",
+    "targetSec": 35
+  },
+  {
+    "id": "D10",
+    "section": "Phần 1: Ngữ âm & Listening nền tảng",
+    "skill": "Listening",
+    "cefr": "B1",
+    "prompt": "[Đọc/TTS — Part 2 gián tiếp] 'Do you know why the lobby entrance is locked?'",
+    "audio": {
+      "mode": "part2_audio",
+      "photoDesc": "",
+      "ttsTranscript": "Do you know why the lobby entrance is locked?",
+      "passageType": "Listening",
+      "passageText": "",
+      "printedQuestion": "Nghe câu hỏi/câu nói và 3 phương án phản hồi (A–C).",
+      "sharedRefId": null,
+      "rawPrompt": "[Đọc/TTS — Part 2 gián tiếp] 'Do you know why the lobby entrance is locked?'"
+    },
+    "choicesRaw": "(A) Yes, I have a key. | (B) Try asking the security guard at the desk. | (C) The lobby was painted blue. | (D) Every weekday.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Yes, I have a key."
+      },
+      {
+        "label": "B",
+        "text": "Try asking the security guard at the desk."
+      },
+      {
+        "label": "C",
+        "text": "The lobby was painted blue."
+      },
+      {
+        "label": "D",
+        "text": "Every weekday."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Đáp án (B): Câu trả lời gián tiếp lịch sự ('hãy hỏi bảo vệ') cực kỳ phổ biến ở nửa sau Part 2. (A), (C), (D) không trả lời lý do.",
+    "knowledge": "Part 2 Indirect Answer",
+    "targetSec": 25
+  },
+  {
+    "id": "D11",
+    "section": "Phần 2: Từ vựng & Từ loại",
+    "skill": "Vocabulary",
+    "cefr": "A0–A1",
+    "prompt": "Please _____ your name and email address on the sign-in sheet.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "Please _____ your name and email address on the sign-in sheet.",
+      "sharedRefId": null,
+      "rawPrompt": "Please _____ your name and email address on the sign-in sheet."
+    },
+    "choicesRaw": "(A) sleep | (B) drive | (C) cook | (D) write",
+    "choices": [
+      {
+        "label": "A",
+        "text": "sleep"
+      },
+      {
+        "label": "B",
+        "text": "drive"
+      },
+      {
+        "label": "C",
+        "text": "cook"
+      },
+      {
+        "label": "D",
+        "text": "write"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): 'write your name' (viết tên của bạn lên danh sách điểm danh). Các động từ (A), (B), (C) vô nghĩa trong ngữ cảnh.",
+    "knowledge": "Động từ cơ bản",
+    "targetSec": 20
+  },
+  {
+    "id": "D12",
+    "section": "Phần 2: Từ vựng & Từ loại",
+    "skill": "Vocabulary",
+    "cefr": "A1",
+    "prompt": "Ms. Park is a very _____ manager who always supports her team.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "Ms. Park is a very _____ manager who always supports her team.",
+      "sharedRefId": null,
+      "rawPrompt": "Ms. Park is a very _____ manager who always supports her team."
+    },
+    "choicesRaw": "(A) helped | (B) help | (C) helpful | (D) helpfully",
+    "choices": [
+      {
+        "label": "A",
+        "text": "helped"
+      },
+      {
+        "label": "B",
+        "text": "help"
+      },
+      {
+        "label": "C",
+        "text": "helpful"
+      },
+      {
+        "label": "D",
+        "text": "helpfully"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Đáp án (C): Giữa 'very' và danh từ 'manager' cần Tính từ 'helpful' (hay giúp đỡ). (B) V/N, (D) Adv, (A) V2.",
+    "knowledge": "Từ loại (Adj + N)",
+    "targetSec": 25
+  },
+  {
+    "id": "D13",
+    "section": "Phần 2: Từ vựng & Từ loại",
+    "skill": "Vocabulary",
+    "cefr": "A1",
+    "prompt": "All passengers must arrive at the gate thirty minutes before _____.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "All passengers must arrive at the gate thirty minutes before _____.",
+      "sharedRefId": null,
+      "rawPrompt": "All passengers must arrive at the gate thirty minutes before _____."
+    },
+    "choicesRaw": "(A) departure | (B) departed | (C) departing | (D) depart",
+    "choices": [
+      {
+        "label": "A",
+        "text": "departure"
+      },
+      {
+        "label": "B",
+        "text": "departed"
+      },
+      {
+        "label": "C",
+        "text": "departing"
+      },
+      {
+        "label": "D",
+        "text": "depart"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Đáp án (A): Sau giới từ 'before' làm mốc sự kiện -> cần Danh từ 'departure' (giờ khởi hành). (D) V, (B) V2/Adj.",
+    "knowledge": "Word Family (N)",
+    "targetSec": 25
+  },
+  {
+    "id": "D14",
+    "section": "Phần 2: Từ vựng & Từ loại",
+    "skill": "Vocabulary",
+    "cefr": "A1–A2",
+    "prompt": "Could you please _____ the delivery date by sending us an email?",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "Could you please _____ the delivery date by sending us an email?",
+      "sharedRefId": null,
+      "rawPrompt": "Could you please _____ the delivery date by sending us an email?"
+    },
+    "choicesRaw": "(A) borrow | (B) confirm | (C) cancel | (D) forget",
+    "choices": [
+      {
+        "label": "A",
+        "text": "borrow"
+      },
+      {
+        "label": "B",
+        "text": "confirm"
+      },
+      {
+        "label": "C",
+        "text": "cancel"
+      },
+      {
+        "label": "D",
+        "text": "forget"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Đáp án (B): 'confirm the delivery date' = xác nhận ngày giao hàng.",
+    "knowledge": "Collocation công sở",
+    "targetSec": 25
+  },
+  {
+    "id": "D15",
+    "section": "Phần 2: Từ vựng & Từ loại",
+    "skill": "Vocabulary",
+    "cefr": "A2",
+    "prompt": "The downtown hotel offers _____ breakfast to all guests staying overnight.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "The downtown hotel offers _____ breakfast to all guests staying overnight.",
+      "sharedRefId": null,
+      "rawPrompt": "The downtown hotel offers _____ breakfast to all guests staying overnight."
+    },
+    "choicesRaw": "(A) crowded | (B) complimentary | (C) expensive | (D) broken",
+    "choices": [
+      {
+        "label": "A",
+        "text": "crowded"
+      },
+      {
+        "label": "B",
+        "text": "complimentary"
+      },
+      {
+        "label": "C",
+        "text": "expensive"
+      },
+      {
+        "label": "D",
+        "text": "broken"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Đáp án (B): 'complimentary breakfast' = bữa sáng miễn phí tặng kèm (từ khóa quen thuộc TOEIC).",
+    "knowledge": "Từ vựng khách sạn",
+    "targetSec": 25
+  },
+  {
+    "id": "D16",
+    "section": "Phần 2: Từ vựng & Từ loại",
+    "skill": "Vocabulary",
+    "cefr": "A2",
+    "prompt": "Because of heavy snow, our morning shipment was _____ by three hours.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "Because of heavy snow, our morning shipment was _____ by three hours.",
+      "sharedRefId": null,
+      "rawPrompt": "Because of heavy snow, our morning shipment was _____ by three hours."
+    },
+    "choicesRaw": "(A) printed | (B) delayed | (C) built | (D) hired",
+    "choices": [
+      {
+        "label": "A",
+        "text": "printed"
+      },
+      {
+        "label": "B",
+        "text": "delayed"
+      },
+      {
+        "label": "C",
+        "text": "built"
+      },
+      {
+        "label": "D",
+        "text": "hired"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Đáp án (B): Tuyết rơi dày khiến lô hàng bị trì hoãn ('delayed').",
+    "knowledge": "Từ vựng vận chuyển",
+    "targetSec": 25
+  },
+  {
+    "id": "D17",
+    "section": "Phần 2: Từ vựng & Từ loại",
+    "skill": "Vocabulary",
+    "cefr": "A2–B1",
+    "prompt": "Employees must submit original receipts to be _____ for business travel costs.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "Employees must submit original receipts to be _____ for business travel costs.",
+      "sharedRefId": null,
+      "rawPrompt": "Employees must submit original receipts to be _____ for business travel costs."
+    },
+    "choicesRaw": "(A) renovated | (B) assembled | (C) advertised | (D) reimbursed",
+    "choices": [
+      {
+        "label": "A",
+        "text": "renovated"
+      },
+      {
+        "label": "B",
+        "text": "assembled"
+      },
+      {
+        "label": "C",
+        "text": "advertised"
+      },
+      {
+        "label": "D",
+        "text": "reimbursed"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): 'be reimbursed for' = được công ty hoàn trả chi phí công tác đã ứng trước.",
+    "knowledge": "Từ vựng tài chính",
+    "targetSec": 30
+  },
+  {
+    "id": "D18",
+    "section": "Phần 2: Từ vựng & Từ loại",
+    "skill": "Vocabulary",
+    "cefr": "B1",
+    "prompt": "All manufacturing plants must strictly comply _____ regional safety regulations.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "All manufacturing plants must strictly comply _____ regional safety regulations.",
+      "sharedRefId": null,
+      "rawPrompt": "All manufacturing plants must strictly comply _____ regional safety regulations."
+    },
+    "choicesRaw": "(A) at | (B) to | (C) for | (D) with",
+    "choices": [
+      {
+        "label": "A",
+        "text": "at"
+      },
+      {
+        "label": "B",
+        "text": "to"
+      },
+      {
+        "label": "C",
+        "text": "for"
+      },
+      {
+        "label": "D",
+        "text": "with"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): Cụm cố định 'comply WITH regulations' (tuân thủ quy định).",
+    "knowledge": "Collocation giới từ",
+    "targetSec": 25
+  },
+  {
+    "id": "D19",
+    "section": "Phần 2: Từ vựng & Từ loại",
+    "skill": "Vocabulary",
+    "cefr": "B1",
+    "prompt": "Submitting expense forms in a _____ manner speeds up accounting approval.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "Submitting expense forms in a _____ manner speeds up accounting approval.",
+      "sharedRefId": null,
+      "rawPrompt": "Submitting expense forms in a _____ manner speeds up accounting approval."
+    },
+    "choicesRaw": "(A) timely | (B) timing | (C) timed | (D) time",
+    "choices": [
+      {
+        "label": "A",
+        "text": "timely"
+      },
+      {
+        "label": "B",
+        "text": "timing"
+      },
+      {
+        "label": "C",
+        "text": "timed"
+      },
+      {
+        "label": "D",
+        "text": "time"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Đáp án (A): 'timely' (đuôi -ly nhưng là TÍNH TỪ = kịp thời) bổ nghĩa cho danh từ 'manner'.",
+    "knowledge": "Ngoại lệ Word Form",
+    "targetSec": 30
+  },
+  {
+    "id": "D20",
+    "section": "Phần 2: Từ vựng & Từ loại",
+    "skill": "Vocabulary",
+    "cefr": "B1+",
+    "prompt": "To _____ operating overhead, the firm consolidated two smaller warehouses into one hub.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "To _____ operating overhead, the firm consolidated two smaller warehouses into one hub.",
+      "sharedRefId": null,
+      "rawPrompt": "To _____ operating overhead, the firm consolidated two smaller warehouses into one hub."
+    },
+    "choicesRaw": "(A) expand | (B) curb | (C) incur | (D) exceed",
+    "choices": [
+      {
+        "label": "A",
+        "text": "expand"
+      },
+      {
+        "label": "B",
+        "text": "curb"
+      },
+      {
+        "label": "C",
+        "text": "incur"
+      },
+      {
+        "label": "D",
+        "text": "exceed"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Đáp án (B): 'curb overhead' = kiềm chế/cắt giảm chi phí vận hành cố định. (A) mở rộng, (C) phát sinh phí, (D) vượt quá đều ngược nghĩa.",
+    "knowledge": "Từ vựng B1–B2",
+    "targetSec": 30
+  },
+  {
+    "id": "D21",
+    "section": "Phần 3: Ngữ pháp cốt lõi",
+    "skill": "Grammar",
+    "cefr": "A0–A1",
+    "prompt": "Mr. Tanaka _____ in the finance department on the fifth floor.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "Mr. Tanaka _____ in the finance department on the fifth floor.",
+      "sharedRefId": null,
+      "rawPrompt": "Mr. Tanaka _____ in the finance department on the fifth floor."
+    },
+    "choicesRaw": "(A) is work | (B) work | (C) works | (D) working",
+    "choices": [
+      {
+        "label": "A",
+        "text": "is work"
+      },
+      {
+        "label": "B",
+        "text": "work"
+      },
+      {
+        "label": "C",
+        "text": "works"
+      },
+      {
+        "label": "D",
+        "text": "working"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Đáp án (C): Chủ ngữ ngôi 3 số ít 'Mr. Tanaka' ở Present Simple -> thêm -s thành 'works'. (A) sai kinh điển 'is + V0'.",
+    "knowledge": "Present Simple & To Be",
+    "targetSec": 20
+  },
+  {
+    "id": "D22",
+    "section": "Phần 3: Ngữ pháp cốt lõi",
+    "skill": "Grammar",
+    "cefr": "A1",
+    "prompt": "The conference rooms on the second floor _____ ready for tomorrow's workshop.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "The conference rooms on the second floor _____ ready for tomorrow's workshop.",
+      "sharedRefId": null,
+      "rawPrompt": "The conference rooms on the second floor _____ ready for tomorrow's workshop."
+    },
+    "choicesRaw": "(A) are | (B) does | (C) was | (D) is",
+    "choices": [
+      {
+        "label": "A",
+        "text": "are"
+      },
+      {
+        "label": "B",
+        "text": "does"
+      },
+      {
+        "label": "C",
+        "text": "was"
+      },
+      {
+        "label": "D",
+        "text": "is"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Đáp án (A): Chủ ngữ thật 'The conference rooms' là số nhiều + 'ready' (Adj) -> dùng 'are'.",
+    "knowledge": "To Be & S-V Agreement",
+    "targetSec": 20
+  },
+  {
+    "id": "D23",
+    "section": "Phần 3: Ngữ pháp cốt lõi",
+    "skill": "Grammar",
+    "cefr": "A1",
+    "prompt": "Did the supplier _____ the updated price list yesterday afternoon?",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "Did the supplier _____ the updated price list yesterday afternoon?",
+      "sharedRefId": null,
+      "rawPrompt": "Did the supplier _____ the updated price list yesterday afternoon?"
+    },
+    "choicesRaw": "(A) sent | (B) sends | (C) send | (D) sending",
+    "choices": [
+      {
+        "label": "A",
+        "text": "sent"
+      },
+      {
+        "label": "B",
+        "text": "sends"
+      },
+      {
+        "label": "C",
+        "text": "send"
+      },
+      {
+        "label": "D",
+        "text": "sending"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Đáp án (C): Câu hỏi quá khứ có trợ động từ 'Did' -> động từ chính giữ nguyên mẫu V0 'send'.",
+    "knowledge": "Past Simple Question",
+    "targetSec": 20
+  },
+  {
+    "id": "D24",
+    "section": "Phần 3: Ngữ pháp cốt lõi",
+    "skill": "Grammar",
+    "cefr": "A1–A2",
+    "prompt": "Please turn off all lights before you leave _____ the office tonight.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "Please turn off all lights before you leave _____ the office tonight.",
+      "sharedRefId": null,
+      "rawPrompt": "Please turn off all lights before you leave _____ the office tonight."
+    },
+    "choicesRaw": "(A) — (không cần giới từ) | (B) to | (C) at | (D) on",
+    "choices": [
+      {
+        "label": "A",
+        "text": "— (không cần giới từ)"
+      },
+      {
+        "label": "B",
+        "text": "to"
+      },
+      {
+        "label": "C",
+        "text": "at"
+      },
+      {
+        "label": "D",
+        "text": "on"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Đáp án (A): 'leave + nơi chốn' (rời khỏi văn phòng) là ngoại động từ trực tiếp, không dùng giới từ.",
+    "knowledge": "Cấu trúc động từ",
+    "targetSec": 25
+  },
+  {
+    "id": "D25",
+    "section": "Phần 3: Ngữ pháp cốt lõi",
+    "skill": "Grammar",
+    "cefr": "A2",
+    "prompt": "All office _____ ordered last month has arrived in perfect condition.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "All office _____ ordered last month has arrived in perfect condition.",
+      "sharedRefId": null,
+      "rawPrompt": "All office _____ ordered last month has arrived in perfect condition."
+    },
+    "choicesRaw": "(A) equip | (B) equipped | (C) equipments | (D) equipment",
+    "choices": [
+      {
+        "label": "A",
+        "text": "equip"
+      },
+      {
+        "label": "B",
+        "text": "equipped"
+      },
+      {
+        "label": "C",
+        "text": "equipments"
+      },
+      {
+        "label": "D",
+        "text": "equipment"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): 'equipment' là danh từ KHÔNG đếm được (không thêm -s) và khớp động từ số ít 'has arrived'.",
+    "knowledge": "Danh từ không đếm được",
+    "targetSec": 25
+  },
+  {
+    "id": "D26",
+    "section": "Phần 3: Ngữ pháp cốt lõi",
+    "skill": "Grammar",
+    "cefr": "A2",
+    "prompt": "Ms. Rivera finished proofreading the entire annual report by _____.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "Ms. Rivera finished proofreading the entire annual report by _____.",
+      "sharedRefId": null,
+      "rawPrompt": "Ms. Rivera finished proofreading the entire annual report by _____."
+    },
+    "choicesRaw": "(A) herself | (B) she | (C) her | (D) hers",
+    "choices": [
+      {
+        "label": "A",
+        "text": "herself"
+      },
+      {
+        "label": "B",
+        "text": "she"
+      },
+      {
+        "label": "C",
+        "text": "her"
+      },
+      {
+        "label": "D",
+        "text": "hers"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Đáp án (A): Cụm cố định 'by + đại từ phản thân' (= tự mình làm) ứng với Ms. Rivera -> 'herself'.",
+    "knowledge": "Hệ thống 5 cột Đại từ",
+    "targetSec": 25
+  },
+  {
+    "id": "D27",
+    "section": "Phần 3: Ngữ pháp cốt lõi",
+    "skill": "Grammar",
+    "cefr": "A2–B1",
+    "prompt": "Since the new website launched in January, online orders _____ by forty percent.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "Since the new website launched in January, online orders _____ by forty percent.",
+      "sharedRefId": null,
+      "rawPrompt": "Since the new website launched in January, online orders _____ by forty percent."
+    },
+    "choicesRaw": "(A) have increased | (B) increase | (C) will increasing | (D) increased",
+    "choices": [
+      {
+        "label": "A",
+        "text": "have increased"
+      },
+      {
+        "label": "B",
+        "text": "increase"
+      },
+      {
+        "label": "C",
+        "text": "will increasing"
+      },
+      {
+        "label": "D",
+        "text": "increased"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Đáp án (A): 'Since + Past Simple' kết nối quá khứ tới hiện tại -> mệnh đề chính chia Present Perfect 'have increased'.",
+    "knowledge": "Present Perfect",
+    "targetSec": 25
+  },
+  {
+    "id": "D28",
+    "section": "Phần 3: Ngữ pháp cốt lõi",
+    "skill": "Grammar",
+    "cefr": "B1",
+    "prompt": "_____ the heavy rainstorm, all outdoor exhibition booths remained open.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "_____ the heavy rainstorm, all outdoor exhibition booths remained open.",
+      "sharedRefId": null,
+      "rawPrompt": "_____ the heavy rainstorm, all outdoor exhibition booths remained open."
+    },
+    "choicesRaw": "(A) While | (B) Although | (C) Despite | (D) Because",
+    "choices": [
+      {
+        "label": "A",
+        "text": "While"
+      },
+      {
+        "label": "B",
+        "text": "Although"
+      },
+      {
+        "label": "C",
+        "text": "Despite"
+      },
+      {
+        "label": "D",
+        "text": "Because"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Đáp án (C): Sau chỗ trống là cụm danh từ 'the heavy rainstorm' (không có động từ chia thì) mang nghĩa nhượng bộ -> dùng Giới từ 'Despite'.",
+    "knowledge": "Preposition vs Conjunction",
+    "targetSec": 30
+  },
+  {
+    "id": "D29",
+    "section": "Phần 3: Ngữ pháp cốt lõi",
+    "skill": "Grammar",
+    "cefr": "B1",
+    "prompt": "We are looking forward to _____ your team at next month's trade show.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "We are looking forward to _____ your team at next month's trade show.",
+      "sharedRefId": null,
+      "rawPrompt": "We are looking forward to _____ your team at next month's trade show."
+    },
+    "choicesRaw": "(A) meets | (B) meet | (C) meeting | (D) met",
+    "choices": [
+      {
+        "label": "A",
+        "text": "meets"
+      },
+      {
+        "label": "B",
+        "text": "meet"
+      },
+      {
+        "label": "C",
+        "text": "meeting"
+      },
+      {
+        "label": "D",
+        "text": "met"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Đáp án (C): Cụm 'look forward to + V-ing' ('to' là giới từ) -> chọn 'meeting'.",
+    "knowledge": "Gerund sau giới từ 'to'",
+    "targetSec": 25
+  },
+  {
+    "id": "D30",
+    "section": "Phần 3: Ngữ pháp cốt lõi",
+    "skill": "Grammar",
+    "cefr": "B1+",
+    "prompt": "The safety auditor insisted that every emergency exit _____ unlocked during work hours.",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "The safety auditor insisted that every emergency exit _____ unlocked during work hours.",
+      "sharedRefId": null,
+      "rawPrompt": "The safety auditor insisted that every emergency exit _____ unlocked during work hours."
+    },
+    "choicesRaw": "(A) staying | (B) stays | (C) stayed | (D) stay",
+    "choices": [
+      {
+        "label": "A",
+        "text": "staying"
+      },
+      {
+        "label": "B",
+        "text": "stays"
+      },
+      {
+        "label": "C",
+        "text": "stayed"
+      },
+      {
+        "label": "D",
+        "text": "stay"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): Động từ 'insisted that' kích hoạt Thức Giả định (Subjunctive) -> động từ sau giữ nguyên mẫu V0 'stay' bất kể chủ ngữ số ít.",
+    "knowledge": "Subjunctive Mood",
+    "targetSec": 30
+  },
+  {
+    "id": "D31",
+    "section": "Phần 4: Đọc hiểu (Reading)",
+    "skill": "Reading",
+    "cefr": "A1",
+    "prompt": "[Sign] 'STAFF BREAK ROOM: Please wash your mug after use. Do not leave food in the fridge over the weekend.' — Nhân viên KHÔNG được làm gì?",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "[Sign] 'STAFF BREAK ROOM: Please wash your mug after use. Do not leave food in the fridge over the weekend.' — Nhân viên KHÔNG được làm gì?",
+      "sharedRefId": null,
+      "rawPrompt": "[Sign] 'STAFF BREAK ROOM: Please wash your mug after use. Do not leave food in the fridge over the weekend.' — Nhân viên KHÔNG được làm gì?"
+    },
+    "choicesRaw": "(A) Để thức ăn trong tủ lạnh qua cuối tuần | (B) Dùng phòng nghỉ vào thứ Hai | (C) Uống cà phê tại bàn | (D) Rửa cốc của mình",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Để thức ăn trong tủ lạnh qua cuối tuần"
+      },
+      {
+        "label": "B",
+        "text": "Dùng phòng nghỉ vào thứ Hai"
+      },
+      {
+        "label": "C",
+        "text": "Uống cà phê tại bàn"
+      },
+      {
+        "label": "D",
+        "text": "Rửa cốc của mình"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Đáp án (A): Biển báo ghi rõ 'Do not leave food in the fridge over the weekend'.",
+    "knowledge": "Đọc biển báo cơ bản",
+    "targetSec": 35
+  },
+  {
+    "id": "D32",
+    "section": "Phần 4: Đọc hiểu (Reading)",
+    "skill": "Reading",
+    "cefr": "A1",
+    "prompt": "[Notice] 'City Museum is open Tuesday to Sunday, 10:00 a.m. – 6:00 p.m. Admission is $12 for adults and free for children under 12.' — Bảo tàng đóng cửa vào ngày nào?",
+    "audio": {
+      "mode": "reading_passage",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Notice",
+      "passageText": "City Museum is open Tuesday to Sunday, 10:00 a.m. – 6:00 p.m. Admission is $12 for adults and free for children under 12.",
+      "printedQuestion": "Bảo tàng đóng cửa vào ngày nào?",
+      "sharedRefId": null,
+      "rawPrompt": "[Notice] 'City Museum is open Tuesday to Sunday, 10:00 a.m. – 6:00 p.m. Admission is $12 for adults and free for children under 12.' — Bảo tàng đóng cửa vào ngày nào?"
+    },
+    "choicesRaw": "(A) Chủ nhật | (B) Thứ Bảy | (C) Thứ Hai | (D) Thứ Ba",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Chủ nhật"
+      },
+      {
+        "label": "B",
+        "text": "Thứ Bảy"
+      },
+      {
+        "label": "C",
+        "text": "Thứ Hai"
+      },
+      {
+        "label": "D",
+        "text": "Thứ Ba"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Đáp án (C): Mở cửa từ Thứ Ba đến Chủ nhật -> suy ra đóng cửa ngày Thứ Hai.",
+    "knowledge": "Scanning bảng giờ",
+    "targetSec": 35
+  },
+  {
+    "id": "D33",
+    "section": "Phần 4: Đọc hiểu (Reading)",
+    "skill": "Reading",
+    "cefr": "A1–A2",
+    "prompt": "[Email] 'Hi Ken, can we move our 2:00 p.m. budget review to 3:30 p.m.? My flight from Seoul just got delayed by an hour. — Lisa' — Tại sao Lisa muốn dời cuộc họp?",
+    "audio": {
+      "mode": "reading_passage",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Email",
+      "passageText": "Hi Ken, can we move our 2:00 p.m. budget review to 3:30 p.m.? My flight from Seoul just got delayed by an hour. — Lisa",
+      "printedQuestion": "Tại sao Lisa muốn dời cuộc họp?",
+      "sharedRefId": null,
+      "rawPrompt": "[Email] 'Hi Ken, can we move our 2:00 p.m. budget review to 3:30 p.m.? My flight from Seoul just got delayed by an hour. — Lisa' — Tại sao Lisa muốn dời cuộc họp?"
+    },
+    "choicesRaw": "(A) Phòng họp bị đặt kín | (B) Ken bận lúc 2 giờ | (C) Cô ấy chưa làm xong báo cáo | (D) Chuyến bay từ Seoul bị trễ 1 tiếng",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Phòng họp bị đặt kín"
+      },
+      {
+        "label": "B",
+        "text": "Ken bận lúc 2 giờ"
+      },
+      {
+        "label": "C",
+        "text": "Cô ấy chưa làm xong báo cáo"
+      },
+      {
+        "label": "D",
+        "text": "Chuyến bay từ Seoul bị trễ 1 tiếng"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): Lisa giải thích trực tiếp 'My flight from Seoul just got delayed by an hour'.",
+    "knowledge": "Đọc Email ngắn",
+    "targetSec": 40
+  },
+  {
+    "id": "D34",
+    "section": "Phần 4: Đọc hiểu (Reading)",
+    "skill": "Reading",
+    "cefr": "A2",
+    "prompt": "[Memo] 'Starting May 1, parking permits for Garage B will be issued only online. Paper forms will no longer be accepted at the security desk.' — Thay đổi chính từ 1/5 là gì?",
+    "audio": {
+      "mode": "reading_passage",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Memo",
+      "passageText": "Starting May 1, parking permits for Garage B will be issued only online. Paper forms will no longer be accepted at the security desk.",
+      "printedQuestion": "Thay đổi chính từ 1/5 là gì?",
+      "sharedRefId": null,
+      "rawPrompt": "[Memo] 'Starting May 1, parking permits for Garage B will be issued only online. Paper forms will no longer be accepted at the security desk.' — Thay đổi chính từ 1/5 là gì?"
+    },
+    "choicesRaw": "(A) Phí đỗ xe tăng gấp đôi | (B) Nhân viên không cần thẻ nữa | (C) Bãi xe Garage B đóng cửa | (D) Thẻ đỗ xe chỉ cấp trực tuyến, không nhận đơn giấy nữa",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Phí đỗ xe tăng gấp đôi"
+      },
+      {
+        "label": "B",
+        "text": "Nhân viên không cần thẻ nữa"
+      },
+      {
+        "label": "C",
+        "text": "Bãi xe Garage B đóng cửa"
+      },
+      {
+        "label": "D",
+        "text": "Thẻ đỗ xe chỉ cấp trực tuyến, không nhận đơn giấy nữa"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): 'issued only online. Paper forms will no longer be accepted'.",
+    "knowledge": "Đọc Thông báo thay đổi",
+    "targetSec": 45
+  },
+  {
+    "id": "D35",
+    "section": "Phần 4: Đọc hiểu (Reading)",
+    "skill": "Reading",
+    "cefr": "A2",
+    "prompt": "[Ad] 'SwiftCopy Print Shop: Order 200+ business cards this week and get 20% off plus free same-day pickup!' — Điều kiện để nhận giảm giá 20% là gì?",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "[Ad] 'SwiftCopy Print Shop: Order 200+ business cards this week and get 20% off plus free same-day pickup!' — Điều kiện để nhận giảm giá 20% là gì?",
+      "sharedRefId": null,
+      "rawPrompt": "[Ad] 'SwiftCopy Print Shop: Order 200+ business cards this week and get 20% off plus free same-day pickup!' — Điều kiện để nhận giảm giá 20% là gì?"
+    },
+    "choicesRaw": "(A) Chọn giao hàng tận nhà | (B) Thanh toán trước 1 tháng | (C) Là khách hàng doanh nghiệp lớn | (D) Đặt từ 200 danh thiếp trở lên trong tuần này",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Chọn giao hàng tận nhà"
+      },
+      {
+        "label": "B",
+        "text": "Thanh toán trước 1 tháng"
+      },
+      {
+        "label": "C",
+        "text": "Là khách hàng doanh nghiệp lớn"
+      },
+      {
+        "label": "D",
+        "text": "Đặt từ 200 danh thiếp trở lên trong tuần này"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): Quảng cáo ghi 'Order 200+ business cards this week and get 20% off'.",
+    "knowledge": "Scanning quảng cáo",
+    "targetSec": 45
+  },
+  {
+    "id": "D36",
+    "section": "Phần 4: Đọc hiểu (Reading)",
+    "skill": "Reading",
+    "cefr": "A2–B1",
+    "prompt": "[Invoice] 'Order #504: 5 Desk Lamps × $40 = $200. Shipping: $15 (Free for orders over $250). Total: $215.' — Vì sao khách hàng bị tính $15 phí vận chuyển?",
+    "audio": {
+      "mode": "reading_passage",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Invoice",
+      "passageText": "Order #504: 5 Desk Lamps × $40 = $200. Shipping: $15 (Free for orders over $250). Total: $215.",
+      "printedQuestion": "Vì sao khách hàng bị tính $15 phí vận chuyển?",
+      "sharedRefId": null,
+      "rawPrompt": "[Invoice] 'Order #504: 5 Desk Lamps × $40 = $200. Shipping: $15 (Free for orders over $250). Total: $215.' — Vì sao khách hàng bị tính $15 phí vận chuyển?"
+    },
+    "choicesRaw": "(A) Đèn bàn là hàng dễ vỡ | (B) Giao ra nước ngoài | (C) Chọn giao hàng hỏa tốc | (D) Giá trị đơn hàng $200 chưa vượt ngưỡng $250",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Đèn bàn là hàng dễ vỡ"
+      },
+      {
+        "label": "B",
+        "text": "Giao ra nước ngoài"
+      },
+      {
+        "label": "C",
+        "text": "Chọn giao hàng hỏa tốc"
+      },
+      {
+        "label": "D",
+        "text": "Giá trị đơn hàng $200 chưa vượt ngưỡng $250"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Đáp án (D): Miễn phí vận chuyển chỉ áp dụng cho đơn trên $250, còn đơn này là $200.",
+    "knowledge": "Đọc Hóa đơn & điều kiện",
+    "targetSec": 45
+  },
+  {
+    "id": "D37",
+    "section": "Phần 4: Đọc hiểu (Reading)",
+    "skill": "Reading",
+    "cefr": "B1",
+    "prompt": "[Email] 'Our regional sales team exceeded its Q1 target by 12%. _____, management has approved a team celebration dinner next Friday.' — Từ nối nào hợp mạch nhất?",
+    "audio": {
+      "mode": "reading_passage",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Email",
+      "passageText": "Our regional sales team exceeded its Q1 target by 12%. _____, management has approved a team celebration dinner next Friday.",
+      "printedQuestion": "Từ nối nào hợp mạch nhất?",
+      "sharedRefId": null,
+      "rawPrompt": "[Email] 'Our regional sales team exceeded its Q1 target by 12%. _____, management has approved a team celebration dinner next Friday.' — Từ nối nào hợp mạch nhất?"
+    },
+    "choicesRaw": "(A) Consequently | (B) Otherwise | (C) Although | (D) However",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Consequently"
+      },
+      {
+        "label": "B",
+        "text": "Otherwise"
+      },
+      {
+        "label": "C",
+        "text": "Although"
+      },
+      {
+        "label": "D",
+        "text": "However"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Đáp án (A): Quan hệ nguyên nhân (vượt mục tiêu 12%) -> kết quả (duyệt tiệc mừng) đứng đầu câu mới trước dấu phẩy -> 'Consequently' (do đó).",
+    "knowledge": "Part 6 Cohesion",
+    "targetSec": 40
+  },
+  {
+    "id": "D38",
+    "section": "Phần 4: Đọc hiểu (Reading)",
+    "skill": "Reading",
+    "cefr": "B1",
+    "prompt": "[Chat] Alex (10:02): 'Did the caterer confirm 45 vegetarian lunches?' Ben (10:04): 'Just spoke with them—they can do 45, though delivery will arrive at 12:15 instead of 11:45.' — Điều gì thay đổi so với ban đầu?",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "[Chat] Alex (10:02): 'Did the caterer confirm 45 vegetarian lunches?' Ben (10:04): 'Just spoke with them—they can do 45, though delivery will arrive at 12:15 instead of 11:45.' — Điều gì thay đổi so với ban đầu?",
+      "sharedRefId": null,
+      "rawPrompt": "[Chat] Alex (10:02): 'Did the caterer confirm 45 vegetarian lunches?' Ben (10:04): 'Just spoke with them—they can do 45, though delivery will arrive at 12:15 instead of 11:45.' — Điều gì thay đổi so với ban đầu?"
+    },
+    "choicesRaw": "(A) Giá tiền tăng lên | (B) Số lượng suất chay giảm xuống | (C) Giờ giao đồ ăn trễ hơn 30 phút (12:15 thay vì 11:45) | (D) Đơn vị tiệc hủy đơn",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Giá tiền tăng lên"
+      },
+      {
+        "label": "B",
+        "text": "Số lượng suất chay giảm xuống"
+      },
+      {
+        "label": "C",
+        "text": "Giờ giao đồ ăn trễ hơn 30 phút (12:15 thay vì 11:45)"
+      },
+      {
+        "label": "D",
+        "text": "Đơn vị tiệc hủy đơn"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Đáp án (C): 12:15 so với 11:45 là trễ hơn 30 phút; số lượng vẫn giữ đủ 45 suất.",
+    "knowledge": "Đọc Text Chain",
+    "targetSec": 45
+  },
+  {
+    "id": "D39",
+    "section": "Phần 4: Đọc hiểu (Reading)",
+    "skill": "Reading",
+    "cefr": "B1",
+    "prompt": "[Article] 'Harbor Transit will replace twenty diesel buses with electric models this autumn to cut operating fuel expenses and curb downtown air pollution.' — Từ 'cut' gần nghĩa nhất với từ nào?",
+    "audio": {
+      "mode": "reading_passage",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Article",
+      "passageText": "Harbor Transit will replace twenty diesel buses with electric models this autumn to cut operating fuel expenses and curb downtown air pollution.",
+      "printedQuestion": "Từ 'cut' gần nghĩa nhất với từ nào?",
+      "sharedRefId": null,
+      "rawPrompt": "[Article] 'Harbor Transit will replace twenty diesel buses with electric models this autumn to cut operating fuel expenses and curb downtown air pollution.' — Từ 'cut' gần nghĩa nhất với từ nào?"
+    },
+    "choicesRaw": "(A) injure | (B) divide | (C) reduce | (D) stop",
+    "choices": [
+      {
+        "label": "A",
+        "text": "injure"
+      },
+      {
+        "label": "B",
+        "text": "divide"
+      },
+      {
+        "label": "C",
+        "text": "reduce"
+      },
+      {
+        "label": "D",
+        "text": "stop"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Đáp án (C): 'cut operating fuel expenses' = giảm (reduce) chi phí nhiên liệu vận hành.",
+    "knowledge": "Synonyms in Context",
+    "targetSec": 45
+  },
+  {
+    "id": "D40",
+    "section": "Phần 4: Đọc hiểu (Reading)",
+    "skill": "Reading",
+    "cefr": "B1+",
+    "prompt": "[Double Note] Policy: 'Full refund if canceled >= 7 days before workshop; 50% refund if 3–6 days prior; no refund within 48 hours.' Email (May 16): 'Please cancel my seat for the May 20 workshop.' — Người gửi nhận hoàn tiền bao nhiêu?",
+    "audio": {
+      "mode": "reading_plain",
+      "photoDesc": "",
+      "ttsTranscript": "",
+      "passageType": "Part 5",
+      "passageText": "",
+      "printedQuestion": "[Double Note] Policy: 'Full refund if canceled >= 7 days before workshop; 50% refund if 3–6 days prior; no refund within 48 hours.' Email (May 16): 'Please cancel my seat for the May 20 workshop.' — Người gửi nhận hoàn tiền bao nhiêu?",
+      "sharedRefId": null,
+      "rawPrompt": "[Double Note] Policy: 'Full refund if canceled >= 7 days before workshop; 50% refund if 3–6 days prior; no refund within 48 hours.' Email (May 16): 'Please cancel my seat for the May 20 workshop.' — Người gửi nhận hoàn tiền bao nhiêu?"
+    },
+    "choicesRaw": "(A) 100% | (B) 50% | (C) 25% | (D) 0% (không hoàn tiền)",
+    "choices": [
+      {
+        "label": "A",
+        "text": "100%"
+      },
+      {
+        "label": "B",
+        "text": "50%"
+      },
+      {
+        "label": "C",
+        "text": "25%"
+      },
+      {
+        "label": "D",
+        "text": "0% (không hoàn tiền)"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Đáp án (B): Hủy ngày 16/5 cho sự kiện ngày 20/5 -> cách đúng 4 ngày (nằm trong khung 3–6 ngày) -> nhận hoàn 50%.",
+    "knowledge": "Double Passage đối chiếu ngày",
+    "targetSec": 55
+  }
+]
